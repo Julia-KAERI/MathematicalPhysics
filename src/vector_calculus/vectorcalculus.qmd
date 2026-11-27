@@ -133,7 +133,7 @@ $$
 
 ::: {#cor-VectorCalculus_existance_of_scalar_potential_for_curl_zero_vector_field}
 
-헬름홀츠 정리의 조건을 만족하는 $\bf{P}$ 에 대해 $\nabla \bf{\cdot P}=0$ 이면 $\bf{P}=-\nabla \Phi$ 로 표현 할 수 있다.
+헬름홀츠 정리의 조건을 만족하는 $\bf{P}$ 에 대해 $\nabla \times \bf{P}=0$ 이면 $\bf{P}=-\nabla \Phi$ 로 표현 할 수 있다.
 
 :::
 
@@ -149,7 +149,7 @@ $$
 
 ::: {#cor-VectorCalculus_existance_of_vector_potential_for_divergence_zero_vector_field}
 
-헬름홀츠 정리의 조건을 만족하는 $\bf{P}$ 에 대해 $\nabla \times \bf{P}=0$ 이면 $\bf{P}=\nabla \times \bf{C}$ 로 표현 할 수 있다.
+헬름홀츠 정리의 조건을 만족하는 $\bf{P}$ 에 대해 $\nabla \bf{\cdot P}=0$ 이면 $\bf{P}=\nabla \times \bf{C}$ 로 표현 할 수 있다.
 
 :::
 
