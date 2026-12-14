@@ -20,7 +20,7 @@ crossref:
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
-::: {#thm-VectorCalculus_hemlhomtz}
+::: {#thm-VectorCalculus_hemlholtz}
 
 #### 헬름홀츠 정리
 
@@ -127,9 +127,9 @@ $$
 
 </br><div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
-::: {#thm-VectorCalculus_hemlhomtz_1}
+::: {#thm-VectorCalculus_hemlholtz_1}
 
-단순 연결 구간 $X$ 에서 그 내부와 경계에서의 수직방향성분에 대한 divergence 와 curl 을 안다면 벡터장은 이 $X$ 에서 유일하게 정해진다.
+단순 연결 구간 $X$ 에서 그 내부와 경계에서의 수직방향성분에 대한 벡터장의 divergence 와 curl 을 안다면 벡터장은 이 $X$ 에서 유일하게 정해진다.
 
 :::
 
