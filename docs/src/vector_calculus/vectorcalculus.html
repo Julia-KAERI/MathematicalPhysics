@@ -441,30 +441,8 @@ window.Quarto = {
 </div>
 </div>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
-<div id="thm-VectorCalculus_hemlhomtz_1" class="theorem">
-<p><span class="theorem-title"><strong>정리 1.1</strong></span> 단순 연결 구간 <span class="math inline">X</span> 에서 그 내부와 경계에서의 수직방향성분에 대한 divergence 와 curl 을 안다면 벡터장은 이 <span class="math inline">X</span> 에서 유일하게 정해진다.</p>
-</div>
-</div>
-<div class="proof">
-<p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\boldsymbol{P}_1,\, \boldsymbol{P}_2</span> 가 조건을 만족하는 두 벡터장이라고 하고 <span class="math inline">\boldsymbol{Q}=\boldsymbol{P}_1-\boldsymbol{P}_2</span> 라고 하자. 조건에 의해</p>
-<p><span class="math display">
-\nabla\boldsymbol{\cdot Q} = 0,\qquad \nabla \times \boldsymbol{Q}= \boldsymbol{0},\qquad Q_n = 0\;(\text{on the boundary})
-</span></p>
-<p>이다. 우리는 <span class="math inline">\nabla \times \boldsymbol{Q}=\boldsymbol{0}</span> 이면 <span class="math inline">\boldsymbol{Q}=\nabla \phi</span> 인 스칼라장 <span class="math inline">\phi</span> 가 존재한다는 것을 안다. 따라서 <span class="math inline">\nabla \boldsymbol{\cdot Q}=\nabla^2 \phi = 0</span> 이다. 따라서 <span class="math display">
-\begin{aligned}
-\|\boldsymbol{Q}\|^2 = \nabla \phi \boldsymbol{\cdot }\nabla \phi = \nabla (\phi \nabla \phi)- \phi \nabla^2 \phi =\nabla (\phi \nabla \phi)
-\end{aligned}
-</span></p>
-<p>이며, <span class="math inline">X</span> 의 경계면을 <span class="math inline">S</span> 라고 하면</p>
-<p><span class="math display">
-\int_X\|\boldsymbol{Q}\|^2\, dv = \int_X\nabla (\phi \nabla \phi)\,dv = \oint_S \phi Q_n \, da = 0
-</span></p>
-<p>이다. 이것을 만족하는 <span class="math inline">\boldsymbol{Q}=\boldsymbol{0}</span> 뿐이므로 <span class="math inline">\boldsymbol{P}_1=\boldsymbol{P_2}</span> 이다. 즉 벡터장이 유일하게 결정된다. <span class="math inline">\square</span></p>
-</div>
-<br>
-<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-VectorCalculus_hemlhomtz" class="theorem">
-<p><span class="theorem-title"><strong>정리 1.2 (헬름홀츠 정리)</strong></span> 벡터장 <span class="math inline">\boldsymbol{P}</span> 에 대해 <span class="math inline">\nabla \boldsymbol{\cdot P}</span> 와 <span class="math inline">\nabla \times \boldsymbol{P}</span> 가 모두 <span class="math inline">\|\boldsymbol{r}\|\to \infty</span> 극한에서 <span class="math inline">1/\|\boldsymbol{r}\|</span> 보다 빠르게 <span class="math inline">0</span> 이 된다면 어떤 스칼라장 <span class="math inline">\Phi</span> 와 벡터장 <span class="math inline">\boldsymbol{C}</span> 에 대해</p>
+<p><span class="theorem-title"><strong>정리 1.1 (헬름홀츠 정리)</strong></span> 벡터장 <span class="math inline">\boldsymbol{P}</span> 에 대해 <span class="math inline">\nabla \boldsymbol{\cdot P}</span> 와 <span class="math inline">\nabla \times \boldsymbol{P}</span> 가 모두 <span class="math inline">\|\boldsymbol{r}\|\to \infty</span> 극한에서 <span class="math inline">1/\|\boldsymbol{r}\|</span> 보다 빠르게 <span class="math inline">0</span> 이 된다면 어떤 스칼라장 <span class="math inline">\Phi</span> 와 벡터장 <span class="math inline">\boldsymbol{C}</span> 에 대해</p>
 <p><span class="math display">
 \boldsymbol{P} = -\nabla \Phi + \nabla \times \boldsymbol{C}
 </span></p>
@@ -530,6 +508,29 @@ window.Quarto = {
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span>헬름홀츠 정리의 증명 과정에서 <span class="math inline">s(\boldsymbol{r})=\nabla \boldsymbol{\cdot P}=0</span> 이므로 <span class="math inline">\Phi = 0</span>. <span class="math inline">\square</span></p>
 </div>
+<br>
+<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+<div id="thm-VectorCalculus_hemlhomtz_1" class="theorem">
+<p><span class="theorem-title"><strong>정리 1.2</strong></span> 단순 연결 구간 <span class="math inline">X</span> 에서 그 내부와 경계에서의 수직방향성분에 대한 divergence 와 curl 을 안다면 벡터장은 이 <span class="math inline">X</span> 에서 유일하게 정해진다.</p>
+</div>
+</div>
+<div class="proof">
+<p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\boldsymbol{P}_1,\, \boldsymbol{P}_2</span> 가 조건을 만족하는 두 벡터장이라고 하고 <span class="math inline">\boldsymbol{Q}=\boldsymbol{P}_1-\boldsymbol{P}_2</span> 라고 하자. 조건에 의해</p>
+<p><span class="math display">
+\nabla\boldsymbol{\cdot Q} = 0,\qquad \nabla \times \boldsymbol{Q}= \boldsymbol{0},\qquad Q_n = 0\;(\text{on the boundary})
+</span></p>
+<p>이다. 우리는 <span class="math inline">\nabla \times \boldsymbol{Q}=\boldsymbol{0}</span> 이면 <span class="math inline">\boldsymbol{Q}=\nabla \phi</span> 인 스칼라장 <span class="math inline">\phi</span> 가 존재한다는 것을 안다. 따라서 <span class="math inline">\nabla \boldsymbol{\cdot Q}=\nabla^2 \phi = 0</span> 이다. 따라서 <span class="math display">
+\begin{aligned}
+\|\boldsymbol{Q}\|^2 = \nabla \phi \boldsymbol{\cdot }\nabla \phi = \nabla (\phi \nabla \phi)- \phi \nabla^2 \phi =\nabla (\phi \nabla \phi)
+\end{aligned}
+</span></p>
+<p>이며, <span class="math inline">X</span> 의 경계면을 <span class="math inline">S</span> 라고 하면</p>
+<p><span class="math display">
+\int_X\|\boldsymbol{Q}\|^2\, dv = \int_X\nabla (\phi \nabla \phi)\,dv = \oint_S \phi Q_n \, da = 0
+</span></p>
+<p>이다. 이것을 만족하는 <span class="math inline">\boldsymbol{Q}=\boldsymbol{0}</span> 뿐이므로 <span class="math inline">\boldsymbol{P}_1=\boldsymbol{P_2}</span> 이다. 즉 벡터장이 유일하게 결정된다. <span class="math inline">\square</span></p>
+</div>
+<p><br></p>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">

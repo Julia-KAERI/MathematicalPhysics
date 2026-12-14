@@ -13,49 +13,11 @@ crossref:
 
 ## 헬름홀츠 정리
 
-
 ::: {.callout-note appearance="minimal"}
 엄밀한 의미와 증명에 대해서는 @Johns2023helmholtztheoremuniqueness 를 참고하라. 
 :::
 
 
-<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
-
-::: {#thm-VectorCalculus_hemlhomtz_1}
-
-단순 연결 구간 $X$ 에서 그 내부와 경계에서의 수직방향성분에 대한 divergence 와 curl 을 안다면 벡터장은 이 $X$ 에서 유일하게 정해진다.
-
-:::
-
-</div>
-
-::: {.proof}
-
-$\bf{P}_1,\, \bf{P}_2$ 가 조건을 만족하는 두 벡터장이라고 하고 $\bf{Q}=\bf{P}_1-\bf{P}_2$ 라고 하자. 조건에 의해 
-
-$$
-\nabla\bf{\cdot Q} = 0,\qquad \nabla \times \bf{Q}= \bf{0},\qquad Q_n = 0\;(\text{on the boundary})
-$$
-
-이다. 우리는 $\nabla \times \bf{Q}=\bf{0}$ 이면 $\bf{Q}=\nabla \phi$ 인 스칼라장 $\phi$ 가 존재한다는 것을 안다. 따라서 $\nabla \bf{\cdot Q}=\nabla^2 \phi = 0$ 이다. 따라서 
-$$
-\begin{aligned}
-\|\bf{Q}\|^2 = \nabla \phi \bf\cdot \nabla \phi = \nabla (\phi \nabla \phi)- \phi \nabla^2 \phi =\nabla (\phi \nabla \phi)
-\end{aligned}
-$$
-
-
-이며, $X$ 의 경계면을 $S$ 라고 하면 
-
-$$
-\int_X\|\bf{Q}\|^2\, dv = \int_X\nabla (\phi \nabla \phi)\,dv = \oint_S \phi Q_n \, da = 0
-$$
-
-이다. 이것을 만족하는 $\bf{Q}=\bf{0}$ 뿐이므로 $\bf{P}_1=\bf{P_2}$ 이다. 즉 벡터장이 유일하게 결정된다. $\square$
-
-:::
-
-</br>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
 ::: {#thm-VectorCalculus_hemlhomtz}
@@ -160,3 +122,43 @@ $$
 헬름홀츠 정리의 증명 과정에서 $s(\bf{r})=\nabla \bf{\cdot P}=0$ 이므로 $\Phi = 0$. $\square$
 
 :::
+
+
+
+</br><div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#thm-VectorCalculus_hemlhomtz_1}
+
+단순 연결 구간 $X$ 에서 그 내부와 경계에서의 수직방향성분에 대한 divergence 와 curl 을 안다면 벡터장은 이 $X$ 에서 유일하게 정해진다.
+
+:::
+
+</div>
+
+::: {.proof}
+
+$\bf{P}_1,\, \bf{P}_2$ 가 조건을 만족하는 두 벡터장이라고 하고 $\bf{Q}=\bf{P}_1-\bf{P}_2$ 라고 하자. 조건에 의해 
+
+$$
+\nabla\bf{\cdot Q} = 0,\qquad \nabla \times \bf{Q}= \bf{0},\qquad Q_n = 0\;(\text{on the boundary})
+$$
+
+이다. 우리는 $\nabla \times \bf{Q}=\bf{0}$ 이면 $\bf{Q}=\nabla \phi$ 인 스칼라장 $\phi$ 가 존재한다는 것을 안다. 따라서 $\nabla \bf{\cdot Q}=\nabla^2 \phi = 0$ 이다. 따라서 
+$$
+\begin{aligned}
+\|\bf{Q}\|^2 = \nabla \phi \bf\cdot \nabla \phi = \nabla (\phi \nabla \phi)- \phi \nabla^2 \phi =\nabla (\phi \nabla \phi)
+\end{aligned}
+$$
+
+
+이며, $X$ 의 경계면을 $S$ 라고 하면 
+
+$$
+\int_X\|\bf{Q}\|^2\, dv = \int_X\nabla (\phi \nabla \phi)\,dv = \oint_S \phi Q_n \, da = 0
+$$
+
+이다. 이것을 만족하는 $\bf{Q}=\bf{0}$ 뿐이므로 $\bf{P}_1=\bf{P_2}$ 이다. 즉 벡터장이 유일하게 결정된다. $\square$
+
+:::
+
+</br>
