@@ -15,6 +15,11 @@ book:
     - part : 벡터해석
       chapters: 
         - src/vector_calculus/vectorcalculus.qmd
+
+    - part : 함수와 벡터
+      chapters:
+      - src/vector_space/vector_space.qmd
+      
     - part : 텐서 해석
       chapters :
       - src/tensor/tensor01.qmd
@@ -52,7 +57,9 @@ book:
 
     # - src/figure/figure1.qmd
     # - src/figure/figure-test.qmd
-
+    - part : 적분 변환
+      chapters :
+      - src/integral_transform/fourier_seires.qmd
 
 bibliography: references.bib
 

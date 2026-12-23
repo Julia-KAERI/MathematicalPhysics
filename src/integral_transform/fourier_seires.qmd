@@ -1,0 +1,79 @@
+---
+title: "푸리에 급수"
+number-sections: true
+number-depth: 3
+crossref:
+  chapters: true
+--- 
+
+{{< include ../../latexmacros.qmd >}}
+
+## 푸리에 급수
+
+### 푸리에 급수 {#sec-IntegramTransform_fourier_transform}
+
+::: {.callout-note icon="false"}
+
+#### **푸리에 급수**
+
+::: {#def-IntegralTransform_fourier_series_2}
+
+함수 $f(x)$ 를 아래와 같이 사인 함수와 코사인 함수의 합으로 전개하는 것을 **푸리에 급수 (Fourier series)** 라고 한다.
+
+$$
+f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty a_n \cos (nx) + \sum_{n=1}^\infty b_n \sin (nx).
+$$ {#eq-IntegralTransform_definition_of_fourier_series}
+
+여기서 계수 $a_0,\,a_n,\,b_n$ 은
+
+$$
+a_n =\dfrac{1}{\pi}\int_0^{2\pi} f(s) \cos (ns)\,ds, \qquad n=0,\,1,\,2,\ldots
+$$ {#eq-IntegranTransform_first_coefficients_of_fourier_series}
+
+$$
+b_n = \dfrac{1}{\pi}\int_0^{2\pi} f(s) \sin(ns) \,ds, \qquad n=1,\,2,\ldots .
+$$ {#eq-IntegranTransform_second_coefficients_of_fourier_series}
+
+이다. 물론 이 값이 존재할때에만 의미가 있다.
+:::
+:::
+
+$f(x)$ 가 $[0,\,2\pi]$ 구간에서 유한개의, 유한한 불연속점을 가지며, 극값 역시 유한개이면 푸리에 전개가 가능하다는 것이 알려져 있다. 이 조건을 만족하는 함수를 **piecewise regualar** 하다고 하며 이 조건을 **디리클레 조건(Dirichlet conditions)** 이라고 한다. 우리가 다루는 대부분의 함수는 이 조건을 만족한다. 
+
+푸리에 급수를 복소수로 표현하면
+
+$$
+f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}
+$$ {#eq-IntegralTransform_fourier_transform_in_complex_number}
+
+이며, 여기서
+
+$$
+c_n = \dfrac{1}{2}(a_n-ib_n),\qquad c_{-n} = \dfrac{1}{2}(a_n+ib_n),qquad c_0 = \dfrac{a_0}{2}.
+$$ {#eq-IntegralTransform_coefficients_of_fourier_transform_in_complex_number}
+
+### 푸리에 전개의 스튀름-리우빌 이론 {#sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform}
+
+$[0,\, 2\pi]$ 구간에서 정의된 미분방정식
+
+$$
+-y'' (x) = \lambda  y(x)
+$$
+
+에 경계조건 $y(0)=y(2\pi)$, $y'(0) = y'(2\pi)$ 이 부여되었다면 이 문제는 스튀름-리우빌 문제이며 에르미트 연산자이다. 따라서 $\cos nx\,(n=0,\,1,\ldots)$ 와 $\sin nx\, (n=1,\,2\ldots)$, 혹은 $e^{inx}\,(n=0,\,\pm 1,\ldots)$ 는 완전집합을 이루며, 서로 다른 고유값을 갖는 고유함수는 직교한다. 이 문제에서 내적을 다음과 같이 정의한다. 
+
+$$
+\langle f|g\rangle = \int_0^{2\pi} f^\ast(x)\,g(x)\,dx.
+$$
+
+이 때 $\langle e^{inx} | e^{-inx}\rangle = 2\pi \delta_{n0}$ 이며 $\langle \sin nx | \cos nx \rangle = 0$ 임을 안다. 또한 $n\ne 0$ 에 대해 
+
+$$
+\int_0^{2\pi} \sin^2 nx \,dx = \int_0^{2\pi} \cos^2 nx \, dx = \pi
+$$
+
+이며 $\langle e^{inx}|e^{imx}\rangle = 2\pi \delta_{mn}$ 임도 쉽게 보일 수 있다. 이로부터 우리는 정규직교기저를 다음과 같이 구성 할 수 있다.
+
+$$
+\varphi_0 = \dfrac{1}{\sqrt{2\pi}} ,\quad \varphi_n = \dfrac{\cos nx}{\sqrt{\pi}},\quad \varphi_{-n}= \dfrac{\sin nx}{\sqrt{\pi}},\quad (n=1,\,2,\ldots)
+$$
