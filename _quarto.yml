@@ -24,6 +24,7 @@ book:
       chapters :
       - src/tensor/tensor01.qmd
       - src/tensor/tensor02.qmd
+    
     - part : 군과 대칭
       chapters :
       - src/group/group_introduction.qmd
@@ -65,7 +66,7 @@ bibliography: references.bib
 
 format:
   html:
-    # title-block-banner: true
+    title-block-banner: true
     # include-in-header: 
     #   - html-hacks/load-font-awesome.html
     #   - html-hacks/load-xkcd-font.html
@@ -73,16 +74,28 @@ format:
     # https://quarto.org/docs/output-formats/html-themes.html#overview
     # theme: darkly
 
-    html-math-method: katex
-    theme: 
-      - cosmo
-    #  - r4ds.scss
-    #include-in-header: "plausible.html"
-    fontsize: 0.85em
-    #toc: true
+    theme: cosmo
+    fontsize: 0.9em
+    toc: true
     collapse: true
     # css: styles.css
     number-sections: true
+
+    code-fold: true
+    code-summary: "Show the code"
+  
+    # html-math-method: mathjax
+    html-math-method:
+      method: mathjax
+      url: "https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml-nofont.js"
+    include-in-header:
+      text: |
+        <script>
+        MathJax = { output: { font: 'mathjax-tex' } };
+        </script>
+    # html-math-method: katex
+    css: styles.css
+
   
 # filters:
 #   - diagram

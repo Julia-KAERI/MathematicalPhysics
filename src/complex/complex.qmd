@@ -1,2 +1,0 @@
-# 복소 함수 {.unnumbered}
-

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>12&nbsp; Serre : Linear Representations of Finite Group – 수리물리학</title>
+<title>13&nbsp; Serre : Linear Representations of Finite Group – 수리물리학</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -59,15 +59,14 @@ div.csl-indent {
 <link href="../../src/group/group_continuous_tensor.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-43a0373192759b6edf1e0a6b4240a9ff.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-deb0270857c9bdf5e055ff61468a997e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -95,23 +94,12 @@ div.csl-indent {
     "search-label": "Search"
   }
 }</script>
+<script>
+MathJax = { output: { font: 'mathjax-tex' } };
+</script>
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
-  <script>document.addEventListener("DOMContentLoaded", function () {
- var mathElements = document.getElementsByClassName("math");
- var macros = [];
- for (var i = 0; i < mathElements.length; i++) {
-  var texText = mathElements[i].firstChild;
-  if (mathElements[i].tagName == "SPAN") {
-   katex.render(texText.data, mathElements[i], {
-    displayMode: mathElements[i].classList.contains('display'),
-    throwOnError: false,
-    macros: macros,
-    fleqn: false
-   });
-}}});
-  </script>
-  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml-nofont.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -140,19 +128,20 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-sidebar floating quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <nav class="quarto-secondary-nav">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/group/group_introduction.html">군과 대칭</a></li><li class="breadcrumb-item"><a href="../../src/group/group_serre.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></a></li></ol></nav>
-        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/group/group_introduction.html">군과 대칭</a></li><li class="breadcrumb-item"><a href="../../src/group/group_serre.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -161,9 +150,25 @@ window.Quarto = {
   </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/group/group_introduction.html">군과 대칭</a></li><li class="breadcrumb-item"><a href="../../src/group/group_serre.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></a></li></ol></nav>
+      <h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></h1>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="../../">수리물리학</a> 
@@ -191,10 +196,13 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">벡터해석</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">벡터해석</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/vector_calculus/vectorcalculus.html" class="sidebar-item-text sidebar-link">
@@ -205,160 +213,209 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-2-label">텐서 해석</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">함수와 벡터</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../src/vector_space/vector_space.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">텐서 해석</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/tensor/tensor01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">탠서 해석</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">탠서 해석</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/tensor/tensor02.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">미분형식과 적분형식</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미분형식과 적분형식</span></span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-3-label">군과 대칭</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">군과 대칭</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">군의 기본적인 성질</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">군의 기본적인 성질</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_Lie1_SO.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">리 군과 리 대수 : <span class="math inline">SO(N)</span> 을 중심으로</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">리 군과 리 대수 : <span class="math inline">\(SO(N)\)</span> 을 중심으로</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_representation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">군과 표현</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">군과 표현</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_characters.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">군의 지표</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">군의 지표</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_symmetry_group.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">점군과 공간군</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">점군과 공간군</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_quantum1_schroedinger_equation_group.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">군과 양자역학 I- 대칭과 슈뢰딩거 방정식군</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">군과 양자역학 I- 대칭과 슈뢰딩거 방정식군</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_quantum2_irrep_of_point_group.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">군과 양자역학 II- 결정장 이론과 기약표현</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">군과 양자역학 II- 결정장 이론과 기약표현</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_continuous_tensor.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">연속군과 텐서</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">연속군과 텐서</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_serre.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_aux.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">보충자료</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">보충자료</span></span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-4-label">미분방정식</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">미분방정식</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/differential_equation/ode1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">상미분 방정식 I. 기본개념과 1차, 2차 상미분 방정식</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">상미분 방정식 I. 기본개념과 1차, 2차 상미분 방정식</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/differential_equation/ode2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">상미분 방정식 II. 비제차 비선형 상미분 방정식과 스튀름-리우빌 정리</span></span></a>
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">상미분 방정식 II. 비제차 비선형 상미분 방정식과 스튀름-리우빌 정리</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/differential_equation/pde.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">편미분 방정식의 이론적 배경</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">편미분 방정식의 이론적 배경</span></span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-5-label">복소함수</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">복소함수</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/complex/complex1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">복소 함수의 기초</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">복소 함수의 기초</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/complex/complex2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">특이점과 유수 정리</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">특이점과 유수 정리</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/complex/complex3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">복소함수의 적분과 합</span></span></a>
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">복소함수의 적분과 합</span></span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-6-label">특수함수</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">특수함수</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
       </div>
-      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/special_functions/bessel_functions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">베셀 함수</span></span></a>
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">베셀 함수</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/special_functions/legendre.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">르장드르 다항식과 구면조화함수</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">르장드르 다항식과 구면조화함수</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">적분 변환</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../src/integral_transform/fourier_seires.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">푸리에 급수</span></span></a>
   </div>
 </li>
       </ul>
@@ -369,37 +426,22 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+        <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">목차</h2>
    
   <ul>
-  <li><a href="#sec-Group_Serre_1" id="toc-sec-Group_Serre_1" class="nav-link active" data-scroll-target="#sec-Group_Serre_1"><span class="header-section-number">12.1</span> 선형 표현</a>
+  <li><a href="#sec-Group_Serre_1" id="toc-sec-Group_Serre_1" class="nav-link active" data-scroll-target="#sec-Group_Serre_1"><span class="header-section-number">13.1</span> 선형 표현</a>
   <ul class="collapse">
-  <li><a href="#sec-Group_Serre_1_1" id="toc-sec-Group_Serre_1_1" class="nav-link" data-scroll-target="#sec-Group_Serre_1_1"><span class="header-section-number">12.1.1</span> 정의들</a></li>
+  <li><a href="#sec-Group_Serre_1_1" id="toc-sec-Group_Serre_1_1" class="nav-link" data-scroll-target="#sec-Group_Serre_1_1"><span class="header-section-number">13.1.1</span> 정의들</a></li>
   </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/group/group_introduction.html">군과 대칭</a></li><li class="breadcrumb-item"><a href="../../src/group/group_serre.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></a></li></ol></nav>
-<div class="quarto-title">
-<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Serre : Linear Representations of Finite Group</span></h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <div class="hidden">
@@ -408,27 +450,27 @@ window.Quarto = {
 <!-- \newcommand{\hom}{\text{Hom}}
 \newcommand{\iso}{\text{Iso}}
 \newcommand{\aut}{\text{Aut}} -->
-<p><span class="math display">
+<p><span class="math display">\[
 \DeclarePairedDelimiters{\set}{\{}{\}}
 \DeclareMathOperator*{\argmax}{argmax}
-</span></p>
+\]</span></p>
 </div>
 <blockquote class="blockquote">
-<p><em>이 장에서는 <span class="citation" data-cites="Serre1977Linear">Serre (<a href="#ref-Serre1977Linear" role="doc-biblioref">1977</a>)</span> 의 Part <span class="math inline">\textrm{I}</span> 를 정리한다.</em></p>
+<p><em>이 장에서는 <span class="citation" data-cites="Serre1977Linear">Serre (<a href="#ref-Serre1977Linear" role="doc-biblioref">1977</a>)</span> 의 Part <span class="math inline">\(\textrm{I}\)</span> 를 정리한다.</em></p>
 </blockquote>
-<section id="sec-Group_Serre_1" class="level2" data-number="12.1">
-<h2 data-number="12.1" class="anchored" data-anchor-id="sec-Group_Serre_1"><span class="header-section-number">12.1</span> 선형 표현</h2>
-<section id="sec-Group_Serre_1_1" class="level3" data-number="12.1.1">
-<h3 data-number="12.1.1" class="anchored" data-anchor-id="sec-Group_Serre_1_1"><span class="header-section-number">12.1.1</span> 정의들</h3>
+<section id="sec-Group_Serre_1" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="sec-Group_Serre_1"><span class="header-section-number">13.1</span> 선형 표현</h2>
+<section id="sec-Group_Serre_1_1" class="level3" data-number="13.1.1">
+<h3 data-number="13.1.1" class="anchored" data-anchor-id="sec-Group_Serre_1_1"><span class="header-section-number">13.1.1</span> 정의들</h3>
 <section id="벡터공간과-행렬" class="level4">
 <h4 class="anchored" data-anchor-id="벡터공간과-행렬"><strong>벡터공간과 행렬</strong></h4>
 <ul>
-<li><span class="math inline">\mathbb{C}</span>-벡터 공간 <span class="math inline">V</span> 에 대해 <span class="math inline">V</span> 에서 <span class="math inline">V</span> 로의 선형사상의 집합을 <span class="math inline">\mathcal{L}(V)</span>, 동형사상의 집합을 <span class="math inline">\text{GL}(V)</span> 라고 한다.</li>
-<li><span class="math inline">A\in \text{GL}(V)</span> 이면 <span class="math inline">A^{-1}\in \text{GL}(V)</span> 이다.</li>
-<li><span class="math inline">V</span> 가 <span class="math inline">n</span> 개의 유한 기저 <span class="math inline">\mathcal{B}=(e_i)</span> 를 가지면 <span class="math inline">A\in \mathcal{L}(V)</span> 는 <span class="math inline">n\times n</span> 행렬로 표현된다. 이 행렬을 <span class="math inline">[A]_\mathcal{B}</span>, 혹은 혼동의 여지가 없을 경우 단순히 <span class="math inline">A</span> 라고 표기한다. 행렬 <span class="math inline">A</span> 의 <span class="math inline">i</span> 행 <span class="math inline">j</span> 열 성분을 <span class="math inline">A_{ij}</span> 라고 쓴다.</li>
-<li><span class="math inline">A(e_i) = \sum_i A_{ij}e_i</span> 이다.</li>
-<li><span class="math inline">A\in \mathcal{L}(V)</span> 가 동형사상인 것과 <span class="math inline">\det (A)\ne 0</span> 인것은 동치이다.</li>
-<li>따라서 <span class="math inline">\text{GL}(V)</span> 는 <span class="math inline">n</span> 차 정사각행렬과 동등하다.</li>
+<li><span class="math inline">\(\mathbb{C}\)</span>-벡터 공간 <span class="math inline">\(V\)</span> 에 대해 <span class="math inline">\(V\)</span> 에서 <span class="math inline">\(V\)</span> 로의 선형사상의 집합을 <span class="math inline">\(\mathcal{L}(V)\)</span>, 동형사상의 집합을 <span class="math inline">\(\text{GL}(V)\)</span> 라고 한다.</li>
+<li><span class="math inline">\(A\in \text{GL}(V)\)</span> 이면 <span class="math inline">\(A^{-1}\in \text{GL}(V)\)</span> 이다.</li>
+<li><span class="math inline">\(V\)</span> 가 <span class="math inline">\(n\)</span> 개의 유한 기저 <span class="math inline">\(\mathcal{B}=(e_i)\)</span> 를 가지면 <span class="math inline">\(A\in \mathcal{L}(V)\)</span> 는 <span class="math inline">\(n\times n\)</span> 행렬로 표현된다. 이 행렬을 <span class="math inline">\([A]_\mathcal{B}\)</span>, 혹은 혼동의 여지가 없을 경우 단순히 <span class="math inline">\(A\)</span> 라고 표기한다. 행렬 <span class="math inline">\(A\)</span> 의 <span class="math inline">\(i\)</span> 행 <span class="math inline">\(j\)</span> 열 성분을 <span class="math inline">\(A_{ij}\)</span> 라고 쓴다.</li>
+<li><span class="math inline">\(A(e_i) = \sum_i A_{ij}e_i\)</span> 이다.</li>
+<li><span class="math inline">\(A\in \mathcal{L}(V)\)</span> 가 동형사상인 것과 <span class="math inline">\(\det (A)\ne 0\)</span> 인것은 동치이다.</li>
+<li>따라서 <span class="math inline">\(\text{GL}(V)\)</span> 는 <span class="math inline">\(n\)</span> 차 정사각행렬과 동등하다.</li>
 </ul>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -441,24 +483,24 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <div id="def-Group_Serre_linear_representation" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 12.1</strong></span> 벡터공간 <span class="math inline">V</span> 와 유한군 <span class="math inline">G</span> 에 대해 <span class="math inline">\rho\in \text{Hom}(G,\,GL(V))</span> 를 <span class="math inline">G</span> 의 <span class="math inline">V</span> 에서의 <strong>선형 표현 (linear representation)</strong> 이라고 한다. <span class="math inline">G,\,V</span> 에 대한 선형 표현 <span class="math inline">\rho</span> 가 있을 때 <span class="math inline">V</span> 를 <span class="math inline">G</span> 에 대한 <strong>표현 공간 (representation space)</strong> 혹은 그냥 <strong>표현 (representation)</strong> 이라고 한다.</p>
+<p><span class="theorem-title"><strong>정의 13.1</strong></span> 벡터공간 <span class="math inline">\(V\)</span> 와 유한군 <span class="math inline">\(G\)</span> 에 대해 <span class="math inline">\(\rho\in \text{Hom}(G,\,GL(V))\)</span> 를 <span class="math inline">\(G\)</span> 의 <span class="math inline">\(V\)</span> 에서의 <strong>선형 표현 (linear representation)</strong> 이라고 한다. <span class="math inline">\(G,\,V\)</span> 에 대한 선형 표현 <span class="math inline">\(\rho\)</span> 가 있을 때 <span class="math inline">\(V\)</span> 를 <span class="math inline">\(G\)</span> 에 대한 <strong>표현 공간 (representation space)</strong> 혹은 그냥 <strong>표현 (representation)</strong> 이라고 한다.</p>
 </div>
 </div>
 </div>
 <p>다음은 쉽게 보일 수 있다.</p>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="prp-Group_Serre_basic_properties_of_representation" class="theorem proposition">
-<p><span class="theorem-title"><strong>명제 12.1</strong></span> <a href="#def-Group_Serre_linear_representation" class="quarto-xref">정의&nbsp;<span>12.1</span></a> 로부터 모든 <span class="math inline">a,\,b\in G</span> 에 대해 다음이 성립한다.</p>
-<p><span class="math display">
+<p><span class="theorem-title"><strong>명제 13.1</strong></span> <a href="#def-Group_Serre_linear_representation" class="quarto-xref">정의&nbsp;<span>13.1</span></a> 로부터 모든 <span class="math inline">\(a,\,b\in G\)</span> 에 대해 다음이 성립한다.</p>
+<p><span class="math display">\[
 \rho(ab)=\rho(a)\rho(b),\qquad \rho(1_G)= I,\qquad \rho(a^{-1}) = (\rho(a))^{-1}
-</span></p>
+\]</span></p>
 </div>
 </div>
 <p><br></p>
-<p><span class="math inline">V</span> 가 <span class="math inline">n</span> 차원 벡터공간일 때 우리는 <span class="math inline">n</span> 차 표현을 생각한다고 한다. <span class="math inline">\mathcal{B}=(e_i)</span> 가 <span class="math inline">V</span> 의 기저이고 <span class="math inline">a \in G</span> 에 대해 <span class="math inline">\rho(a)</span> 의 이 기저에서의 행렬표현을 <span class="math inline">[\rho(s)]_\mathcal{B}</span> 라고 하면</p>
-<p><span class="math display">
+<p><span class="math inline">\(V\)</span> 가 <span class="math inline">\(n\)</span> 차원 벡터공간일 때 우리는 <span class="math inline">\(n\)</span> 차 표현을 생각한다고 한다. <span class="math inline">\(\mathcal{B}=(e_i)\)</span> 가 <span class="math inline">\(V\)</span> 의 기저이고 <span class="math inline">\(a \in G\)</span> 에 대해 <span class="math inline">\(\rho(a)\)</span> 의 이 기저에서의 행렬표현을 <span class="math inline">\([\rho(s)]_\mathcal{B}\)</span> 라고 하면</p>
+<p><span class="math display">\[
 \forall s,\,t\in G,\, [\rho(st)]_\mathcal{B} = [\rho(s)]_\mathcal{B}[\rho(t)]_\mathcal{B}
-</span></p>
+\]</span></p>
 <p>이어야 한다.</p>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -471,28 +513,28 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <div id="def-Group_Serre_similar_representation" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 12.2</strong></span> <span class="math inline">\rho\in \text{Hom}(G,\,V)</span>, <span class="math inline">\rho'\in \text{Hom}(G,\,V')</span> 일 때 어떤 동형사상 <span class="math inline">\tau\in \text{Iso}(V,\,V')</span> 이 존재하여 각각의 <span class="math inline">g\in G</span> 에 대해</p>
-<p><span class="math display">
+<p><span class="theorem-title"><strong>정의 13.2</strong></span> <span class="math inline">\(\rho\in \text{Hom}(G,\,V)\)</span>, <span class="math inline">\(\rho'\in \text{Hom}(G,\,V')\)</span> 일 때 어떤 동형사상 <span class="math inline">\(\tau\in \text{Iso}(V,\,V')\)</span> 이 존재하여 각각의 <span class="math inline">\(g\in G\)</span> 에 대해</p>
+<p><span class="math display">\[
 \tau \circ \rho(g) = \rho'(g)\circ \tau
-</span></p>
-<p>일 때 <span class="math inline">\rho</span> 와 <span class="math inline">\rho'</span> 은 <strong>닮았다 (be similar)</strong> 라고 하고 <span class="math inline">\rho \sim \rho'</span> 으로 표기한다.</p>
+\]</span></p>
+<p>일 때 <span class="math inline">\(\rho\)</span> 와 <span class="math inline">\(\rho'\)</span> 은 <strong>닮았다 (be similar)</strong> 라고 하고 <span class="math inline">\(\rho \sim \rho'\)</span> 으로 표기한다.</p>
 </div>
 </div>
 </div>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="prp-Group_Serre_similar_representation" class="theorem proposition">
-<p><span class="theorem-title"><strong>명제 12.2</strong></span> <span class="math inline">\rho,\,\rho'</span> 이 <a href="#def-Group_Serre_similar_representation" class="quarto-xref">정의&nbsp;<span>12.2</span></a> 와 같고 닮았다고 하자. <span class="math inline">\rho,\,\rho'</span> 의 <span class="math inline">g\in G</span> 에 대한 행렬표현을 <span class="math inline">R_g,\,R'_g</span> 라고 하면 각각의 <span class="math inline">g\in G</span> 에 대해</p>
-<p><span class="math display">
+<p><span class="theorem-title"><strong>명제 13.2</strong></span> <span class="math inline">\(\rho,\,\rho'\)</span> 이 <a href="#def-Group_Serre_similar_representation" class="quarto-xref">정의&nbsp;<span>13.2</span></a> 와 같고 닮았다고 하자. <span class="math inline">\(\rho,\,\rho'\)</span> 의 <span class="math inline">\(g\in G\)</span> 에 대한 행렬표현을 <span class="math inline">\(R_g,\,R'_g\)</span> 라고 하면 각각의 <span class="math inline">\(g\in G\)</span> 에 대해</p>
+<p><span class="math display">\[
 TR_g = R'_gT
-</span></p>
-<p>를 만족하는 행렬 <span class="math inline">T</span> 가 존재한다.</p>
+\]</span></p>
+<p>를 만족하는 행렬 <span class="math inline">\(T\)</span> 가 존재한다.</p>
 </div>
 </div>
 <div class="proof">
-<p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">V</span> 의 기저 <span class="math inline">\mathcal{B}</span> 와 <span class="math inline">V'</span> 의 기저 <span class="math inline">\mathcal{B}'</span> 에 대해 <span class="math inline">R_g=[\rho (g)]_\mathcal{B}</span>, <span class="math inline">R'_g =[\rho(g)]_{\mathcal{B}'}</span> 이다. <span class="math inline">T=[\tau]_\mathcal{B}^{\mathcal{B}'}</span> 라고 하면</p>
-<p><span class="math display">
+<p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(V\)</span> 의 기저 <span class="math inline">\(\mathcal{B}\)</span> 와 <span class="math inline">\(V'\)</span> 의 기저 <span class="math inline">\(\mathcal{B}'\)</span> 에 대해 <span class="math inline">\(R_g=[\rho (g)]_\mathcal{B}\)</span>, <span class="math inline">\(R'_g =[\rho(g)]_{\mathcal{B}'}\)</span> 이다. <span class="math inline">\(T=[\tau]_\mathcal{B}^{\mathcal{B}'}\)</span> 라고 하면</p>
+<p><span class="math display">\[
 [\tau \circ \rho(g)]
-</span></p>
+\]</span></p>
 </div>
 
 
@@ -584,8 +626,7 @@ Serre, Jean-Pierre. 1977. <em>Linear Representations of Finite Groups</em>. Vol.
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -594,69 +635,8 @@ Serre, Jean-Pierre. 1977. <em>Linear Representations of Finite Groups</em>. Vol.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -670,7 +650,6 @@ Serre, Jean-Pierre. 1977. <em>Linear Representations of Finite Groups</em>. Vol.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -833,54 +812,44 @@ Serre, Jean-Pierre. 1977. <em>Linear Representations of Finite Groups</em>. Vol.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -979,18 +948,15 @@ Serre, Jean-Pierre. 1977. <em>Linear Representations of Finite Groups</em>. Vol.
     }
   });
   </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
-  </script>
-<nav class="page-navigation" aria-label="Page">
+<nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="../../src/group/group_continuous_tensor.html" class="pagination-link" aria-label="연속군과 텐서">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">연속군과 텐서</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">연속군과 텐서</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../../src/group/group_aux.html" class="pagination-link" aria-label="보충자료">
-        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">보충자료</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">보충자료</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

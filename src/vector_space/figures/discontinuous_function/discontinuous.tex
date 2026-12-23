@@ -1,0 +1,55 @@
+\documentclass[border=10pt,tikz]{standalone}
+\usepackage{amsmath} % for \dfrac
+\usepackage{physics}
+\usepackage{tikz,pgfplots}
+\usepackage{tikz-3dplot}
+\usepackage[outline]{contour} % glow around text
+\usetikzlibrary{angles,quotes} % for pic (angle labels)
+\usetikzlibrary{arrows,arrows.meta}
+\usetikzlibrary{calc}
+\usetikzlibrary{decorations.markings}
+\tikzset{>=latex} % for LaTeX arrow head
+\usepackage{xcolor}
+\colorlet{mygreen}{green!45!black}
+\colorlet{myviolet}{violet!90}
+\colorlet{myred}{red!70!black}
+\colorlet{myblue}{blue!70!black}
+\colorlet{lightgreen}{green!60!black!70}
+\begin{document}
+\begin{tikzpicture}
+  \begin{axis}[
+    axis lines=middle,          % 축을 가운데(원점 교차)에 배치
+    xmin=-4, xmax=4,
+    ymin=-3, ymax=3,
+    xlabel={},
+    ylabel={},
+    xlabel style={at={(ticklabel* cs:1)}, anchor=west},
+    ylabel style={at={(ticklabel* cs:1)}, anchor=south},
+    xtick = \empty,
+    ytick = \empty,
+    grid=both,
+    grid style={dotted, gray},
+  ]
+    \addplot[domain=-pi:pi, samples=200, thick, myblue] 
+    {
+        sin(1*deg(x))/1 + sin(3*deg(x))/3 + sin(5*deg(x))/5
+        };
+    \addplot[domain=-pi:pi, samples=200, thick, myviolet] 
+    {
+        (sin(1*deg(x))/1 + sin(3*deg(x))/3 + sin(5*deg(x))/5 + sin(7*deg(x))/7 + sin(9*deg(x))/9 )*1.5
+        };
+    \addplot[domain=-pi:pi, samples=200, thick, mygreen] 
+    {
+        (sin(1*deg(x))/1 + sin(3*deg(x))/3 + sin(5*deg(x))/5 + sin(7*deg(x))/7 + sin(9*deg(x))/9 + sin(11*deg(x))/11 + sin(13*deg(x))/13)*2
+        };
+    \addplot[domain=-pi:pi, samples=200, thick, myred] 
+    {
+        (sin(1*deg(x))/1 + sin(3*deg(x))/3 + sin(5*deg(x))/5 + sin(7*deg(x))/7 + sin(9*deg(x))/9 + sin(11*deg(x))/11 + sin(13*deg(x))/13 + sin(15*deg(x))/15 + sin(17*deg(x))/17)*2.5
+        };
+
+    \node [below] at (axis cs: pi, 0) {$\pi$};
+    \node [above] at (axis cs: -pi, 0) {$-\pi$};
+  \end{axis}
+\end{tikzpicture}
+
+\end{document}
