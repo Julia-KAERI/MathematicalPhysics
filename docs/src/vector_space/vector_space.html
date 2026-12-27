@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +59,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../src/vector_calculus/vectorcalculus.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-deb0270857c9bdf5e055ff61468a997e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7a627ccb779a4a431ef462281a400409.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -112,17 +132,17 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-sidebar floating slimcontent quarto-light">
+<body class="nav-sidebar floating slimcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html">함수와 벡터</a></li><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html">함수와 벡터</a></li><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -133,7 +153,7 @@ window.Quarto = {
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html">함수와 벡터</a></li><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></a></li></ol></nav>
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html">함수와 벡터</a></li><li class="breadcrumb-item"><a href="../../src/vector_space/vector_space.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></a></li></ol></nav>
       <h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">함수의 벡터공간</span></h1>
                       </div>
   </div>
@@ -149,7 +169,7 @@ window.Quarto = {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="../../">수리물리학</a> 
@@ -177,13 +197,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">벡터해석</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">벡터해석</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/vector_calculus/vectorcalculus.html" class="sidebar-item-text sidebar-link">
@@ -194,13 +211,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">함수와 벡터</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">함수와 벡터</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/vector_space/vector_space.html" class="sidebar-item-text sidebar-link active">
@@ -211,13 +225,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">텐서 해석</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">텐서 해석</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/tensor/tensor01.html" class="sidebar-item-text sidebar-link">
@@ -234,13 +245,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">군과 대칭</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">군과 대칭</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/group/group_introduction.html" class="sidebar-item-text sidebar-link">
@@ -305,13 +313,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">미분방정식</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">미분방정식</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/differential_equation/ode1.html" class="sidebar-item-text sidebar-link">
@@ -334,13 +339,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">복소함수</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">복소함수</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/complex/complex1.html" class="sidebar-item-text sidebar-link">
@@ -363,13 +365,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">특수함수</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">특수함수</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/special_functions/bessel_functions.html" class="sidebar-item-text sidebar-link">
@@ -386,13 +385,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
- <span class="menu-text">적분 변환</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="토글 섹션">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">적분 변환</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/integral_transform/fourier_seires.html" class="sidebar-item-text sidebar-link">
@@ -407,7 +403,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">목차</h2>
    
   <ul>
@@ -419,13 +415,28 @@ window.Quarto = {
   <li><a href="#sec-VFS_bessel_inequality" id="toc-sec-VFS_bessel_inequality" class="nav-link" data-scroll-target="#sec-VFS_bessel_inequality"><span class="header-section-number">2.1.4</span> 베셀 부등식</a></li>
   <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul></li>
-  <li><a href="#그람-슈미트-직교화" id="toc-그람-슈미트-직교화" class="nav-link" data-scroll-target="#그람-슈미트-직교화"><span class="header-section-number">2.2</span> 그람-슈미트 직교화</a></li>
-  <li><a href="#연산자" id="toc-연산자" class="nav-link" data-scroll-target="#연산자"><span class="header-section-number">2.3</span> 연산자</a></li>
+  <li><a href="#그람-슈미트-직교화" id="toc-그람-슈미트-직교화" class="nav-link" data-scroll-target="#그람-슈미트-직교화"><span class="header-section-number">2.2</span> 그람-슈미트 직교화</a>
+  <ul class="collapse">
+  <li><a href="#연습문제-1" id="toc-연습문제-1" class="nav-link" data-scroll-target="#연습문제-1">연습문제</a></li>
+  </ul></li>
+  <li><a href="#연산자" id="toc-연산자" class="nav-link" data-scroll-target="#연산자"><span class="header-section-number">2.3</span> 연산자</a>
+  <ul class="collapse">
+  <li><a href="#sec-VFS_operators" id="toc-sec-VFS_operators" class="nav-link" data-scroll-target="#sec-VFS_operators"><span class="header-section-number">2.3.1</span> 연산자</a></li>
+  <li><a href="#sec-VFS_commutator" id="toc-sec-VFS_commutator" class="nav-link" data-scroll-target="#sec-VFS_commutator"><span class="header-section-number">2.3.2</span> 교환자</a></li>
+  <li><a href="#sec-VFS_identity_inverse_adjoint_opertors" id="toc-sec-VFS_identity_inverse_adjoint_opertors" class="nav-link" data-scroll-target="#sec-VFS_identity_inverse_adjoint_opertors"><span class="header-section-number">2.3.3</span> 항등연산자, 역연산자, 수반연산자</a></li>
+  <li><a href="#sec-VFS_basis_expansion_of_operators" id="toc-sec-VFS_basis_expansion_of_operators" class="nav-link" data-scroll-target="#sec-VFS_basis_expansion_of_operators"><span class="header-section-number">2.3.4</span> 연산자의 기저 전개</a></li>
+  <li><a href="#sec-VFS_basis_expansion_of_adjoint_operators" id="toc-sec-VFS_basis_expansion_of_adjoint_operators" class="nav-link" data-scroll-target="#sec-VFS_basis_expansion_of_adjoint_operators"><span class="header-section-number">2.3.5</span> 수반연산자의 기저 전개</a></li>
+  <li><a href="#연습문제-2" id="toc-연습문제-2" class="nav-link" data-scroll-target="#연습문제-2">연습문제</a></li>
+  </ul></li>
+  <li><a href="#sec-VFS_hermitian_operators" id="toc-sec-VFS_hermitian_operators" class="nav-link" data-scroll-target="#sec-VFS_hermitian_operators"><span class="header-section-number">2.4</span> 에르미트 연산자</a>
+  <ul class="collapse">
+  <li><a href="#연습문제-3" id="toc-연습문제-3" class="nav-link" data-scroll-target="#연습문제-3">연습문제</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block page-columns page-full" id="quarto-document-content">
+<main class="content quarto-banner-title-block page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -522,7 +533,7 @@ f=\sum_\mu a_\mu \phi_\mu,\qquad g=\sum_\nu b_\nu  \phi_\nu
 <p><span id="eq-VFS_bessel_inequality_0"><span class="math display">\[
 \langle f|f\rangle \ge \sum_n |a_n|^2
 \tag{2.5}\]</span></span></p>
-<p>임을 말한다. 아래의 항등식으로부터 이를 증명 할 수 있다(<a href="#exr-VFS_arfken_5_1_7" class="quarto-xref">연습문제&nbsp;<span>2.7</span></a>).</p>
+<p>임을 말한다. 아래의 항등식으로부터 이를 증명 할 수 있다(<a href="#exr-arfken_5_1_7" class="quarto-xref">연습문제&nbsp;<span>2.7</span></a>).</p>
 <p><span id="eq-VFS_bessel_inequality_1"><span class="math display">\[
 I = \left\langle  f- \sum_i a_i \phi_i \right|\left. f-\sum_j a_j \phi_j \right\rangle \ge 0
 \tag{2.6}\]</span></span></p>
@@ -597,7 +608,7 @@ c_k (t) = \int_{a}^b \varphi^\ast (s)\delta (s-t)\,ds = \varphi^\ast(t)
 <section id="연습문제" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="연습문제">연습문제</h3>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_1" class="theorem exercise">
+<div id="exr-arfken_5_1_1" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.1 (Arfken 5.1.1)</strong></span> 함수 <span class="math inline">\(f(x)\)</span> 가 다음과 같은 급수로 전개된다.</p>
 <p><span class="math display">\[
 f(x) = \sum_{n=0}^\infty a_n \varphi_n (x).
@@ -613,7 +624,7 @@ f(x) = \sum_{n=0}^\infty a_n \varphi_n (x).
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_2" class="theorem exercise">
+<div id="exr-arfken_5_1_2" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.2 (Arfken 5.1.2)</strong></span> <span class="math inline">\(f(x)\)</span> 가 유한개의 기저 함수 <span class="math inline">\(\varphi_i(x)\)</span> 의 집합에 의해 다음과 같이 표현된다.</p>
 <p><span class="math display">\[
 f(x) = \sum_{i=1}^N c_i \varphi_i(x).
@@ -634,7 +645,7 @@ f(x) = \sum_i^N c_i \varphi_i (x) = \sum_i^N c'_i \varphi_i(x)
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_3" class="theorem exercise">
+<div id="exr-arfken_5_1_3" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.3 (Arfken 5.1.3)</strong></span> 함수 <span class="math inline">\(f(x)\)</span> 는 근사적으로 <span class="math inline">\([0,\,1]\)</span> 구간에서 <span class="math inline">\(\sum_{i=0}^{n-1} c_i x^i\)</span> 이다. 제곱평균오차를 최소화 하는 것은 다음과 같이 정의된 행렬 <span class="math inline">\(\boldsymbol{A}\)</span> 와 벡터 <span class="math inline">\(\boldsymbol{b}\)</span> 에 대해 <span class="math inline">\(\boldsymbol{Ac}=\boldsymbol{b}\)</span> 를 만족하는 <span class="math inline">\(\boldsymbol{c}\)</span> 를 찾는 것임을 보여랴.</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -661,7 +672,7 @@ E&amp;= \int_0^1 \left|f(x)-\sum_{i} c_i x^i\right|^2 \, dx \\[0.3em]
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_4" class="theorem exercise">
+<div id="exr-arfken_5_1_4" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.4 (Arfken 5.1.4)</strong></span> 함수 <span class="math inline">\(F(x)\)</span> 는 다음과 같이 전개된다.</p>
 <p><span class="math display">\[
 F(x) = \sum_{n=0}^\infty a_n \varphi_n (x),\qquad \text{where } a_n = \int_a^b F(x)\,\varphi_+n (x)\, w(x)\, dx.
@@ -692,7 +703,7 @@ c_j = \int_a^b F(x)\,\varphi_j(x)\,w(x)\,dx = a_j.
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_5" class="theorem exercise">
+<div id="exr-arfken_5_1_5" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.5 (Arfken 5.1.5)</strong></span> <a href="#exm-VFS_expansion_of_a_discontinuous_function" class="quarto-xref">예제&nbsp;<span>2.2</span></a> 로 부터</p>
 <p><span class="math display">\[
 f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\dfrac{h}{2}, &amp; -\pi &lt; x &lt; 0\end{array}\right\} = \dfrac{2h}{\pi}\sum_{n=0}^\infty \dfrac{\sin (2n+1)x}{2n+1}.
@@ -723,7 +734,7 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_6" class="theorem exercise">
+<div id="exr-arfken_5_1_6" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.6 (Arfken 5.1.6)</strong></span> 다음 항등식으로부터 슈바르츠 부등식을 유도하라.</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -741,7 +752,7 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-VFS_arfken_5_1_7" class="theorem exercise">
+<div id="exr-arfken_5_1_7" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 2.7 (Arfken 5.1.7)</strong></span> <a href="#eq-VFS_bessel_inequality_1" class="quarto-xref">식&nbsp;<span>2.6</span></a> 을 이용하여 베셀 부등식(<a href="#eq-VFS_bessel_inequality_0" class="quarto-xref">식&nbsp;<span>2.5</span></a>) 을 보여라.</p>
 </div>
 </div>
@@ -760,18 +771,399 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
 <p><br></p>
 </section>
 </section>
-<section id="그람-슈미트-직교화" class="level2" data-number="2.2">
+<section id="그람-슈미트-직교화" class="level2 page-columns page-full" data-number="2.2">
 <h2 data-number="2.2" class="anchored" data-anchor-id="그람-슈미트-직교화"><span class="header-section-number">2.2</span> 그람-슈미트 직교화</h2>
 <p>우리가 다루는 전개와 변환에서 중요한 것은 유용한 정규직교 함수 집합의 가용성이다. 직교하지도 정규화되지도 않은 함수 집합을 이용하여 동일한 함수 공간을 아우르는 정규직교집합을 구성할 수 있는 과정 가운데 하나가 소위 <strong>그람-슈미트 직교화(Gram‐Schmidt orthogonalization)</strong> 과정이다. 주어진 함수의 집합 <span class="math inline">\(\{\chi_\mu | \mu =0,\,1,\ldots, N\}\)</span> 의 집합에 대해 <span class="math inline">\(\chi_0,\ldots,\, \chi_k\)</span> 를 이용하여 <span class="math inline">\(\varphi_k\)</span> 를 구성하며, 이렇게 구성된 <span class="math inline">\(\{\varphi_\nu\}\)</span> 는 정규직교함수의 집합이다. 그 과정은 다음과 같다.</p>
 <p>(<span class="math inline">\(1\)</span>) <span class="math inline">\(\varphi_0 = \dfrac{\chi_0}{|\chi_0|}\)</span> 로 잡는다</p>
 <p>(<span class="math inline">\(2\)</span>) <span class="math inline">\(\varphi_0,\ldots,\,\varphi_\nu\)</span> 가 서로 정규직교인 벡터라고 하자. 이 때 <span class="math inline">\(\psi_{\nu+1} = \chi_{\nu+1} - \sum_{\mu=1}^\nu a_\mu \varphi_{\mu}\)</span> 로 잡는다. 여기서 <span class="math inline">\(a_{\mu}=\langle \varphi_\mu|\chi_{\nu+1}\rangle\)</span> 이다. 그렇다면 <span class="math inline">\(\lambda\le \nu+1\)</span> 에 대해 <span class="math inline">\(\langle \varphi_\lambda |\chi_{\nu+1}\rangle = 0\)</span> 이므로 <span class="math inline">\(\psi_{\nu+1}\)</span> 은 <span class="math inline">\(\varphi_0,\ldots,\,\varphi_\nu\)</span> 과 서로 직교한다. 이제 <span class="math inline">\(\varphi_{\nu+1} = \psi_\nu/|\psi_\nu|\)</span> 로 정하면 <span class="math inline">\(\{\varphi_0,\ldots,\,\varphi_{\nu+1}\}\)</span> 은 정규직교함수의 집합이다.</p>
 <p>이 과정을 통해 유한개의 함수로부터 정규직교함수의 집합을 얻을 수 있다.</p>
+<br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-VFS_legendre_polynomials" class="theorem example">
+<p><span class="theorem-title"><strong>예제 2.4 (르장드르 다항식)</strong></span> 위에서 <span class="math inline">\(\chi_\mu = x^\mu\)</span> 로 잡고 내적을 다음과 같이 정의하자.</p>
+<p><span class="math display">\[
+\langle f|g \rangle = \int_{-1}^{1} f^\ast(x) \,g(x)\,dx.
+\]</span></p>
+<p><span class="math inline">\(\chi_\mu\)</span> 가 실함수이므로 내적의 <span class="math inline">\(f^\ast = f\)</span> 로 놓아도 무방하다. 이로부터</p>
+<p><span class="math display">\[
+\varphi_0 (x) = \dfrac{1}{\sqrt{\int_{-1}^1 1\,dx}} = \dfrac{1}{\sqrt{2}}.
+\]</span></p>
+<p><span class="math inline">\(\psi_1(x) = x - a\)</span> 로 놓으면 <span class="math inline">\(\int_{-1}^1 \varphi_0(x) \psi_1(x) \,dx = 0\)</span> 으로부터 <span class="math inline">\(a=0\)</span> 을 얻는다. 정규화 조건으로부터 <span class="math inline">\(\varphi_1(x) = \sqrt{3/2}x\)</span>.</p>
+<p><span class="math inline">\(\psi_2(x) = x^2 - a\varphi_1(x) -b\)</span> 로 놓고 <span class="math inline">\(\varphi_0\)</span> 과의 직교조건으로부터 <span class="math inline">\(b=1/3\)</span>, <span class="math inline">\(\varphi_1\)</span> 과의 직교조건으로 부터 <span class="math inline">\(a=0\)</span>. 정규화 조건으로부터 <span class="math inline">\(\varphi_2(x) = \frac{3\sqrt{5}}{2\sqrt{2}}\left(x^2-\frac{1}{3}\right)\)</span>.</p>
+<p>같은 방법으로 <span class="math inline">\(\varphi_3(x) = \sqrt{\frac{7}{2}}\left(\frac{5}{2}x^3-\frac{3}{2}x\right)\)</span> 를 구할 수 있다. <a href="../../src/special_functions/legendre.html">르장드르 다항식과 구면조화함수</a> 에서 우리는 이 <span class="math inline">\(\varphi_n(x)\)</span> 가 르장드르 다항식 <span class="math inline">\(P_n(x)\)</span> 와 다음의 관계가 있음을 알게 될 것이다.</p>
+<p><span class="math display">\[
+\varphi_n(x) = \sqrt{\dfrac{2n+1}{2}} P_n(x).
+\]</span></p>
+</div>
+</div>
+<section id="연습문제-1" class="level3 unnumbered page-columns page-full">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-1">연습문제</h3>
+<div class="page-columns page-full"><p></p><div class="no-row-height column-margin column-container"><span class="margin-aside"><span class="math inline">\(^2\)</span> 여기서 <span class="math inline">\(P^\ast_n(x)\)</span> 를 이동 르장드르 다항식 (shifted Legendre polynomials) 이라고 하며 <span class="math inline">\([-1,\,1]\)</span> 에서 정의된 르장드르 다항식을 <span class="math inline">\([0,\,1]\)</span> 구간으로 변경시킨 것이다. 여기서 <span class="math inline">\(^\ast\)</span> 는 복소 켤레가 아니다.</span></div></div>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_2_1" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.8 (Arfken 5.2.1)</strong></span> 그람-슈미트 직교화를 따라 집합 <span class="math inline">\([1,\,x,\,x^2,\ldots]\)</span> 로부터 <span class="math inline">\([0,\,1]\)</span> 구간에서 단위 무게함수에 대해 직교하는 다항식의 집합 <span class="math inline">\(P^\ast_n (x)\)</span> 를 구하라<span class="math inline">\(^2\)</span>. <span class="math inline">\(P_n^\ast(1) = 1\)</span> 이 되도록 스케일을 조정하라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(P^\ast_0(x) = (\int_0^1 1\,dx)/(\int_0^1 1\,dx)=1\)</span></p>
+<p><span class="math inline">\(\psi_1 = x-a\)</span> 에 대해 <span class="math inline">\(\int_0^1 P_0^\ast(x) \psi_1(x)\,dx=0\)</span> 이려면 <span class="math inline">\(a=1/2\)</span> 이며, <span class="math inline">\(P_1^\ast (x) = c_1\psi_1\)</span> 이다. <span class="math inline">\(P_1^\ast (1)= 1\)</span> 이 되도록 스케일을 조정하면 <span class="math inline">\(c_1= 2\)</span> 이므로 <span class="math inline">\(P_1^\ast(x) = 2x-1\)</span>.</p>
+<p><span class="math inline">\(\psi_2 = x^2 + a(2x-1) + b\)</span> 에 대해 <span class="math inline">\(\int_0^1 \psi_2(x)P_0^\ast(x) = 0\)</span> 이어야 하므로 <span class="math inline">\(b=-1/3\)</span>, <span class="math inline">\(\int_0^1 \psi_2(x)P_1^\ast (x) = 0\)</span> 이어야 하므로 <span class="math inline">\(a=-1/2\)</span>, 따라서 <span class="math inline">\(\psi_2(x) = x^2 - x +1/6\)</span>. <span class="math inline">\(P_2^\ast (x) = d\psi_2(x)\)</span> 이며 <span class="math inline">\(P_2^\ast (1) = 1\)</span> 이어야 하므로 <span class="math inline">\(d=6\)</span>. 즉 <span class="math inline">\(P_2^\ast (x) = 6x^2-6x+1\)</span>.</p>
+<p>같은 방법으로 <span class="math inline">\(P_3^\ast (x) = 20x^3-30x^2+12x-1\)</span> 임을 보일 수 있다. 이를 정리하면</p>
+<p><span id="eq-VFS_shifted_legendre_polynomials"><span class="math display">\[
+\begin{aligned}
+P^\ast_0(x) &amp;= 1, \\[0.3em]
+P^\ast_1(x) &amp;= 2x-1, \\[0.3em]
+P^\ast_2(x) &amp;= 6x^2-6x+1, \\[0.3em]
+P^\ast_3(x) &amp;= 20x^3 - 30x^2 + 12x -1.
+\end{aligned}
+\tag{2.9}\]</span></span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_2_2" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.9 (Arfken 5.2.2)</strong></span> 그람-슈미트 직교화를 이용하여 첫번째 세 라게르 다항식(Laguerre polynomials) 를 구하라 :</p>
+<p><span class="math display">\[
+u_n(x) = x^n,\quad n=0,1,2\ldots,\quad 0\le x &lt; \infty,\quad w(x) = e^{-x}.
+\]</span></p>
+<p>관습적으로 다음의 직교 조건을 요구한다.</p>
+<p><span class="math display">\[
+\int_{0}^\infty L_m(x) L_n (x) e^{-x} \,dx = \delta_{mn}
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>자연수 <span class="math inline">\(k\)</span> 에 대해 <span class="math inline">\(\int_0^\infty x^k e^{-x}\,dx = k!\)</span> 임을 이용한다. <span class="math inline">\(u_0(x)=1\)</span> 과 직교조건으로부터 <span class="math inline">\(L_0 (x) = 1\)</span>.</p>
+<p><span class="math inline">\(u_1(x) = x\)</span> 로부터 <span class="math inline">\(\psi_1(x) = x-au_0(x) = x-a\)</span> 라고 하자. <span class="math inline">\(\int_0^\infty \psi_1(x)u_0(x) e^{-x}\,dx = 0\)</span> 이어야 하므로 <span class="math inline">\(a=1\)</span>. <span class="math inline">\(L_1(x) = c(x-1)\)</span> 로 놓고 직교 조건을 구하면 <span class="math inline">\(c=\pm 1\)</span>. 관례적으로 <span class="math inline">\(L_1(x) = 1-x\)</span> 를 취한다.</p>
+<p>같은 방법으로 <span class="math inline">\(L_2(x) = (2-4x+x^2)/2\)</span> 임을 보일 수 있다.</p>
+</div>
 <p><br></p>
+</section>
 </section>
 <section id="연산자" class="level2" data-number="2.3">
 <h2 data-number="2.3" class="anchored" data-anchor-id="연산자"><span class="header-section-number">2.3</span> 연산자</h2>
+<section id="sec-VFS_operators" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="sec-VFS_operators"><span class="header-section-number">2.3.1</span> 연산자</h3>
+<p><strong>연산자 (operator)</strong> 는 함수의 집합 사이의 사상(mapping) 이다. 여기서 정의역과 공역은 같을 필요는 없으며 우리는 여기서는 정의역과 공역이 같은 힐베르트 공간의 (같거나 다른) 부분집합일 경우만 생각한다. 함수 <span class="math inline">\(f,\,g\)</span> 와 스칼라 <span class="math inline">\(c\)</span> 에 대해 연산자 <span class="math inline">\(A\)</span> 가</p>
+<p><span class="math display">\[
+A(f+cg) = A(f) + cA(g)
+\]</span></p>
+<p>를 만족시킬 때 <span class="math inline">\(A\)</span> 를 <strong>선형연산자 (linear operator)</strong> 라고 한다. 그리고 일반적으로 연산자의 합과 스칼라곱을 다음과 같이 정의한다.</p>
+<p><span class="math display">\[
+(A+B) (f) := A(f) + B(f),\qquad (cA)(f) := c(A(f)).
+\]</span></p>
+<p><span style="color: #0033cc;">앞으로 특별한 언급이 없다면 우리가 다루는 연산자는 선형 연산자이다.</span></p>
+</section>
+<section id="sec-VFS_commutator" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="sec-VFS_commutator"><span class="header-section-number">2.3.2</span> 교환자</h3>
+<p>같은 정의역과 공역을 갖는 연산자 <span class="math inline">\(A,\,B\)</span> 에 대해</p>
+<p><span class="math display">\[
+[A,\,B] := AB-BA
+\]</span></p>
+<p>를 연산자 <span class="math inline">\(A,\,B\)</span> 의 <strong>교환자 (commutator)</strong> 라고 한다. 여를 들어 양자역학에서 1차원 운동량 연산자 <span class="math inline">\(P\)</span> 는 1치원 위치 공간에서 <span class="math inline">\(-i\hbar \partial_x\)</span> 이므로</p>
+<p><span class="math display">\[
+[X,\,P]\psi(x) = -i\hbar x\partial_x \psi(x) + i\hbar \partial_x (x\psi(x)) = i\hbar \psi(x).
+\]</span></p>
+<p>즉</p>
+<p><span class="math display">\[
+[X,\,P] = i\hbar.
+\]</span></p>
+<p>교환자는 다음과 같은 성질을 만족한다.</p>
+<p><span id="eq-VFS_basic_properties_of_commutator_operators"><span class="math display">\[
+\begin{aligned}
+[A,\,B] &amp;= -[B,\,A],\\[0,3em]
+[A,\,B+C] &amp;= [A,\,B] + [A,\,C], \\[0.3em]
+c[A,\,B] &amp;= [cA,\,B] = [A,\,cB].
+\end{aligned}
+\tag{2.10}\]</span></span></p>
+</section>
+<section id="sec-VFS_identity_inverse_adjoint_opertors" class="level3" data-number="2.3.3">
+<h3 data-number="2.3.3" class="anchored" data-anchor-id="sec-VFS_identity_inverse_adjoint_opertors"><span class="header-section-number">2.3.3</span> 항등연산자, 역연산자, 수반연산자</h3>
+<p>힐베르트 공간 <span class="math inline">\(X\)</span> 에 대해 <span class="math inline">\(I:X\to X\)</span> 가 <span class="math inline">\(I(f) = f\)</span> 일 때 <span class="math inline">\(I\)</span> 를 <strong>항등연산자 (identity opertoator)</strong> 라고 한다. <span class="math inline">\(A:X\to X\)</span> 일 때 <span class="math inline">\(AB=BA=I\)</span> 일 때 <span class="math inline">\(B\)</span> 를 <span class="math inline">\(A\)</span> 의 <strong>역연산자 (inverse operator)</strong> 라고 하고 <span class="math inline">\(B=A^{-1}\)</span> 로 표기한다. 또한 연산자 <span class="math inline">\(A\)</span> 와 모든 <span class="math inline">\(\phi,\,\psi\in X\)</span> 에 대해</p>
+<p><span class="math display">\[
+\langle \psi|A\phi\rangle = \langle A^\dagger \psi | \phi\rangle
+\]</span></p>
+<p>인 <span class="math inline">\(A^\dagger\)</span> 가 존재하며 이 <span class="math inline">\(A^\dagger\)</span> 를 <span class="math inline">\(A\)</span> 의 <strong>수반 연산자 (adjoint operator)</strong> 라고 한다. 특히 <span class="math inline">\(A^\dagger = A\)</span> 인 연산자를 <strong>자기 수반 연산자 (self-adjoint operator)</strong> 혹은 <strong>에르미트 연산자 (hermitian operator)</strong> 라고 한다. 반대로 <span class="math inline">\(A^\dagger = - A\)</span> 인 연산자를 <strong>반-에르미트 연산자 (anti-hermitian operator)</strong> 라고 한다.</p>
+<p>연산자 <span class="math inline">\(U\)</span> 가 <span class="math inline">\(U^{-1}=U^\dagger\)</span> 일 때 <span class="math inline">\(U\)</span> 를 <strong>유니타리 연산자 (unitary operator)</strong> 라고 한다. 실벡터공간에서 정의된 유니타리 연산자를 특히 <strong>직교연산자 (orthoonal operator)</strong> 라고 한다.</p>
+</section>
+<section id="sec-VFS_basis_expansion_of_operators" class="level3" data-number="2.3.4">
+<h3 data-number="2.3.4" class="anchored" data-anchor-id="sec-VFS_basis_expansion_of_operators"><span class="header-section-number">2.3.4</span> 연산자의 기저 전개</h3>
+<p>일종의 관례로서 힐베르트 공간의 연산자 <span class="math inline">\(A\)</span> 에 대해 <span class="math inline">\(\langle \phi | A\psi\rangle\)</span> 에서 <span class="math inline">\(A\)</span> 가 연산자임을 명시적으로 보이고 벡터와 구분하기 위해 <span class="math inline">\(\langle \phi |A|\psi\rangle\)</span> 과 같이 쓴다. 단지 표기법의 문제일 뿐 두가지는 동일한 의미이다.</p>
+<p>힐베르트 공간 <span class="math inline">\(\mathcal{H}\)</span> 의 기저 <span class="math inline">\((\varphi_\mu)\)</span> 에 대해 연산자 <span class="math inline">\(A\)</span> 가 다음의 성질을 갖는다고 하자.</p>
+<p><span class="math display">\[
+A\varphi_\mu = \sum_{\nu} A_{\nu\mu}\varphi_\nu.
+\]</span></p>
+<p>그렇다면</p>
+<p><span class="math display">\[
+a_{\nu\mu} = \langle \varphi_\nu | A\varphi_\mu\rangle = \langle \varphi_\nu |A|\varphi_\mu\rangle.
+\]</span></p>
+<p>이제 임의의 벡터 <span class="math inline">\(\psi = \sum_\mu c_\mu \varphi_\mu\)</span> 에 대해 <span class="math inline">\(A\psi \in \mathcal{H}\)</span> 이므로 <span class="math inline">\(A\psi = \sum_\nu b_\nu \varphi_\nu\)</span> 라고 쓸 수 있음을 안다. 여기에</p>
+<p><span class="math display">\[
+A\psi = \sum_\mu c_\mu A(\varphi_\mu) = \sum_\mu \sum_\nu c_\mu A_{\nu\mu}\varphi\nu =  \sum_\nu \left(\sum_{\mu} A_{\nu\mu}c_\mu\right) \varphi_\nu
+\]</span></p>
+<p>이다. 이로부터</p>
+<p><span class="math display">\[
+b_\nu = \sum_\mu A_{\nu \mu}c_\mu
+\]</span></p>
+<p>이다. 이것은 우리가 잘 아는 행렬과 벡터의 연산이다. <span class="math inline">\((\varphi_\mu)\)</span> 를 기저로 <span class="math inline">\(\psi,\,A,\, A\psi\)</span> 를 표현하면</p>
+<p><span class="math display">\[
+[\psi]_{{\varphi_\mu}} = \begin{bmatrix} c_1 \\ \vdots \\ c_m \end{bmatrix}, \qquad [A]_{(\varphi_\mu)} = \begin{bmatrix} A_{11} &amp; \cdots &amp; A_{1m} \\ \vdots &amp; \ddots &amp; \vdots \\ A_{n1} &amp; \cdots &amp; A_{nm}\end{bmatrix} ,\qquad [A\psi]_{(\varphi_\mu)} = \begin{bmatrix} b_1 \\ \vdots \\ b_n\end{bmatrix}
+\]</span></p>
+<p>이며, 앞의 결과로부터</p>
+<p><span class="math display">\[
+[A\psi]_{(\varphi_\mu)} = [A]_{(\varphi_\mu)} [\psi]_{(\varphi_\mu)}
+\]</span></p>
+<p>임을 안다. 이제 양자역학에서 많이 사용하는 표기법으로 벡터를 표현하는 기저와 같이 아래처럼 쓸 수 있다.</p>
+<p><span id="eq-VFS_basis_expansion_of_vector"><span class="math display">\[
+[\psi]_{(\varphi_\mu)}= \sum_\mu c_\mu |\varphi_\mu\rangle.
+\tag{2.11}\]</span></span></p>
+<p>그렇다면 연산자는</p>
+<p><span id="eq-VFS_basis_expansion_of_operator"><span class="math display">\[
+[A]_{(\varphi_\mu)} = \sum_{\mu,\nu} |\varphi_\nu\rangle A_{\nu\mu} \langle \varphi_\mu |
+\tag{2.12}\]</span></span></p>
+<p>와 같이 표현하면</p>
+<p><span class="math display">\[
+\begin{aligned}
+A|\psi\rangle &amp;= \sum_{\mu\nu} \sum_{\mu'} |\varphi_\nu\rangle A_{\nu\mu} \langle \varphi_\mu | c_{\mu'} |\varphi_{\mu'}\rangle. = \sum_{\mu\nu} \sum_{\mu'} |\varphi_\nu\rangle A_{\nu\mu}c_{\mu'} \underbrace{\langle \varphi_\mu|\varphi_{\mu'}\rangle}_{=\delta_{\mu\mu'}} \\[0.3em]
+&amp;= \sum_{\nu}\left(\sum_{\mu} A_{\mu \mu} c_\mu\right) |\varphi_\nu\rangle
+\end{aligned}
+\]</span></p>
+<p>로 앞의 결과와 같다. 지금까지 한 것은 결국 벡텨와 연산자의 행렬 표현을 양자역학에서 많이 쓰는 표기법으로 표현한 것 뿐이긴 하다.</p>
+</section>
+<section id="sec-VFS_basis_expansion_of_adjoint_operators" class="level3" data-number="2.3.5">
+<h3 data-number="2.3.5" class="anchored" data-anchor-id="sec-VFS_basis_expansion_of_adjoint_operators"><span class="header-section-number">2.3.5</span> 수반연산자의 기저 전개</h3>
+<p>앞서 연산자 <span class="math inline">\(A\)</span> 를 기저를 이용하여 전개하였다. 임의의 함수 <span class="math inline">\(\psi,\, \chi\)</span> 에 대해</p>
+<p><span class="math display">\[
+\langle \psi | A |\chi\rangle = \langle A^\dagger \psi|\chi\rangle = \langle \chi|A^\dagger | \psi\rangle^\ast
+\]</span></p>
+<p>이다. 이로부터</p>
+<p><span class="math display">\[
+\begin{aligned}
+\langle \chi|A^\dagger |\psi\rangle &amp;= (\langle \psi|A|\chi\rangle)^\ast = \left[\langle \psi |\left({ \sum_{\mu\nu} |\varphi_\nu\rangle A_{\nu\mu}\langle \varphi_\mu |} \right)|\chi\rangle \right]^\ast \\[0.3em]
+&amp;=\sum_{\mu\nu} \langle \psi | \varphi_\nu \rangle^\ast A_{\nu\mu}^\ast \langle \varphi_\mu|\chi\rangle^\ast \\[0.3em]
+&amp;= \sum_{\mu\nu} \langle \chi|\varphi_\mu\rangle A_{\nu\mu}^\ast \langle \varphi_\nu |\psi\rangle
+\end{aligned}
+\]</span></p>
+<p>이므로, <a href="#eq-VFS_basis_expansion_of_operator" class="quarto-xref">식&nbsp;<span>2.12</span></a> 와 비교하면</p>
+<p><span id="eq-VFS_basis_expansion_of_adjoint_operator"><span class="math display">\[
+[A^\dagger]_{(\varphi_\mu)} = \sum_{\nu\mu} |\varphi_\nu\rangle A_{\mu\nu}^\ast \langle \varphi_\mu |.
+\tag{2.13}\]</span></span></p>
+</section>
+<section id="연습문제-2" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-2">연습문제</h3>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_3_1" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.10 (Arfken 5.3.1)</strong></span> 행렬 표현을 사용하지 않고 수반연산자의 수반연산자는 자기 자신임을 보여랴. 즉 <span class="math inline">\((A^\dagger)^\dagger = A\)</span> 임을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>우선 <span class="math inline">\(\langle \phi |A\psi\rangle = \langle A^\dagger \phi | \psi \rangle\)</span> 로부터 <span class="math display">\[
+\langle \psi | A^\dagger \phi\rangle = \langle A^\dagger \phi|\psi\rangle^\ast = \langle \phi |A\psi\rangle^\ast = \langle A\psi |\phi\rangle
+\]</span></p>
+<p>이다. 이로부터</p>
+<p><span class="math display">\[
+\langle \psi|(A^\dagger)^\dagger| \phi\rangle = \langle A^\dagger \psi |\phi\rangle = \langle \psi |A\phi \rangle.
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_3_2" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.11 (Arfken 5.3.2)</strong></span> 두 유니타리 연산자 <span class="math inline">\(U,\,V\)</span> 에 대해 다음이 성립한다는 것을 행렬 전개를 이용하지 않고 보여라. (실제로는 유니타리 뿐만 아니라 연산자에 대해 모두 성립한다.)</p>
+<p><span class="math display">\[
+(UV)^\dagger = V^\dagger U^\dagger.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>우선 <span class="math inline">\(\langle \psi |(UV)\phi\rangle = \langle (UV)^{\dagger} \psi |\phi\rangle\)</span> 이다. 또한,</p>
+<p><span class="math display">\[
+\langle \psi | UV\phi\rangle = \langle \psi | U(V\phi)\rangle= \langle U^\dagger \psi |V\phi \rangle = \langle V^\dagger (U^\dagger \psi)|\phi\rangle
+\]</span></p>
+<p>이므로 <span class="math inline">\((UV)^\dagger = V^\dagger U^\dagger\)</span> 이다.</p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_3_3" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.12 (Arfken 5.3.3)</strong></span> 세 함수 <span class="math inline">\(\varphi_1 = x_1,\, \varphi_2 = x_2,\, \varphi_3 = x_3\)</span> 에 의해 span 되며, 내적이 <span class="math inline">\(\langle x_\nu|x_\mu\rangle = \delta_{\nu\mu}\)</span> 로 정의되는 힐베르트 공간을 생각하자.</p>
+<p>(<span class="math inline">\(a\)</span>) 아래 연산자에 대한 <span class="math inline">\(3\times 3\)</span> 행렬을 구하라.</p>
+<p><span class="math display">\[
+A_1 := \sum_{i=1}^3 x_i \left(\dfrac{\partial }{\partial x_i}\right), \quad A_2 := x_1 \left(\dfrac{\partial}{\partial x_2}\right) - x_2 \left(\dfrac{\partial}{\partial x_1}\right) .
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(\psi = x_1-2x_2+3x_3\)</span> 를 표현하는 열벡터를 구하라.</p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\(\chi=(A_1-A_2)\psi\)</span> 에 대한 행렬 방정식을 구하라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>)</p>
+<p><span class="math display">\[
+A_1= \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1\end{bmatrix}, \qquad A_2 = \begin{bmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0\end{bmatrix}
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\([\psi]_{(\varphi_\mu)} = \begin{bmatrix} 1 &amp; -2 &amp; 3\end{bmatrix}^T\)</span>.</p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\([\chi]_{(\varphi_\mu)} = \begin{bmatrix} 3 &amp; -1 &amp; 3\end{bmatrix}^T\)</span>.</p>
+</div>
+</section>
+</section>
+<section id="sec-VFS_hermitian_operators" class="level2 page-columns page-full" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-VFS_hermitian_operators"><span class="header-section-number">2.4</span> 에르미트 연산자</h2>
+<p>양자역학에서 관측 가능한 양은 에르미트 연산자에 대응한다. (에르미트 여부와 무관하게) 연산자 <span class="math inline">\(A\)</span> 에 대해 정규화된 파동함수 <span class="math inline">\(\psi\)</span> 의 기대값은 <span class="math inline">\(\langle A\rangle\)</span> 로 표기하며 아래와 같이 정의된다.</p>
+<p><span class="math display">\[
+\langle A \rangle := \langle \psi | A |\psi \rangle.
+\]</span></p>
+<p><span class="math inline">\(A\)</span> 가 에르미트 연산자라면</p>
+<p><span class="math display">\[
+\langle A\rangle^\ast = \langle \psi |A | \psi\rangle^\ast = \langle \psi |A^\dagger |\psi \rangle = \langle \psi | A|\psi \rangle = \langle A \rangle
+\]</span></p>
+<p>로부터 <span class="math inline">\(\langle A\rangle\)</span> 이 실수라는 것을 알 수 있다.</p>
+<p>우리는 이미 연산자와 그 수반 연산자의 행렬 표현의 관계에 대해 알고 있다.(<a href="#eq-VFS_basis_expansion_of_operator" class="quarto-xref">식&nbsp;<span>2.12</span></a> 와 <a href="#eq-VFS_basis_expansion_of_adjoint_operator" class="quarto-xref">식&nbsp;<span>2.13</span></a>) <span class="math inline">\(A\)</span> 가 수반연산자라면</p>
+<p><span id="eq-VFS_condition_of_matrix_elements_for_hermitian_opertor"><span class="math display">\[
+A_{\mu\nu}^\ast = A_{\nu\mu}
+\tag{2.14}\]</span></span></p>
+<p>이어야 한다. 이로부터 <strong>에르미트 행렬의 대각성분은 항상 실수</strong>임을 알 수 있다.</p>
+<br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-VFS_examples_of_hermitian_operators" class="theorem example">
+<p><span class="theorem-title"><strong>예제 2.5 (에르미트 연산자의 예)</strong></span> 1차원 위치와 운동량 연산자를 생각하자. 우선 위치 기저에서 <span class="math inline">\(x\)</span> 가 실함수임은 명백하다. 이로부터</p>
+<p><span class="math display">\[
+\begin{aligned}
+\langle X\rangle &amp;= \langle \psi |X\psi \rangle =\int_{-\infty}^\infty \psi^\ast(x) (x \psi(x))\,dx = \int_{-\infty}^\infty (x\psi(x))^\ast  \psi(x)\,dx  \\[0.3em]
+&amp;= \langle X\psi|\psi\rangle = \langle X\rangle^\ast
+\end{aligned}
+\]</span></p>
+<p>이므로 위치연산자 <span class="math inline">\(X\)</span> 는 에르미트이다. 또한 운동량 연산자 <span class="math inline">\(P = -i\hbar \partial_x\)</span> 에 대해</p>
+<p><span class="math display">\[
+\begin{aligned}
+\langle P\rangle &amp;= \langle \psi | P\psi\rangle = \int_{-\infty}^\infty \psi^\ast (x) \left(-i\hbar \dfrac{\partial}{\partial x}\right) \psi (x)\, dx \\[0.3em]
+&amp;= \cancelto{0}{-i\hbar \left[|\psi(x)|^2\right]_{-\infty}^\infty} + \int_{-\infty}^\infty \left(i\hbar\dfrac{\partial \psi^\ast (x)}{\partial x} \right)\psi (x)\,dx \\[0.3em]
+&amp;= \int_{-\infty}^\infty \left(-i\hbar \dfrac{\partial }{\partial x}\psi(x)\right)^\ast \psi (x)\, dx= \langle P\psi |\psi \rangle = \langle P\rangle^\ast
+\end{aligned}
+\]</span></p>
+<p>이므로 운동량 연산자 역시 에르미트이다.</p>
+</div>
+</div>
+<p><br></p>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-VFS_expectation_of_momentum" class="theorem example">
+<p><span class="theorem-title"><strong>예제 2.6 (운동량 연산자의 기대값)</strong></span> 파동함수 <span class="math inline">\(\psi\)</span> 가 실함수 <span class="math inline">\(f(x)\)</span> 에 대해 <span class="math inline">\(\psi (x) = e^{i\theta}f(x)\)</span> 형태일 때의 운동량 연산자의 기대값을 계산해보자. 여기서 <span class="math inline">\(f(x)\)</span> 가 <span class="math inline">\(L^2\)</span> 함수이다. 위치 기저에서</p>
+<p><span class="math display">\[
+\langle P \rangle = \int_{-\infty}^\infty \psi^\ast(x) \left(-i\hbar \dfrac{\partial \psi(x)}{\partial x}\right)\,dx = -\dfrac{i\hbar}{2} \left[(f(x))^2\right]_{-\infty}^\infty = 0.
+\]</span></p>
+<p>이 결과는 시간 의존 현상(운동량의 기대값이 <span class="math inline">\(0\)</span> 이 아닌)을 기술하는 파동 함수가 실함수이거나 일정한(복소) 위상 계수를 제외하고는 실함수일 수 없다는 잘 알려진 특성에 해당한다.</p>
+</div>
+</div>
+<section id="연습문제-3" class="level3 unnumbered page-columns page-full">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-3">연습문제</h3>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_4_1" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.13 (Arfken 5.4.1)</strong></span> (<span class="math inline">\(a\)</span>) <span class="math inline">\(A\)</span> 가 에르미트 연산자가 아닐 때 <span class="math inline">\(A+A^\dagger\)</span> 와 <span class="math inline">\(i(A-A^\dagger)\)</span> 가 에르미트 연산자임을 보여라.</p>
+<p>(<span class="math inline">\(b\)</span>) 앞의 결과를 이용하여 임이의 연산자는 두 에르미트 연산자의 합으로 표현할 수있음을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <span class="math inline">\(H_S = A+A^\dagger\)</span>, <span class="math inline">\(H_A = i(A-A^\dagger)\)</span> 라고 하자.</p>
+<p><span class="math display">\[
+\begin{aligned}
+H_S^\dagger &amp;= A^\dagger + A = H_S, \\[0.3em]
+H_A^\dagger &amp;= -i(A^\dagger - A) = H_A.
+\end{aligned}
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(A=\dfrac{H_S-iH_A}{2}.\)</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_4_2" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.14 (Arfken 5.4.2)</strong></span> 두 에르미트 연산자의 곱이 에르미트일 필요충분조건은 두 연산자가 commute 한 것임을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(A,\,B\)</span> 가 에르미트 연산자이다. <span class="math display">\[
+(AB)^\dagger= AB \iff B^\dagger A^\dagger = AB \iff BA=AB \iff [A,B]=0.
+\]</span></p>
+</div>
+<p><br></p>
+
+<div class="no-row-height column-margin column-container"><span class="margin-aside"><span class="math inline">\(^3\)</span> <span class="citation" data-cites="Arfken2013Mathematical">Arfken et al. (<a href="#ref-Arfken2013Mathematical" role="doc-biblioref">2013</a>)</span> 에서는 quantum mechanical operator 라고 썼는데.. 에르미트 연산자랑 양자역학 연산자알 같냐??</span></div><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_4_3" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.15 (Arfken 5.4.3)</strong></span> <span class="math inline">\(A,\,B\)</span> 가 교환되지 않는 에르미트 연산자<span class="math inline">\(^3\)</span>이고 <span class="math inline">\(C\)</span> 가 다음과 같이 주어졌다.</p>
+<p><span class="math display">\[
+iC = AB-BA.
+\]</span></p>
+<p>적절한 경계조건에서 <span class="math inline">\(C\)</span> 가 에르미트 연산자임을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(C=-i(AB-BA)\)</span> 이므로</p>
+<p><span class="math display">\[
+C^\dagger = -i(B^\dagger A^\dagger - A^\dagger B^\dagger)= -i(BA-AB) = C.
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_4_4" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.16 (Arfken 5.4.4)</strong></span> <span class="math inline">\(A\)</span> 가 에르미트 연산자일 때 <span class="math inline">\(\langle A^2\rangle \ge 0\)</span> 임으르 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(A\)</span> 가 에르미트 연산자이면 <span class="math inline">\(A^2\)</span> 역시 에르미트 연산자이다.</p>
+<p><span class="math display">\[
+\langle A\rangle = \langle \psi |A^2\psi \rangle = \langle A^\dagger \psi |A\psi \rangle = \langle A\psi | A\psi \rangle \ge 0.
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_4_5" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.17 (Arfken 5.4.5)</strong></span> 단위 구의 표면에서 정의된 함수들로 구성된 힐베르트 공간을 생각하자. 내적은 고체각 성분 <span class="math inline">\(d\Omega\)</span> 에 대해</p>
+<p><span class="math display">\[
+\langle f|g\rangle = \int f^\ast g \, d\Omega
+\]</span></p>
+<p>이다. 구의 전체 고체각은 <span class="math inline">\(4\pi\)</span> 이다. 여기서 <span class="math inline">\(\phi_1 =C x/r,\,\phi_2 =C y/r, \phi_3 =C z/r\)</span> 이며 <span class="math inline">\(C\)</span> 는 <span class="math inline">\(\phi_i\)</span> 가 정규화되는 값이다.</p>
+<p>(<span class="math inline">\(a\)</span>) <span class="math inline">\(C\)</span> 값을 찾고 <span class="math inline">\(\phi_i\)</span> 들이 서로 직교함을 보여라.</p>
+<p>(<span class="math inline">\(b\)</span>) 아래의 각운동량 연산자에 대한 <span class="math inline">\(3\times 3\)</span> 행렬을 구하라.</p>
+<p><span class="math display">\[
+\begin{aligned}
+L_x &amp;= -i\hbar \left( y\dfrac{\partial}{\partial z} - z\dfrac{\partial}{\partial y}\right), \\[0.3em]
+L_y &amp;= -i\hbar \left( z\dfrac{\partial}{\partial x} - x\dfrac{\partial}{\partial z}\right), \\[0.3em]
+L_z &amp;= -i\hbar \left( x\dfrac{\partial}{\partial y} - y\dfrac{\partial}{\partial x}\right).
+\end{aligned}
+\]</span></p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\(\boldsymbol{L}\)</span> 의 행렬 성분이 각운동량 교환 관계 <span class="math inline">\([L_x,\,L_y] = i\hbar L_z\)</span> 를 만족함을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <span class="math inline">\((1,\, \theta,\,\varphi)\)</span> 로 기술되는 구면좌표계로 생각하면 <span class="math inline">\(x=\sin \theta \cos\varphi,\, y = \sin \theta \sin \varphi,\, z= \cos \theta\)</span> 이다.</p>
+<p><span class="math display">\[
+1=\int \phi_3^2 \,d\Omega = C^2\int_0^{2\pi}\int_0^\pi \cos^2\theta \sin \theta\, d\theta d\varphi = C^2\dfrac{4\pi}{3}
+\]</span></p>
+<p>이므로 <span class="math inline">\(C= \sqrt{3/4\pi}\)</span> 로 놓을 수 있다. 적분을 생각하면 세 <span class="math inline">\(\phi_i\)</span> 들이 직교함은 쉽게 알 수 있다.</p>
+<p>(<span class="math inline">\(b\)</span>)</p>
+<p><span class="math display">\[
+\begin{aligned}
+L_x\phi_1 &amp;=-i\hbar C\left(-\dfrac{xyz}{r^3} + \dfrac{xyz}{r^3}\right) = 0, \\[0.3em]
+L_x\phi_2 &amp;= - i\hbar C\left(-\dfrac{z}{r}\right) = i\hbar\phi_3, \\[0.3em]
+L_x\phi_3 &amp;= -i\hbar \phi_2, \\[0.3em]
+L_y\phi_1 &amp;= -i\hbar \phi_3, \\[0.3em]
+L_y \phi_2 &amp;= 0, \\[0.3em]
+L_y \phi_3 &amp; = i\hbar \phi_1, \\[0.3em]
+L_z \phi_1 &amp;= i\hbar \phi_2, \\[0.3em]
+L_z \phi_2 &amp;= -i\hbar \phi_1, \\[0.3em]
+L_z \phi_3 &amp;=0.
+\end{aligned}
+\]</span></p>
+<p>이므로</p>
+<p><span class="math display">\[
+L_x = i\hbar \begin{bmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -1 \\ 0 &amp; 1 &amp; 0\end{bmatrix}, \quad L_y = i\hbar \begin{bmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \\ -1 &amp; 0 &amp; 0\end{bmatrix}, \quad L_z = i\hbar \begin{bmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0\end{bmatrix}.
+\]</span></p>
+<p>(<span class="math inline">\(c\)</span>)</p>
+<p><span class="math display">\[
+[L_x, L_y] = L_xL_y-L_yL_x = -\hbar^2 \begin{bmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0\end{bmatrix} = i\hbar L_z.
+\]</span></p>
+</div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Arfken2013Mathematical" class="csl-entry" role="listitem">
+Arfken, G. B., G. B. Arfken, H. J. Weber, and F. E. Harris. 2013. <em>Mathematical Methods for Physicists: A Comprehensive Guide</em>. Elsevier Science.
+</div>
+</div>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -853,7 +1245,8 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -862,8 +1255,69 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -877,6 +1331,7 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1039,44 +1494,54 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1175,7 +1640,10 @@ f(x) = \left\{\begin{array}{ll} \dfrac{h}{2},\qquad &amp; 0 &lt; x&lt; \pi \\ -\
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="../../src/vector_calculus/vectorcalculus.html" class="pagination-link" aria-label="벡터 해석의 주요 사항">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">벡터 해석의 주요 사항</span></span>
