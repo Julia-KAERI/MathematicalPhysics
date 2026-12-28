@@ -17,12 +17,12 @@ crossref:
 
 함수의 집합 $V$ 가 벡터공간의 성질을 만족하면 $V$ 를 벡터공간으로 간주 할 수 있다. 그리고 유용한 함수 벡터공간은 내적이 정의된 벡터공간이다. 이제부터 두 함수벡터의 내적을 $\langle f|g\rangle$ 로 표기한다. 벡터의 내적은 두가지 성질을 가진다.
 
-&emsp;($1$) $\langle f | f\rangle$ 은 $0$ 이 아닌 실수이며 $\langle f|f\rangle =0 \iff f=0$.
+&emsp;($1$) $\langle f | f\rangle$ 은 음이 아닌 실수이며 $\langle f|f\rangle =0 \iff f=0$.
 
 &emsp;($2$) 스칼라 $a,\,b$ 와 벡터 $f,\,g,\,h$ 에 대해 
   $$
   \begin{aligned}
-  \langle af + bg |h\rangle &= \overline{a}\langle f|h\rangle + \overline{b}\langle g|h\rangle,\\[0.3em]
+  \langle af + bg |h\rangle &= a^\ast \langle f|h\rangle + b^\ast \langle g|h\rangle,\\[0.3em]
   \langle f|ag + bh\rangle &= a\langle f|g\rangle + b\langle f|h\rangle.
   \end{aligned}
   $$
@@ -33,15 +33,18 @@ $$
 \langle f | g \rangle = \int_a^b f^\ast (s)\,g (s)\, w(s)\,ds.
 $$ {#eq-VFS_definition_of_inner_product}
 
-여기서 $a,\,b,\, w(s)$ 는 우리가 정하는 내적의 고유한 성질이다. 여기서 특히 $w(x)$ 를 **무게 함수 (weighting function)** 이라고 하며 보통 고립점을 제외하고 양의 함수이다. 그리고 $|f|:=\sqrt{\langle f|f\rangle}$ 를 벡터 $f$ 의 **길이 (length)** 혹은 **노름(norm)** 이라고 한다. 이렇게 내적이 정해진 벡터 공간 가운데 우리가 특히 관심있는 것은 **힐베르트 공간 (Hillbert spaces)** 이다. 
+여기서 $a,\,b,\, w(s)$ 는 우리가 정하는 내적의 고유한 성질이다. 여기서 특히 $w(x)$ 를 **무게 함수 (weighting function)** 이라고 하며 보통 고립점을 제외하고 양의 함수이다. 그리고 $\|f\|:=\sqrt{\langle f|f\rangle}$ 를 벡터 $f$ 의 **길이 (length)** 혹은 **노름(norm)** 이라고 한다. 이렇게 내적이 정해진 벡터 공간 가운데 우리가 특히 관심있는 것은 **힐베르트 공간 (Hillbert spaces)** 이다. 
 
 ### 힐베르트 공간 {#sec-VFS_hilbert_spaces}
 
 힐베르트 공간 $\mathcal{H}$ 는 다음과 같은 성질을 갖는다.
 
-- $\mathcal{H}$ 는 복소내적벡터공간이다.
+- $\mathcal{H}$ 는 복소내적벡터공간이다. 따라서 벡터공간, 내적벡터공간의 성질을 모두 갖는다.
 
 - $\mathcal{H}$ 는 유한개 혹은 가산무한개의 기저함수를 갖는다. 따라서 $\mathcal{H}$ 의 모든 함수는 기저함수의 선헝햡으로 표현될 수 있으며 이 속석을 **완전성(completeness)** 라고 한다. 기저 함수들의 집합은 선형 독립이어야 하므로, 공간의 각 함수가 기저 함수들의 고유한 선형 결합이 된다.
+
+- $\langle g|f\rangle = \langle f|g\rangle^\ast$ 이며 $\|f\|\ge 0$. (@eq-VFS_definition_of_inner_product) 
+
 
 </br><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
 
@@ -79,6 +82,52 @@ $$
 :::
 
 </div></br>
+
+<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#prp-VFS_cauchy_schwarz_inequality}
+
+#### 코시-슈바르츠 부등식 (Cauchy-Schwarz inequality)
+
+힐베르트 공간의 두 함수 $f,\,g$ 에 대해 다음이 성립한다.
+
+$$
+|\langle f|g\rangle|^2 \le \|f\|^2\|g\|^2
+$$ {#eq-VFS_cauchy_schwarz_inequality}
+
+:::
+
+</div>
+
+::: {.proof}
+
+$f = 0$ 또는 $g = 0$ 인 경우는 자명하므로 $f,\,g$ 가 둘다 0 이 아닌 경우만 생각한다.
+
+임의의 스칼라 $\lambda \in \mathbb{C}$ 에 대해 $0\le \|{}f-\lambda g\|{}^{2}=\langle f-\lambda g |f-\lambda g\rangle$
+
+내적의 선형성과 켤레대칭성을 이용해 전개하면:
+
+$$
+\begin{aligned}
+0 &\le \langle f, f\rangle -\lambda^\ast\langle f, g\rangle -\lambda \langle g, f\rangle +|{}\lambda |{}^{2}\langle g, g\rangle \\[0.3em]
+&=\|{}f\|{}^{2}-\lambda ^\ast\langle f, g\rangle -\lambda \langle f, g\rangle^\ast+|{}\lambda |{}^{2}\|{}g\|{}^{2}
+\end{aligned}
+$$ {#eq-VFS_cauchy_schwarz_inequality_1}
+
+여기서 $\lambda = \dfrac{\langle f, g \rangle}{\|g \|^2}$ 로 정한다. ($g \ne 0$ 이므로 $\|g\|^2 > 0$). 그러면 $\lambda^\ast = \dfrac{\langle f, g \rangle^\ast}{\|g\|^2}$ 이고,
+
+$$
+\lambda^\ast \langle f, g\rangle =\lambda \langle f, g\rangle^\ast=\dfrac{|{}\langle f, g\rangle |{}^{2}}{\|g\|^{2}},\qquad |\lambda |^{2} \|g\|^{2}=\dfrac{|\langle f,g\rangle |^{2}}{\|g\|^{2}}
+$$
+
+이를 @eq-VFS_cauchy_schwarz_inequality_1 에 대입하면:
+$$
+0\le \|f\|^{2}-2\dfrac{|\langle f, g\rangle |^{2}}{\|g\|^{2}}+\dfrac{|\langle f, g\rangle |^{2}}{\|g\|^{2}}=\|f\|^{2}-\dfrac{|\langle f, g\rangle |^{2}}{\|g\|^{2}}
+$$
+
+이로부터 @eq-VFS_cauchy_schwarz_inequality 를 얻는다. $\square$
+:::
+
 
 
 ### 내적의 전개 {#sec-VFS_expansion_of_scalar_products}
@@ -220,6 +269,33 @@ $$
 :::
 
 </div>
+
+### 디랙 표기법 {#sec-VFS_dirac_notation}
+
+우리가 논의한 대부분의 내용은 더 명확하고 분석에 적합한 디랙(P. A. M. Dirac)이 발명한 표기법를 사용하여 수행 될 수 있다. 디랙은 함수 $f$ 를 단순히 쓰는 대신, $|f\rangle$ 과 같이 쓰는 것을 제안했으며, 이를 **캣 (ket)** 이라고 불렀다. 그리고 이 함수들의 복소 켤레를 $\langle f |$ 와 같이 표기할 것을 제안했으며, 이를 **브라 (bra)** 라고 명명했다. 그리고 함수의 내적은 브라와 캣을 합쳐 $\langle g|f\rangle$ 과 같이 쓴다. 이제 함수 $f$ 를 정규직교기저 $(\varphi_j)$ 에 대해 다음과 같이 전개 할 수 있다.
+
+$$
+|f\rangle = \sum_j a_j |\varphi_j\rangle = \sum_j |\varphi_j\rangle \langle \varphi_j | f\rangle = \left({\sum_j |\varphi_j\rangle \langle \varphi_j | }\right)|f\rangle.
+$$ {#eq-VFS_resolution_of_identity_for_function}
+
+이 표기적 재배열은 기저애 대한 전개를 기저 함수 집합의 삽입으로 간주할수 있다는 것을 보여주며 최종적으로는 어떤 영향도 없다. $j$ 에 대한 합이 완전한 집합에 대한 것이라면 @eq-VFS_resolution_of_identity_for_function 식의 ket-bra 합은 공간의 어떤 ket 앞에 삽입되더라도 함수를 바꾸지 않으며, 따라서 그 합을 항등연산자로 볼 수 있다.
+
+::: {.callout-note icon="false"}
+
+#### **항등 분해**
+
+완전한 기저 $(\varphi_i)$ 에 대해 
+$$
+I = \sum_j |\varphi_j\rangle \langle \varphi_j |
+$$ {#eq-VFS_resolution_of_identity}
+
+를 **항등 분해 (resolution of identity)** 라고 한다.
+
+:::
+
+디랙 표기법은 연산자 $A$ 에 대해 $A\psi$ 를 $A|\psi\rangle$ 혹은 $|A\psi\rangle$ 로 표기한다. 그리고 $f$ 와 $Ag$ 의 내적을 $\langle f|Ag\rangle$ 로 표기하거나, 연산자를 강조하기 위해 $\langle f|A|g\rangle$ 과 같이 표기 할 수 있다.
+
+
 
 ### 연습문제 {.unnumbered}
 
@@ -1098,5 +1174,246 @@ $$
 $$
 [L_x, L_y] = L_xL_y-L_yL_x = -\hbar^2 \begin{bmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 0\end{bmatrix} = i\hbar L_z.
 $$
+
+:::
+
+</br>
+
+## 유니타리 연산자
+
+유니타리 연산자가 물리학에서 중요한 이유중 한가지는 정규직교기저 사이의 변환에 사용되기 때문이다.
+
+### 유니타리 변환 {#sec-VFS_unitary_transformations}
+
+함수 $\psi$ 를 정규직교기저 $(\varphi)$ 로 전개하면
+
+$$
+|\psi \rangle = \sum_{\mu}c_\mu |\varphi_\mu\rangle = \left({\sum_\mu |\varphi_\mu\rangle \langle \varphi_\mu |}\right) |\psi\rangle
+$$ {#eq-VFS_unitary_transform_1}
+
+이다. $\psi$ 를 다른 정규 직교 기저 $(\varphi')$ 로 전개하려 한다고 하자. 우리는 $|\varphi_\mu\rangle$ 이 $(\varphi')$ 기저로 전개될 수 있다는 것을 안다. 항등 분해를 이용하면 이로부터
+
+$$
+|\varphi_\mu \rangle = \sum_\nu U_{\nu\mu} | \varphi'_\nu \rangle = \left({ \sum_\nu |\varphi'_\nu\rangle \langle \varphi'_\nu |}\right) |\varphi_\mu \rangle = \sum_\nu \langle \varphi'_\nu|\varphi_\mu\rangle | \varphi'_\nu \rangle
+$${#eq-VFS_unitary_transform_2}
+
+임을 안다. 위 식의 두번째와 마지막 항을 비교하여 행렬 $U$ 를 다음과 같이 구성 할 수 있다.
+
+$$
+U_{\nu\mu} = \langle \varphi'_\nu | \varphi_\mu \rangle.
+$${#eq-VFS_unitary_transform_3}
+
+@eq-VFS_unitary_transform_1 에 @eq-VFS_unitary_transform_2 를 대입하면
+
+$$
+|\psi\rangle = \sum_{\mu} c_\mu \left(\sum_\nu U_{\nu\mu} \varphi'_\nu\right)|\varphi'_\nu\rangle = \sum_\nu\left( \sum_\mu U_{\nu\mu}c_\mu\right) |\varphi'_\nu\rangle 
+$${#eq-VFS_unitary_transform_4}
+
+$(\varphi_\nu)$ 역시 완전한 기저이므로 $|\psi\rangle = \sum_\nu c'_\nu |\varphi'_\nu$ 로 전개 할 수 있다. 그렇다면
+
+$$
+c'_\nu = \sum_\mu U_{\nu\mu}c_\mu
+$${#eq-VFS_unitary_transform_5}
+
+의 관계를 갖는다. 이것을 행렬 방정식으로 쓰면 다음과 같다.
+
+$$
+\bf{c}' = U\bf{c}.
+$${#eq-VFS_unitary_transform_6}
+
+이제 그 역변환을 알아보자. $|\varphi'_\mu\rangle$ 을 $|\varphi_\nu\rangle$ 로 전개하고 변환행렬 $U$ 를 사용하면,
+
+$$
+|\varphi'_\mu \rangle = \sum_{\nu} V_{\nu \mu}\varphi_\nu = \sum_\nu \langle \varphi_\nu|\varphi'_\mu\rangle |\varphi_\nu\rangle = U_{\mu\nu}^\ast |\varphi_\nu\rangle = (U^\dagger)_{\nu\mu}|\varphi_\nu\rangle
+$$
+
+임을 안다. 즉
+
+$$
+V=U^{-1} = U^\dagger.
+$$ {#eq-VFS_inverse_of_unitary_transform}
+
+
+</br><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-VFS_unitray_transform}
+
+단위구의 표면에서 정의된 다섯 함수로 전개되는 힐베르트 공간을 생각하자. 구면 좌표계 $(\theta,\varphi)$ 에서 표현한다.
+
+$$
+\begin{aligned}
+\chi_1 &= \sqrt{\dfrac{15}{4\pi}} \sin \theta \cos \varphi,  &\chi_2 &= \sqrt{\dfrac{15}{4\pi} } \sin \theta \cos \theta \sin \varphi, \\[0.3em]
+\chi_3 &= \sqrt{\dfrac{15}{4\pi}} \sin^2\theta \sin \varphi \cos \varphi, &\chi_4 &=\sqrt{\dfrac{15}{16\pi}} \sin^2\theta (\cos^2\varphi - \sin^2\varphi) , \\[0.3em]
+\chi_5 &= \sqrt{\dfrac{5}{16\pi}} (3\cos^2 \theta -1).
+\end{aligned}
+$$
+
+내적을 다음과 같이 정의하면 위 함수들은 서로 정규직교한다.
+
+$$
+\langle f|g\rangle = \int_0^\pi \sin \theta\,d\theta \int_0^{2\pi} d\varphi f^\ast (\theta,\,\varphi)\, g(\theta,\,\varphi).
+$$
+
+이 힐버트 공간은 다른 정규직교함수들로 span 된다.
+
+$$
+\begin{aligned}
+\chi'_1 &= - \sqrt{\dfrac{15}{8\pi}} \sin \theta \cos \theta e^{i\varphi}, & \chi'_2 &= \sqrt{\dfrac{15}{8\pi}} \sin \theta \cos \theta e^{-i\varphi}, \\[0.3em]
+\chi'_3 &= \sqrt{\dfrac{15}{32\pi}} \sin^2\theta e^{2i\varphi}, &\chi'_4 &= \sqrt{15}{32\pi} \sin^2\theta e^{2i\varphi}, \\[0.3em]
+\chi'_5 &= \chi_5.
+\end{aligned}
+$$
+
+$(\chi_\nu)$ 기저에서 $(\chi'_\mu)$ 기저로의 변환을 기술하는 행렬 $U_{\nu\mu} = \langle \chi'_\nu | \chi_\mu\rangle$ 는 다음과 같다.
+
+$$
+U = \dfrac{1}{\sqrt{2}}\begin{bmatrix} -1 & -i & 0 & 0 & 0 \\ 1 & -i & 0 & 0 & 0 \\ 0 & 0 & i & 1 & 0 \\ 0 & 0 & -i & 1 & 0 \\0 & 0 & 0 & 0 & \sqrt{2}\end{bmatrix}.
+$$
+
+
+:::
+
+</div>
+
+### 연습문제 {.unnumbered}
+
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_5_5_1}
+
+#### Arfken 5.5.1
+
+@exm-VFS_unitray_transform 에서 행렬 $U$ 가 $f(\theta,\,\varphi) = 3\chi_1 + 2i\chi_2 -\chi_3 + \chi_5$ 를 $(\chi'_i)$ 기저로 올바르게 변환한다는 것을 (1) $f$ 를 $(\chi_i)$ 기저의 열벡터 $\bf{c}$ 로 표현한 후 $\bf{c}'=U\bf{c}$ 
+로부터 $f$ 를 $(\chi')$ 기저로 표현하고 이것이 원래의 $(\chi)$ 기저 표현과 같음을 보여라. 그리고 $U$ 가 유니타리임을 보여라.
+:::
+
+</div>
+
+::: {.solution}
+
+$\bf{c}=[f]_{(\chi)}= \begin{bmatrix} 3 & 2i & -1 & 0 & 5\end{bmatrix}^T$ 이며 $[f]_{(\chi')} = U[f]_{(\chi)}$ 로부터 
+
+$$
+\bf{c}'=[f]_{(\chi')} = \dfrac{1}{\sqrt{2}}\begin{bmatrix}-1 & 5 & -i & i & 5\sqrt{2}\end{bmatrix}^T.
+$$
+
+$\sum_\mu c_\mu \chi_\mu = \sum_\nu = c'_\nu \chi'_\nu$ 임을 보이는 것은 지루하므로 패스. $U^\dagger U=UU^\dagger=I$ 를 보이는 것은 쉽다. 
+
+:::
+
+
+## 연산자의 변환 
+
+### 연산자의 유니타리 변환 {#sec-VFS_unitary_transformation_of_operator}
+
+#### **기저 전개를 통한 변환 유도**
+
+우리는 앞서 [연산자의 기저 전개](#sec-VFS_basis_expansion_of_operators) 에서 연산자 $A$ 가 $(\varphi_\mu)$ 기저에서
+
+$$
+A=\sum_{\mu\nu} |\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu|
+$$
+
+로 전개된다는 것을 보였다. 이제 $(\varphi')$ 기저에서 표현해 보자. 항등 분해(@eq-VFS_resolution_of_identity) 를 사용하면
+
+$$
+\begin{aligned}
+A&=\sum_{\mu\nu}\left({\sum_{\sigma} |\varphi'_\sigma\rangle \langle \varphi'_\sigma|} \right)|\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu| \left({\sum_{\tau} |\varphi'_\tau\rangle \langle \varphi'_\tau|}\right) \\[0.3em]
+&=\sum_{\sigma\tau} |\varphi'_\sigma\rangle \left({\sum_{\mu\nu} \langle \varphi'_\sigma | \varphi_\mu\rangle A_{\mu\nu} \langle \varphi_\nu | \varphi'_\tau\rangle }\right) \langle \varphi'_\tau| \\[0.3em]
+&=\sum_{\sigma\tau} |\varphi'_\sigma\rangle A'_{\sigma\tau} \langle \varphi'_\tau|.
+\end{aligned}
+$$
+
+여기서
+
+$$
+A'_{\sigma \tau} = \sum_{\mu\nu} \langle \varphi'_\sigma | \varphi_\mu\rangle A_{\mu\nu} \langle \varphi_\nu | \varphi'_\tau\rangle 
+$$
+
+이다. $(\varphi) \to (\varphi')$ 기저 변환에 대한 유니타리 연산자 $U_{\nu\mu} = \langle \varphi'_\nu|\varphi_\mu\rangle$ 을 도입하면 
+
+$$
+A'_{\sigma \tau} = U_{\sigma\mu}A_{\mu\nu}(U^\dagger)_{\nu\tau} 
+$$
+
+이므로 우리는
+
+$$
+A' = UAU^\dagger
+$$ {#eq-VFS_transformation_of_operator}
+
+를 얻는다. 
+
+#### **벡터 변환을 통한 변환 유도**
+
+@eq-VFS_transformation_of_operator 를 다른 방법으로 유도할 수 있다. 연산자 $A$ 에 의해 $A|\psi\rangle  = |\chi\rangle$ 의 변환이 이루어진다고 하자. $(\varphi_\mu)$ 기저로 $\psi = \sum_\mu c_\mu \varphi_\mu$ 이며 $\chi = \sum_\nu b_\nu \varphi_\nu$ 라고 하면 $A\bf{c}=\bf{b}$ 이다. 여기서
+
+$$
+\left(UAU^{-1}\right)U\bf{c} = U\bf{b}
+$$ {#eq-VFS_transformation_of_operator_and_vector}
+
+를 얻으며 이로부터 @eq-VFS_transformation_of_operator 를 얻는다.
+
+
+</br>
+
+### 연산자의 닮음 변환 {#sec-VFS_similarity_transformation_of_operators}
+
+가역 행렬 $G$ 에 대해 @eq-VFS_transformation_of_operator_and_vector 와 유사하게
+
+$$
+\left(GAG^{-1}\right) G\bf{c} = G\bf{b}
+$$
+
+를 얻는다. 즉 $G$ 에 의해 변한 기저에서의 연산자는 $GAG^{-1}$ 이며 이를 **닮음 변환 (similarity_transform)** 이라고 한다.
+
+</br><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-VFS_gram_schmidt_transformation}
+
+#### 그람-슈미트 변환
+
+앞서 기저를 정규직교기저로 바꾸는 그람-슈미트 과정을 다루었다. 원래의 기저 $(\chi_i)$ 를 정규직교기저 $(\varphi_\mu)$ 로 바꿀 때 $\varphi_\mu$ 는 $\chi_1,\ldots,\,\chi_\mu$ 의 선형 결합이었다. 따라서
+
+$$
+\varphi_\mu = \sum_{i=1}^\mu T_{i\mu} \chi_i
+$$
+
+와 같이 쓸 수 있으며 이 $T_{i\mu}$ 는 변환 행렬 $T$ 를 이룬다. 거기에 $\mu\ge i$ 인 경우에만 $t_{i\mu}\ne 0$ 일 수 있으므 $T$ 는 상삼각행렬이다. 여기에 행렬 $S$ 를 $S_{ij}:= \langle \chi_i|\chi_j\rangle$ 로 정의하자. 
+
+$$
+\langle \varphi_\mu|\varphi_\nu \rangle = \sum_{ij} \langle T_{i\mu}\chi_i | T_{j\nu} \chi_j\rangle =\sum_{ij} T^\ast_{i\mu}T_{j\nu}S_{ij} = (T^\dagger S T)_{\mu\nu} 
+$${#eq-VFS_gram_schmidt_transformation_1}
+
+이 $S$ 를 **겹침 햄렬 (overlap matrix)** 라고 한다. 그런데 $(\varphi_\mu)$ 는 정규직교기저이므로 $T^\dagger ST = I$ 이며, 따라서 
+
+$$
+S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
+$${#eq-VFS_gram_schmidt_transformation_2}
+
+이다. 이제 연산자 $A$ 에 대한 $(\chi)$ 기저 표현에서 $(\varphi)$ 기저 표현으로 변환하는 것을 생각하자. $
+
+:::
+
+</div>
+
+
+### 연습문제 {.unnumbered}
+
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_5_6_3}
+
+#### Arfken 5.6.3
+
+기저 $(\chi_\nu)$ 를 정규직교기저 $(\varphi_\mu)$ 로 변환하는 그람-슈미트 과정을 생각하자. 
+
+:::
+
+</div>
+
+::: {.soution}
+
 
 :::
