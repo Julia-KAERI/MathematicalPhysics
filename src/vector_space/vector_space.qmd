@@ -1391,7 +1391,21 @@ $$
 S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
 $${#eq-VFS_gram_schmidt_transformation_2}
 
-이다. 이제 연산자 $A$ 에 대한 $(\chi)$ 기저 표현에서 $(\varphi)$ 기저 표현으로 변환하는 것을 생각하자. $
+이다. 이제 연산자 $A$ 에 대한 $(\chi)$ 기저 표현에서 $(\varphi)$ 기저 표현으로 변환하는 것을 생각하자. 
+
+$$
+\begin{aligned}
+([A]_{(\varphi)})_{\mu\nu} &= \langle \varphi_\mu|A|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | A |T_{j\nu}\chi_j\rangle \\[0.3em]
+&= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |A|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([A]_{(\chi)})_{ij}T_{j\nu} 
+\end{aligned}
+$$
+
+이므로
+
+$$
+[A]_{(\varphi)} = T^\dagger [A]_{(\chi)} T.
+$${#eq-VFS_gram_schmidt_transformation_3}
+
 
 :::
 
@@ -1400,6 +1414,28 @@ $${#eq-VFS_gram_schmidt_transformation_2}
 
 ### 연습문제 {.unnumbered}
 
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_5_6_1}
+
+#### Arfken 5.6.1
+
+($1$) 두 스핀 함수 $\varphi_1=\alpha,\,\varphi_2=\beta$ 를 정규직교기저로 하고 다음 관꼐를 이용하여 $S_x,\,S_y,\,S_z$ 에 대한 $2\times 2$ 행렬을 구성하라.
+
+$$
+S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2}\alpha,\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
+$$
+
+($2$)
+
+:::
+
+</div>
+
+::: {.solution}
+
+
+:::
 
 </br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 

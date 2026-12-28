@@ -1394,16 +1394,38 @@ A' = UAU^\dagger
 <p><span id="eq-VFS_gram_schmidt_transformation_2"><span class="math display">\[
 S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
 \tag{2.29}\]</span></span></p>
-<p>이다. 이제 연산자 <span class="math inline">\(A\)</span> 에 대한 <span class="math inline">\((\chi)\)</span> 기저 표현에서 <span class="math inline">\((\varphi)\)</span> 기저 표현으로 변환하는 것을 생각하자. $</p>
+<p>이다. 이제 연산자 <span class="math inline">\(A\)</span> 에 대한 <span class="math inline">\((\chi)\)</span> 기저 표현에서 <span class="math inline">\((\varphi)\)</span> 기저 표현으로 변환하는 것을 생각하자.</p>
+<p><span class="math display">\[
+\begin{aligned}
+([A]_{(\varphi)})_{\mu\nu} &amp;= \langle \varphi_\mu|A|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | A |T_{j\nu}\chi_j\rangle \\[0.3em]
+&amp;= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |A|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([A]_{(\chi)})_{ij}T_{j\nu}
+\end{aligned}
+\]</span></p>
+<p>이므로</p>
+<p><span id="eq-VFS_gram_schmidt_transformation_3"><span class="math display">\[
+[A]_{(\varphi)} = T^\dagger [A]_{(\chi)} T.
+\tag{2.30}\]</span></span></p>
 </div>
 </div>
 </section>
 <section id="연습문제-5" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="연습문제-5">연습문제</h3>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_6_1" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.19 (Arfken 5.6.1)</strong></span> (<span class="math inline">\(1\)</span>) 두 스핀 함수 <span class="math inline">\(\varphi_1=\alpha,\,\varphi_2=\beta\)</span> 를 정규직교기저로 하고 다음 관꼐를 이용하여 <span class="math inline">\(S_x,\,S_y,\,S_z\)</span> 에 대한 <span class="math inline">\(2\times 2\)</span> 행렬을 구성하라.</p>
+<p><span class="math display">\[
+S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2}\alpha,\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
+\]</span></p>
+<p>(<span class="math inline">\(2\)</span>)</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span></p>
+</div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-arfken_5_6_3" class="theorem exercise">
-<p><span class="theorem-title"><strong>연습문제 2.19 (Arfken 5.6.3)</strong></span> 기저 <span class="math inline">\((\chi_\nu)\)</span> 를 정규직교기저 <span class="math inline">\((\varphi_\mu)\)</span> 로 변환하는 그람-슈미트 과정을 생각하자.</p>
+<p><span class="theorem-title"><strong>연습문제 2.20 (Arfken 5.6.3)</strong></span> 기저 <span class="math inline">\((\chi_\nu)\)</span> 를 정규직교기저 <span class="math inline">\((\varphi_\mu)\)</span> 로 변환하는 그람-슈미트 과정을 생각하자.</p>
 </div>
 </div>
 <div class="soution">
