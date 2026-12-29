@@ -1,0 +1,57 @@
+\documentclass[border=10pt,tikz]{standalone}
+\usepackage{amsmath} % for \dfrac
+\usepackage{physics}
+\usepackage{tikz,pgfplots}
+\usepackage{tikz-3dplot}
+\usepackage[outline]{contour} % glow around text
+\usetikzlibrary{angles,quotes} % for pic (angle labels)
+\usetikzlibrary{arrows,arrows.meta}
+\usetikzlibrary{calc}
+\usetikzlibrary{decorations.markings}
+\tikzset{>=latex} % for LaTeX arrow head
+\usepackage{xcolor}
+\colorlet{mygreen}{green!45!black}
+\colorlet{myviolet}{violet!90}
+\colorlet{myred}{red!70!black}
+\colorlet{myblue}{blue!70!black}
+\colorlet{lightgreen}{green!60!black!70}
+\begin{document}
+\begin{tikzpicture}
+  \begin{axis}[
+    axis lines=middle,          % 축을 가운데(원점 교차)에 배치
+    xmin=0, xmax=7,
+    ymin=-4, ymax=4,
+    xlabel={},
+    ylabel={},
+    xlabel style={at={(ticklabel* cs:1)}, anchor=west},
+    ylabel style={at={(ticklabel* cs:1)}, anchor=south},
+    xtick = \empty,
+    ytick = {-2, 0, 2},
+    yticklabels={$-2$,$0$, $2$},
+    hide obscured y ticks=false,
+    % grid=both,
+    % grid style={dotted, gray},
+  ]
+    \addplot[domain=-0:2*pi, samples=200, thick, myblue] 
+    {
+        2*(sin(deg(x))-sin(2*deg(x))/2 + sin(3*deg(x))/3 - sin(4*deg(x))/4)
+        };
+        \addlegendentry{4 term}
+    \addplot[domain=0:2*pi, samples=200, thick, myred] 
+    {
+        2*(sin(deg(x))-sin(2*deg(x))/2 + sin(3*deg(x))/3 - sin(4*deg(x))/4 + sin(5*deg(x))/5 - sin(6*deg(x))/6)
+        };
+        \addlegendentry{6 term}
+   \addplot[domain=0:2*pi, samples=200, thick, mygreen] 
+    {
+        2*(sin(deg(x))-sin(2*deg(x))/2 + sin(3*deg(x))/3 - sin(4*deg(x))/4 + sin(5*deg(x))/5 - sin(6*deg(x))/6 + sin(7*deg(x))/7 - sin(8*deg(x))/8 + sin(9*deg(x))/9 - sin(10*deg(x))/10)
+        };
+        \addlegendentry{10 term}
+
+    \node [below right] at (axis cs: pi, 0) {$\pi$};
+    \node [below right] at (axis cs: 2*pi, 0) {$2\pi$};
+    
+  \end{axis}
+\end{tikzpicture}
+
+\end{document}

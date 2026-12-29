@@ -111,7 +111,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating slimcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -412,14 +412,19 @@ window.Quarto = {
   <ul>
   <li><a href="#푸리에-급수" id="toc-푸리에-급수" class="nav-link active" data-scroll-target="#푸리에-급수"><span class="header-section-number">23.1</span> 푸리에 급수</a>
   <ul class="collapse">
-  <li><a href="#sec-IntegramTransform_fourier_transform" id="toc-sec-IntegramTransform_fourier_transform" class="nav-link" data-scroll-target="#sec-IntegramTransform_fourier_transform"><span class="header-section-number">23.1.1</span> 푸리에 급수</a></li>
-  <li><a href="#sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform" id="toc-sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform" class="nav-link" data-scroll-target="#sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform"><span class="header-section-number">23.1.2</span> 푸리에 전개의 스튀름-리우빌 이론</a></li>
+  <li><a href="#sec-FourierSeries_fourier_transform" id="toc-sec-FourierSeries_fourier_transform" class="nav-link" data-scroll-target="#sec-FourierSeries_fourier_transform"><span class="header-section-number">23.1.1</span> 푸리에 급수</a></li>
+  <li><a href="#sec-FourierSeries_sturm_liouville_theory_of_fourier_transform" id="toc-sec-FourierSeries_sturm_liouville_theory_of_fourier_transform" class="nav-link" data-scroll-target="#sec-FourierSeries_sturm_liouville_theory_of_fourier_transform"><span class="header-section-number">23.1.2</span> 푸리에 전개의 스튀름-리우빌 이론</a></li>
+  <li><a href="#sec-FourierSeries_discontinuous_functions" id="toc-sec-FourierSeries_discontinuous_functions" class="nav-link" data-scroll-target="#sec-FourierSeries_discontinuous_functions"><span class="header-section-number">23.1.3</span> 불연속 함수</a></li>
+  <li><a href="#sec-FourierSeries_periodic_functions" id="toc-sec-FourierSeries_periodic_functions" class="nav-link" data-scroll-target="#sec-FourierSeries_periodic_functions"><span class="header-section-number">23.1.4</span> 주기 함수</a></li>
+  <li><a href="#sec-FourierSeries_symmetry" id="toc-sec-FourierSeries_symmetry" class="nav-link" data-scroll-target="#sec-FourierSeries_symmetry"><span class="header-section-number">23.1.5</span> 대칭</a></li>
+  <li><a href="#sec-FourierSeries_operations_on_fourier-series" id="toc-sec-FourierSeries_operations_on_fourier-series" class="nav-link" data-scroll-target="#sec-FourierSeries_operations_on_fourier-series"><span class="header-section-number">23.1.6</span> 푸리에 전게애 대한 연산</a></li>
+  <li><a href="#sec-FourierSeries_summing_fourier_series" id="toc-sec-FourierSeries_summing_fourier_series" class="nav-link" data-scroll-target="#sec-FourierSeries_summing_fourier_series"><span class="header-section-number">23.1.7</span> 급수들의 합</a></li>
   </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block page-columns page-full" id="quarto-document-content">
 
 
 
@@ -436,10 +441,10 @@ window.Quarto = {
 \DeclareMathOperator*{\argmax}{argmax}
 \]</span></p>
 </div>
-<section id="푸리에-급수" class="level2" data-number="23.1">
+<section id="푸리에-급수" class="level2 page-columns page-full" data-number="23.1">
 <h2 data-number="23.1" class="anchored" data-anchor-id="푸리에-급수"><span class="header-section-number">23.1</span> 푸리에 급수</h2>
-<section id="sec-IntegramTransform_fourier_transform" class="level3" data-number="23.1.1">
-<h3 data-number="23.1.1" class="anchored" data-anchor-id="sec-IntegramTransform_fourier_transform"><span class="header-section-number">23.1.1</span> 푸리에 급수</h3>
+<section id="sec-FourierSeries_fourier_transform" class="level3" data-number="23.1.1">
+<h3 data-number="23.1.1" class="anchored" data-anchor-id="sec-FourierSeries_fourier_transform"><span class="header-section-number">23.1.1</span> 푸리에 급수</h3>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -450,16 +455,16 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<div id="def-IntegralTransform_fourier_series_2" class="theorem definition">
+<div id="def-FourierSeries_fourier_series_2" class="theorem definition">
 <p><span class="theorem-title"><strong>정의 23.1</strong></span> 함수 <span class="math inline">\(f(x)\)</span> 를 아래와 같이 사인 함수와 코사인 함수의 합으로 전개하는 것을 <strong>푸리에 급수 (Fourier series)</strong> 라고 한다.</p>
-<p><span id="eq-IntegralTransform_definition_of_fourier_series"><span class="math display">\[
+<p><span id="eq-FourierSeries_definition_of_fourier_series"><span class="math display">\[
 f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty a_n \cos (nx) + \sum_{n=1}^\infty b_n \sin (nx).
 \tag{23.1}\]</span></span></p>
 <p>여기서 계수 <span class="math inline">\(a_0,\,a_n,\,b_n\)</span> 은</p>
-<p><span id="eq-IntegranTransform_first_coefficients_of_fourier_series"><span class="math display">\[
+<p><span id="eq-FourierSeries_first_coefficients_of_fourier_series"><span class="math display">\[
 a_n =\dfrac{1}{\pi}\int_0^{2\pi} f(s) \cos (ns)\,ds, \qquad n=0,\,1,\,2,\ldots
 \tag{23.2}\]</span></span></p>
-<p><span id="eq-IntegranTransform_second_coefficients_of_fourier_series"><span class="math display">\[
+<p><span id="eq-FourierSeries_second_coefficients_of_fourier_series"><span class="math display">\[
 b_n = \dfrac{1}{\pi}\int_0^{2\pi} f(s) \sin(ns) \,ds, \qquad n=1,\,2,\ldots .
 \tag{23.3}\]</span></span></p>
 <p>이다. 물론 이 값이 존재할때에만 의미가 있다.</p>
@@ -468,16 +473,16 @@ b_n = \dfrac{1}{\pi}\int_0^{2\pi} f(s) \sin(ns) \,ds, \qquad n=1,\,2,\ldots .
 </div>
 <p><span class="math inline">\(f(x)\)</span> 가 <span class="math inline">\([0,\,2\pi]\)</span> 구간에서 유한개의, 유한한 불연속점을 가지며, 극값 역시 유한개이면 푸리에 전개가 가능하다는 것이 알려져 있다. 이 조건을 만족하는 함수를 <strong>piecewise regualar</strong> 하다고 하며 이 조건을 <strong>디리클레 조건(Dirichlet conditions)</strong> 이라고 한다. 우리가 다루는 대부분의 함수는 이 조건을 만족한다.</p>
 <p>푸리에 급수를 복소수로 표현하면</p>
-<p><span id="eq-IntegralTransform_fourier_transform_in_complex_number"><span class="math display">\[
+<p><span id="eq-FourierSeries_fourier_transform_in_complex_number"><span class="math display">\[
 f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}
 \tag{23.4}\]</span></span></p>
 <p>이며, 여기서</p>
-<p><span id="eq-IntegralTransform_coefficients_of_fourier_transform_in_complex_number"><span class="math display">\[
-c_n = \dfrac{1}{2}(a_n-ib_n),\qquad c_{-n} = \dfrac{1}{2}(a_n+ib_n),qquad c_0 = \dfrac{a_0}{2}.
+<p><span id="eq-FourierSeries_coefficients_of_fourier_transform_in_complex_number"><span class="math display">\[
+c_n = \dfrac{1}{2}(a_n-ib_n),\qquad c_{-n} = \dfrac{1}{2}(a_n+ib_n),\qquad c_0 = \dfrac{a_0}{2}.
 \tag{23.5}\]</span></span></p>
 </section>
-<section id="sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform" class="level3" data-number="23.1.2">
-<h3 data-number="23.1.2" class="anchored" data-anchor-id="sec-IntegramTransform_sturm_liouville_theory_of_fourier_transform"><span class="header-section-number">23.1.2</span> 푸리에 전개의 스튀름-리우빌 이론</h3>
+<section id="sec-FourierSeries_sturm_liouville_theory_of_fourier_transform" class="level3" data-number="23.1.2">
+<h3 data-number="23.1.2" class="anchored" data-anchor-id="sec-FourierSeries_sturm_liouville_theory_of_fourier_transform"><span class="header-section-number">23.1.2</span> 푸리에 전개의 스튀름-리우빌 이론</h3>
 <p><span class="math inline">\([0,\, 2\pi]\)</span> 구간에서 정의된 미분방정식</p>
 <p><span class="math display">\[
 -y'' (x) = \lambda  y(x)
@@ -494,6 +499,199 @@ c_n = \dfrac{1}{2}(a_n-ib_n),\qquad c_{-n} = \dfrac{1}{2}(a_n+ib_n),qquad c_0 = 
 <p><span class="math display">\[
 \varphi_0 = \dfrac{1}{\sqrt{2\pi}} ,\quad \varphi_n = \dfrac{\cos nx}{\sqrt{\pi}},\quad \varphi_{-n}= \dfrac{\sin nx}{\sqrt{\pi}},\quad (n=1,\,2,\ldots)
 \]</span></p>
+</section>
+<section id="sec-FourierSeries_discontinuous_functions" class="level3 page-columns page-full" data-number="23.1.3">
+<h3 data-number="23.1.3" class="anchored" data-anchor-id="sec-FourierSeries_discontinuous_functions"><span class="header-section-number">23.1.3</span> 불연속 함수</h3>
+<div class="page-columns page-full"><p>푸리에 급수와 멱급수 전개는 상당한 차이가 있다. 제곱 급수는 본질적으로 한 점에 대한 전개이며, 그 점에 대한 정보만을 사용한다(물론 그 함수의 도함수의 값을 포함한다). 우리는 이미 멱급수 전개가 가장 가까운 특이점의 위치에 의해 정의된 수렴 반경 내에서만 수렴한다는 것을 알고 있다. 그러나 푸리에 급수(또는 직교 함수의 모든 전개)는 전체 전개 구간의 정보를 사용하므로, 그 구간 내에서 “비병리적” 특이점을 가진 함수들을 기술할 수 있다. 그러나 우리는 또한 직교 전개에 의한 함수의 표현이 평균 수렴한다는 것을 알고 있다<span class="math inline">\(^1\)</span>. 이 특징은 불연속성을 가진 함수들의 확장에 적용되며, 확장이 수렴해야 할 고유값이 존재하지 않을 때 활용된다. 그러나 푸리에 급수에 대해, 디리클레 조건을 만족하는 함수 <span class="math inline">\(f(x)\)</span> 가 점 <span class="math inline">\(x_0\)</span> 에서 불연속임을 증명할 수 있으며, 그 지점에서 평가된 푸리에 급수는 좌·우 접근의 극한에 대한 산술 평균이 된다.</p><div class="no-row-height column-margin column-container"><span class="margin-aside"><span class="math inline">\(^1\)</span> 평균 수렴에 대해서는 <a href="../../src/vector_space/vector_space.html#sec-VFS_bessel_inequality">베셀 부등식</a>을 보라.</span></div></div>
+<p><span class="math display">\[
+f_\text{Fourier series}(x_0) = \lim_{\varepsilon \to 0} \left[\dfrac{f(x_0+\varepsilon) + f(x_0-\varepsilon)}{2}\right]
+\]</span></p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-FourierSeries_sawtooth_wave" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-FourierSeries_sawtooth_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/sawtooth/sawtooth.png" class="img-fluid figure-img" width="300">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-FourierSeries_sawtooth_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;23.1: 톱니 모양 파형
+</figcaption>
+</figure>
+</div>
+</div></div><br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-FourierSeries_sawtooth_wave" class="theorem example">
+<p><span class="theorem-title"><strong>예제 23.1 (<strong>톱니파</strong>)</strong></span> 푸리에 급수의 수렴과 그 급수에서 유한한 개수의 항만을 사용할 때의 오차를 이해하기 위해 아래의 톱니 파형(<a href="#fig-FourierSeries_sawtooth_wave" class="quarto-xref">그림&nbsp;<span>23.1</span></a>) 을 생각한다.</p>
+<p><span id="eq-FourierSeries_sawtooth_wave"><span class="math display">\[
+f(x) = \left\{ \begin{array}{ll}x,&amp; 0 \le x \le \pi, \\ x-2\pi, \quad &amp; \pi &lt; x \le 2\pi. \end{array}\right.
+\tag{23.6}\]</span></span></p>
+<p><a href="#eq-FourierSeries_first_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.2</span></a> 과 <a href="#eq-FourierSeries_second_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.3</span></a> 를 이용하여 푸리에 전개를 수행하면</p>
+<p><span id="eq-FourierSeries_fourier_sawtooth_wave"><span class="math display">\[
+f(x) = 2\left[\sin x - \dfrac{\sin 2x}{2} + \dfrac{\sin 3x}{3} - +\cdots + (-1)^n \dfrac{\sin nx}{n} + \cdots \right]
+\tag{23.7}\]</span></span></p>
+<p>이며, 유한한 항에 대한 합을 그래프로 그리면 <a href="#fig-FourierSeries_fourier_sawtooth_wave" class="quarto-xref">그림&nbsp;<span>23.2</span></a> 와 같다.</p>
+<ol type="1">
+<li>고려하는 항의 수가 증가할수록 표현의 정확도가 꾸준히 증가한다.</li>
+<li><span class="math inline">\(x=\pi\)</span> 에서, <span class="math inline">\(f(x)가\)</span> <span class="math inline">\(+\pi\)</span> 에서 <span class="math inline">\(-\pi\)</span> 로 불연속적으로 변할 때, 모든 곡선은 이 두 값의 평균을 통과한다. 즉 <span class="math inline">\(f(\pi)= 0\)</span> 이다.</li>
+<li><span class="math inline">\(x= \pi\)</span> 의 불연속점 부근에서는 지속되는 오버슈트가 존재하며 사라지지 않을 것처럼 보인다.</li>
+</ol>
+</div>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-FourierSeries_fourier_sawtooth_wave" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-FourierSeries_fourier_sawtooth_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/sawtooth/fourier_sawtooth.png" class="img-fluid figure-img" width="350">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-FourierSeries_fourier_sawtooth_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;23.2: 톱니모양 파형의 푸리에 전개
+</figcaption>
+</figure>
+</div>
+</div></div></section>
+<section id="sec-FourierSeries_periodic_functions" class="level3 page-columns page-full" data-number="23.1.4">
+<h3 data-number="23.1.4" class="anchored" data-anchor-id="sec-FourierSeries_periodic_functions"><span class="header-section-number">23.1.4</span> 주기 함수</h3>
+<p>푸리에 급수는 주기 함수, 특히 신호 처리를 위한 파형을 나타내는 데 널리 사용된다. 수열의 형태는 본질적으로 주기적이며, <a href="#eq-FourierSeries_definition_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.1</span></a> 와 <a href="#eq-FourierSeries_fourier_transform_in_complex_number" class="quarto-xref">식&nbsp;<span>23.4</span></a> 에서의 전개는 <span class="math inline">\(2\pi\)</span> 주기를 가지며, <span class="math inline">\(\sin nx,\,\cos nx, \exp(i nx)\)</span> 각각은 그 구간에서 <span class="math inline">\(n\)</span> 개의 진동 사이클을 이룬다. 따라서, 푸리에 전개의 계수는 길이 <span class="math inline">\(2\pi\)</span> 인 구간으로부터 결정되는 반면, 그 전개 자체(해당 함수가 실제로 주기적인 경우)는 <span class="math inline">\(x\)</span> 의 무한 범위에 적용된다. 주기성은 또한 계수를 결정하는 데 사용되는 구간이 <span class="math inline">\([0,\,2\pi]\)</span> 일 필요는 없으며, 그 길이의 다른 구간이 될 수 있음을 의미한다. 종종 사람들은 <a href="#eq-FourierSeries_first_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.2</span></a> 와 <a href="#eq-FourierSeries_second_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.3</span></a> 의 적분구간이 <span class="math inline">\([-\pi,\,\pi]\)</span> 로 변경되는 상황을 마주한다. 사실, <a href="#exm-FourierSeries_sawtooth_wave" class="quarto-xref">예제&nbsp;<span>23.1</span></a> 을 <span class="math inline">\(f(x)= x\)</span>, <span class="math inline">\(-\pi&lt;x &lt;\pi\)</span> 로 바꾸는 것은 자연스럽다. 이는 물론 불연속성을 제거하거나 푸리에 급수의 형태를 변경하지 않는다. 불연속성은 단순히 <span class="math inline">\(x\)</span> 의 구간 끝으로 이동된다.</p>
+<p>실제 상황에서는 푸리에 전개의 자연스러운 구간은 파동의 파장 구간이 되므로, 푸리에 급수를 재정의하여 <a href="#eq-FourierSeries_definition_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.1</span></a> 을 다음과 같이 바꿀 수 있다.</p>
+<p><span id="eq-FourierSeries_definition_of_fourier_series_for_L"><span class="math display">\[
+f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty a_n \cos \dfrac{n\pi x}{L} + \sum_{n=1}^\infty b_n \sin \dfrac{n\pi x}{L}.
+\tag{23.8}\]</span></span></p>
+<p>여기서</p>
+<p><span id="eq-FourierSeries_first_coefficients_of_fourier_series_for_L"><span class="math display">\[
+a_n = \dfrac{1}{L}\int_{-L}^L f(s)\, \cos \dfrac{n\pi s}{L}\,dx, \qquad n =0,\,1,\,2,\ldots,
+\tag{23.9}\]</span></span></p>
+<p><span id="eq-FourierSeries_second_coefficients_of_fourier_series_for_L"><span class="math display">\[
+b_n = \dfrac{1}{L}\int_{-L}^L f(s)\, \sin \dfrac{n\pi s}{L}\,dx, \qquad n =1,\,2,\ldots.
+\tag{23.10}\]</span></span></p>
+<div class="page-columns page-full"><p>많은 문제에서 푸리에 전개의 <span class="math inline">\(x\)</span> 의존성은 <strong>위상 속도 (phase velocity)</strong> <span class="math inline">\(v\)</span>와 함께 (예를 들어 <span class="math inline">\(+x\)</span> 방향으로) 움직이는 파동 분포의 공간적 의존성을 설명합니다. 이는 <span class="math inline">\(x\)</span> 대신 <span class="math inline">\(x-vt\)</span> 를 써야 함을 의미하며, 이는 암묵적으로 파동의 형태가 앞으로 진행할수록 유지된다는 것을 의미한다<span class="math inline">\(^2\)</span>. 푸리에 전개에서의 각각의 항은 이제 이렇게 해석 될 수 있다. 예를 들어 </p><div class="no-row-height column-margin column-container"><span class="margin-aside"><span class="math inline">\(^2\)</span> 물리적 매질에서의 파동의 경우 이 가정은 항상 옳은 것은 아니며, 이는 매질의 시간 의존적 응답 특성에 따라 달라진다.</span></div></div>
+<p><span class="math display">\[
+\cos \left[\dfrac{n\pi}{L}(x-vt)\right]
+\]</span></p>
+<p>와 같은 항을 생각하자. 일정한 <span class="math inline">\(t\)</span> 에서 <span class="math inline">\(x\)</span> 가 <span class="math inline">\(2L/n\)</span> 만큼 증가하면 코사인 함수는 변하지 않는다. 또한 진동 주기(일정한 <span class="math inline">\(x\)</span> 에서의 <span class="math inline">\(t\)</span> 의 변화)가 <span class="math inline">\(T= 2L/nv\)</span> 이며, 이는 진동수 <span class="math inline">\(\nu = nv/2L\)</span> 을 의미한다. <span class="math inline">\(n = 1\)</span> 일 때의 진동수를 기본 진동수 라고 부르고 <span class="math inline">\(\nu_0 = v/2L\)</span> 이라고 표기한다. 푸리에 급수에서 <span class="math inline">\(n &gt;\)</span> 1에 대한 각 항은 기본 주파수의 <strong>배음 (harmonics)</strong>, 즉 고조파를 설명하며 <span class="math inline">\(n\nu_0\)</span> 로 쓴다.</p>
+<p>푸리에 해석이 적합한 전형적인 문제는 진동 운동을 하는 입자가 주기적인 구동력에 의해 영향을 받는 경우이다. 문제가 선형 ODE로 설명된다면, 우리는 구동력에 대한 푸리에 전개를 수행하고 각 고조파를 개별적으로 풀 수 있다. 이것은 푸리에 전개를 실용적인 도구일 뿐만 아니라 좋은 분석 도구로 만든다. 여기서 그 효용성이 문제의 선형성에 크게 의존한다는 것을 이해햐야 한다. 비선형 문제에서는 전체 해가 구성 해들의 중첩이 아니다.</p>
+<p>앞서 우리는 위상속도 <span class="math inline">\(v\)</span> 가 푸리에 급수의 모든 항에 대해 동일하다는 가정 하에 진행했다. 이 가정은 파동 운동을 지지하는 매질이 모든 진동수에서 힘에 대해 동일한 정도로 반응한다는 의미이다. 예를 들어, 매질이 고주파에서 빠르게 반응하기엔 너무 큰 입자들로 구성되어 있다면, 파형의 해당 요소들은 감쇠되고 전파하는 파동에서 감쇠되다가 제거된다. 반대로, 시스템에 특정 주파수에서 공명하는 구성 요소가 포함되어 있다면, 해당 주파수에서의 응답이 향상된다. 푸리에 전개는 물리학자(및 엔지니어)에게 파형을 분석하고 원하는 거동을 제공하는 매체(예: 회로)를 설계하는 강력한 도구를 제공한다.</p>
+<p>때때로 제기되는 질문 중 하나는 “배음음은 처음부터 존재했는가, 아니면 우리의 푸리에 분석에 의해 만들어진 것인가?” 한 답변은 함수적 해상도를 배음로 변환하고, 벡터의 해상도를 직사각형 성분으로 비교합니다. 그 구성 요소들은 존재했을 가능성이 있으며, 이는 분리되고 관찰될 수 있다는 의미이지만, 그 해는 확실히 유일하지 않다. 따라서 많은 저자들은 고조파가 우리의 전개 선택에 의해 만들어졌다고 말하는 것을 선호한다. 다른 직교 함수 집합에서의 다른 전개는 다른 분해를 생성한다.</p>
+<p>함수가 주기적이지 않다면 어떻게 될까? 우리는 여전히 그 푸리에 전개를 얻을 수 있지만, (<span class="math inline">\(a\)</span>) 결과는 당연히 전개 구간이 어떻게 선택되는지(위치와 길이 모두)에 따라 달라지며, (<span class="math inline">\(b\)</span>) 전개 구간 외의 정보를 사용하여 전개을 구하지 않았기 때문에, 전개가 우리 함수에 대한 합리적인 근사치를 제공할 것이라는 현실적인 기대를 가질 수 없다.</p>
+</section>
+<section id="sec-FourierSeries_symmetry" class="level3 page-columns page-full" data-number="23.1.5">
+<h3 data-number="23.1.5" class="anchored" data-anchor-id="sec-FourierSeries_symmetry"><span class="header-section-number">23.1.5</span> 대칭</h3>
+<p><span class="math inline">\(f(x)\)</span> 가 <span class="math inline">\(x\)</span> 에 대해 우함수라면, <span class="math inline">\(f(x)\)</span> 의 푸리에 전개는 어떠한 기함수 항도 포함할 수 없다. 푸리에 전개의 모든 항은 선형독립이기 때문에, 다른 항을 유지하면서 기함수 항을 제거할 수 없다. 우리가 <span class="math inline">\([-\pi,\,\pi]\)</span> 구간에서 푸리에 전개한다면 우함수에 대한 푸리에 전개는</p>
+<p><span id="eq-FourierSeries_fourier_expansion_for_even_function"><span class="math display">\[
+f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty a_n \cos nx
+\tag{23.11}\]</span></span></p>
+<p>이다. 마찬가지로 <span class="math inline">\(f(x)\)</span> 가 기함수라면 푸리에 전개는 아래의 형태이다.</p>
+<p><span id="eq-FourierSeries_fourier_expansion_for_odd_function"><span class="math display">\[
+f(x) = \sum_{n=1}^\infty a_n \sin nx.
+\tag{23.12}\]</span></span></p>
+<p>이 경우 <a href="#eq-FourierSeries_fourier_expansion_for_even_function" class="quarto-xref">식&nbsp;<span>23.11</span></a> 를 푸리에 코사인 전개, <a href="#eq-FourierSeries_fourier_expansion_for_odd_function" class="quarto-xref">식&nbsp;<span>23.12</span></a> 를 푸리에 사인 전개라고 한다.</p>
+<br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-FourierSeries_different_expansion_of_x" class="theorem example">
+<p><span class="theorem-title"><strong>예제 23.2 (<strong><span class="math inline">\(f(x)=x\)</span> 에 대한 다른 전개</strong>)</strong></span> <span class="math inline">\([0,\,\pi]\)</span> 구간에서의 <span class="math inline">\(f(x)=x\)</span> 를 세가지 방법으로 전개 할 수 있다.</p>
+<p>(<span class="math inline">\(a\)</span>) 멱급수 전개. 당연하게도 <span class="math inline">\(f(x)=x\)</span>.</p>
+<p>(<span class="math inline">\(b\)</span>) <a href="#eq-FourierSeries_fourier_sawtooth_wave" class="quarto-xref">식&nbsp;<span>23.7</span></a> 형태의 푸리에 사인 전개</p>
+<p>(<span class="math inline">\(c\)</span>) 푸리에 코사인 전개에서의 계수를 구하면 <span class="math display">\[
+a_n = \dfrac{2}{\pi} \int_0^\pi x\cos nx\, dx = \left\{\begin{array}{rl} \pi, &amp; n=0,\\ - \dfrac{4}{n^2\pi}, &amp; n = 1,3,5,\ldots, \\ 0, &amp; n=2,4,6,\ldots\end{array}\right.
+\]</span></p>
+<p>으로 푸리에 전개는 다음과 같다.</p>
+<p><span class="math display">\[
+f(x) = \dfrac{\pi}{2} - \sum_{n=0}^\infty \dfrac{4}{\pi} \dfrac{\cos (2n+1)x}{(2n+1)^2}.
+\]</span></p>
+<p>이 세가지 방법에 대한 그림은 <a href="#fig-FourierSeries_fourier_fx_x" class="quarto-xref">그림&nbsp;<span>23.3</span></a> 이다.</p>
+</div>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-FourierSeries_fourier_fx_x" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-FourierSeries_fourier_fx_x-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fx_x/fx_x.png" class="img-fluid figure-img" width="350">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-FourierSeries_fourier_fx_x-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;23.3: <span class="math inline">\(f(x)=x\)</span> 의 푸리에 전개. (<span class="math inline">\(a\)</span>), (<span class="math inline">\(b\)</span>), (<span class="math inline">\(c\)</span>) 는 본문에 기술됨.
+</figcaption>
+</figure>
+</div>
+</div></div></section>
+<section id="sec-FourierSeries_operations_on_fourier-series" class="level3" data-number="23.1.6">
+<h3 data-number="23.1.6" class="anchored" data-anchor-id="sec-FourierSeries_operations_on_fourier-series"><span class="header-section-number">23.1.6</span> 푸리에 전게애 대한 연산</h3>
+<section id="푸리에-급수의-적분" class="level4">
+<h4 class="anchored" data-anchor-id="푸리에-급수의-적분"><strong>푸리에 급수의 적분</strong></h4>
+<p>푸리에 전개</p>
+<p><span id="eq-FourierSeries_arfken_19_15"><span class="math display">\[
+f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty a_n \cos nx + \sum_{n=1}^\infty b_n \sin nx
+\tag{23.13}\]</span></span></p>
+<p>를 항별로 적분하면</p>
+<p><span id="eq-FourierSeries_integration_by_terms_of_fourier_series"><span class="math display">\[
+\int_{x_0}^x f(x)\,dx = \left.\dfrac{a_0x}{2}\right|_{x_0}^x + \left.\sum_{n=1}^\infty\dfrac{a_n}{n}\sin nx\right|_{x_0}^x - \left. \sum_{n=1}^\infty \dfrac{b_n}{n}\cos nx\right|_{x_0}^x.
+\tag{23.14}\]</span></span></p>
+<p>적분의 효과는 각 계수의 분모를 <span class="math inline">\(n\)</span> 으로 나누는 것으로, 원래보다 더 빨리 수렴한다. 그 결과로 수렴하는 푸리에 급수는 항상 항별로 적분될 수 있으며, 그 결과 급수는 원래 함수의 적분에 균등수렴한다. 실제로, 항별 적분은 원래 급수 <a href="#eq-FourierSeries_arfken_19_15" class="quarto-xref">식&nbsp;<span>23.13</span></a> 가 수렴하지 않더라도 <span class="math inline">\(f(x)\)</span> 가 적분 가능하면 유효할 수 있다.</p>
+<p>엄밀하게 말하면 <a href="#eq-FourierSeries_integration_by_terms_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.14</span></a> 푸리에 급수가 니지만 <span class="math inline">\(a_0\ne 0\)</span> 일 경우</p>
+<p><span class="math display">\[
+\int_{x_0}^x f(x)\,dx -\dfrac{1}{2}a_0x
+\]</span></p>
+<p>는 푸리에 급수이다.</p>
+</section>
+<section id="푸리에-급수의-미분" class="level4">
+<h4 class="anchored" data-anchor-id="푸리에-급수의-미분"><strong>푸리에 급수의 미분</strong></h4>
+<p>푸리에 급수의 미분은 적분과 매우 다르다. 예를 들어 <a href="#exm-FourierSeries_different_expansion_of_x" class="quarto-xref">예제&nbsp;<span>23.2</span></a> 의 (<span class="math inline">\(c\)</span>) 급수에 대해 <span class="math inline">\(f(x)=x\)</span> 와 로 놓으면</p>
+<p><span id="eq-FourierSeries_for_derivative_of_fourier_series_1"><span class="math display">\[
+x=2\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} ,\qquad -\pi &lt; x &lt; \pi
+\tag{23.15}\]</span></span></p>
+<p>이며 양변을 미분히면 <span id="eq-FourierSeries_for_derivative_of_fourier_series_2"><span class="math display">\[
+1 = 2\sum_{n=1}^\infty (-1)^{n+1}\cos nx
+\tag{23.16}\]</span></span></p>
+<p>이어야 한다. 그러나 우변은 수렴하지 않으므로 오류이다.</p>
+<p>아래 <a href="#fig-FourierSeries_triangular_wave" class="quarto-xref">그림&nbsp;<span>23.4</span></a> 와 같은 삼각파를 생각하자.</p>
+<div id="fig-FourierSeries_triangular_wave" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-FourierSeries_triangular_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/triangular_wave/triangular_wave.png" class="img-fluid figure-img" width="350">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-FourierSeries_triangular_wave-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;23.4: 삼각파.
+</figcaption>
+</figure>
+</div>
+<p>여기에 대한 푸리에 급수는</p>
+<p><span id="eq-FourierSeries_fourier_series_of_triangular_wave"><span class="math display">\[
+f(x) = \dfrac{\pi}{2} - \dfrac{4}{\pi} \sum_{n=1, \text{odd}}^\infty \dfrac{\cos nx}{n^2}
+\tag{23.17}\]</span></span></p>
+<p>이며 <a href="#eq-FourierSeries_for_derivative_of_fourier_series_1" class="quarto-xref">식&nbsp;<span>23.15</span></a> 보다 빠르게 수렴하며, 실제로는 절대수렴한다. 항별로 미분하면</p>
+<p><span id="eq-FourierSeries_derivative_of_fourier_series_of_triangular_wave"><span class="math display">\[
+f'(x) = \dfrac{4}{\pi} \sum_{n=1, \text{odd}}^\infty \dfrac{\sin nx}{n}
+\tag{23.18}\]</span></span></p>
+<p>이며 이것은 아래와 같이 정의된 사각파의 푸리에 급수이다. <a href="#fig-FourierSeries_triangular_wave" class="quarto-xref">그림&nbsp;<span>23.4</span></a> 를 보면 이를 이해 할 수 있다.</p>
+<p><span id="eq-FourierSeries_for_derivative_of_fourier_series_3"><span class="math display">\[
+f'(x) = \left\{\begin{array}{rc} 1, &amp; 0 &lt; x &lt; \pi, \\ -1, &amp; -\pi&lt;x&lt;0.\end{array}\right.
+\tag{23.19}\]</span></span></p>
+<ul>
+<li>적분의 역변환인 미분 연산은 각 항의 분자에 <span class="math inline">\(n\)</span> 을 곱하며, 이는 수렴 속도를 감소시키고, 경우에 따라 미분된 급수가 발산할 수 있다.</li>
+<li>일반적으로, 미분된 급수가 균등 수렴하면 항별 미분이 허용된다.</li>
+</ul>
+</section>
+</section>
+<section id="sec-FourierSeries_summing_fourier_series" class="level3" data-number="23.1.7">
+<h3 data-number="23.1.7" class="anchored" data-anchor-id="sec-FourierSeries_summing_fourier_series"><span class="header-section-number">23.1.7</span> 급수들의 합</h3>
+<p>종종 푸리에 급수가 나타내는 함수를 식별하는 가장 효율적인 방법은 단순히 표에서 급수를를 찾아보는 것이다. 하지만 우리가 직접 급수를 합산하고자 할 때, 삼각함수를 복소 지수 형태로 바꾸고, 그 다음 <span class="math inline">\(e^{\pm ix}\)</span> 의 급수형태로 찾아보는 것이 유용하다.</p>
+<br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-FourierSeries_summation_of_a_fourier_series" class="theorem example">
+<p><span class="theorem-title"><strong>예제 23.3</strong></span> 급수 <span class="math inline">\(\sum_{n=1}^\infty (1/n)\cos nx\)</span>, <span class="math inline">\(x\in (0,\,2\pi)\)</span> 는 조건부 수렴하며 <span class="math inline">\(x=0\)</span> 에서 발산한다.</p>
+<p><span class="math display">\[
+\sum_{n=1}^\infty \dfrac{\cos nx}{n} = \lim_{r\to 1}\sum_{n=1}^\infty \dfrac{r^n \cos nx}{n}
+\]</span></p>
+<p>으로 놓으면 <span class="math inline">\(|r|&lt;1\)</span> 에서 절대수렴하는 것을 안다. 이제 삼각함수를 복소 지수함수로 바꿔 보자.</p>
+<p><span class="math display">\[
+\sum_{n=1}^\infty \dfrac{r^n \cos nx}{n} = \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{inx}}{n} + \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{-inx}}{n}.
+\]</span></p>
+<p>우리는</p>
+<p><span class="math display">\[
+\ln (1+x) = \sum_{n=1}^\infty \dfrac{(-1)^{n-1} x^n}{n} = x-\dfrac{x^2}{2} + \dfrac{x^3}{3} - \cdots , \qquad -1&lt;x&lt;1
+\]</span></p>
+</div>
+</div>
 
 
 </section>

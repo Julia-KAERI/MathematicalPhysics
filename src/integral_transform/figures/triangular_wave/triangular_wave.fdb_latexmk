@@ -1,10 +1,11 @@
 # Fdb version 4
-["pdflatex"] 1798008904 "/Users/jiyong/Documents/Projects/MathematicalPhysics/src/vector_space/figures/discontinuous_function/discontinuous.tex" "discontinuous.pdf" "discontinuous" 1798008907 0
-  "/Users/jiyong/Documents/Projects/MathematicalPhysics/src/vector_space/figures/discontinuous_function/discontinuous.tex" 1798008903 1915 98d24dc4cf61dc28705cff93762ad93e ""
-  "/dev/null" 1798008896 0 d41d8cd98f00b204e9800998ecf8427e ""
+["pdflatex"] 1798535202 "/Users/jiyong/Documents/Projects/MathematicalPhysics/src/integral_transform/figures/triangular_wave/triangular_wave.tex" "triangular_wave.pdf" "triangular_wave" 1798535204 0
+  "/Users/jiyong/Documents/Projects/MathematicalPhysics/src/integral_transform/figures/triangular_wave/triangular_wave.tex" 1798535202 2140 76d98f7d02862df7aa3d03f87a55dd88 ""
+  "/dev/null" 1798535184 0 d41d8cd98f00b204e9800998ecf8427e ""
   "/usr/local/texlive/2022/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2022/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
+  "/usr/local/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/local/texlive/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/local/texlive/2022/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2022/texmf-dist/tex/generic/iftex/ifluatex.sty" 1572645307 492 1994775aa15b0d1289725a0b1bbc2d4c ""
@@ -170,10 +171,10 @@
   "/usr/local/texlive/2022/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1674016646 4623355 58034c3eb7ddf7eacc726a83d01e26d2 ""
   "/usr/local/texlive/2022/texmf-var/web2c/pdftex/pdflatex.fmt" 1672789015 7874810 bfa33868b1ee0a17ddb982f07460daa5 ""
   "/usr/local/texlive/2022/texmf.cnf" 1647878952 577 209b46be99c9075fd74d4c0369380e8c ""
-  "discontinuous.aux" 1798008907 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
-  "discontinuous.tex" 1798008903 1915 98d24dc4cf61dc28705cff93762ad93e ""
+  "triangular_wave.aux" 1798535203 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "triangular_wave.tex" 1798535202 2140 76d98f7d02862df7aa3d03f87a55dd88 ""
   (generated)
-  "discontinuous.aux"
-  "discontinuous.log"
-  "discontinuous.pdf"
+  "triangular_wave.aux"
+  "triangular_wave.log"
+  "triangular_wave.pdf"
   (rewritten before read)
