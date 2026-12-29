@@ -467,6 +467,10 @@ window.Quarto = {
   <li><a href="#sec-VFS_similarity_transformation_of_operators" id="toc-sec-VFS_similarity_transformation_of_operators" class="nav-link" data-scroll-target="#sec-VFS_similarity_transformation_of_operators"><span class="header-section-number">2.6.2</span> 연산자의 닮음 변환</a></li>
   <li><a href="#연습문제-5" id="toc-연습문제-5" class="nav-link" data-scroll-target="#연습문제-5">연습문제</a></li>
   </ul></li>
+  <li><a href="#sec-VFS_invariants" id="toc-sec-VFS_invariants" class="nav-link" data-scroll-target="#sec-VFS_invariants"><span class="header-section-number">2.7</span> 불변량</a>
+  <ul class="collapse">
+  <li><a href="#연습문제-6" id="toc-연습문제-6" class="nav-link" data-scroll-target="#연습문제-6">연습문제</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -971,7 +975,7 @@ c[A,\,B] &amp;= [cA,\,B] = [A,\,cB].
 \langle \psi|A\phi\rangle = \langle A^\dagger \psi | \phi\rangle
 \]</span></p>
 <p>인 <span class="math inline">\(A^\dagger\)</span> 가 존재하며 이 <span class="math inline">\(A^\dagger\)</span> 를 <span class="math inline">\(A\)</span> 의 <strong>수반 연산자 (adjoint operator)</strong> 라고 한다. 특히 <span class="math inline">\(A^\dagger = A\)</span> 인 연산자를 <strong>자기 수반 연산자 (self-adjoint operator)</strong> 혹은 <strong>에르미트 연산자 (hermitian operator)</strong> 라고 한다. 반대로 <span class="math inline">\(A^\dagger = - A\)</span> 인 연산자를 <strong>반-에르미트 연산자 (anti-hermitian operator)</strong> 라고 한다.</p>
-<p>연산자 <span class="math inline">\(U\)</span> 가 <span class="math inline">\(U^{-1}=U^\dagger\)</span> 일 때 <span class="math inline">\(U\)</span> 를 <strong>유니타리 연산자 (unitary operator)</strong> 라고 한다. 실벡터공간에서 정의된 유니타리 연산자를 특히 <strong>직교연산자 (orthoonal operator)</strong> 라고 한다.</p>
+<p>연산자 <span class="math inline">\(\mathsf{U}\)</span> 가 <span class="math inline">\(\mathsf{U}^{-1}=\mathsf{U}^\dagger\)</span> 일 때 <span class="math inline">\(\mathsf{U}\)</span> 를 <strong>유니타리 연산자 (unitary operator)</strong> 라고 한다. 실벡터공간에서 정의된 유니타리 연산자를 특히 <strong>직교연산자 (orthoonal operator)</strong> 라고 한다.</p>
 </section>
 <section id="sec-VFS_basis_expansion_of_operators" class="level3" data-number="2.3.4">
 <h3 data-number="2.3.4" class="anchored" data-anchor-id="sec-VFS_basis_expansion_of_operators"><span class="header-section-number">2.3.4</span> 연산자의 기저 전개</h3>
@@ -1055,18 +1059,18 @@ A|\psi\rangle &amp;= \sum_{\mu\nu} \sum_{\mu'} |\varphi_\nu\rangle A_{\nu\mu} \l
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-arfken_5_3_2" class="theorem exercise">
-<p><span class="theorem-title"><strong>연습문제 2.11 (Arfken 5.3.2)</strong></span> 두 유니타리 연산자 <span class="math inline">\(U,\,V\)</span> 에 대해 다음이 성립한다는 것을 행렬 전개를 이용하지 않고 보여라. (실제로는 유니타리 뿐만 아니라 연산자에 대해 모두 성립한다.)</p>
+<p><span class="theorem-title"><strong>연습문제 2.11 (Arfken 5.3.2)</strong></span> 두 유니타리 연산자 <span class="math inline">\(\mathsf{U},\,\mathsf{V}\)</span> 에 대해 다음이 성립한다는 것을 행렬 전개를 이용하지 않고 보여라. (실제로는 유니타리 뿐만 아니라 연산자에 대해 모두 성립한다.)</p>
 <p><span class="math display">\[
-(UV)^\dagger = V^\dagger U^\dagger.
+(\mathsf{UV})^\dagger = \mathsf{V}^\dagger \mathsf{U}^\dagger.
 \]</span></p>
 </div>
 </div>
 <div class="proof solution">
-<p><span class="proof-title"><em>(해답)</em>. </span>우선 <span class="math inline">\(\langle \psi |(UV)\phi\rangle = \langle (UV)^{\dagger} \psi |\phi\rangle\)</span> 이다. 또한,</p>
+<p><span class="proof-title"><em>(해답)</em>. </span>우선 <span class="math inline">\(\langle \psi |(\mathsf{UV})\phi\rangle = \langle (\mathsf{UV})^{\dagger} \psi |\phi\rangle\)</span> 이다. 또한,</p>
 <p><span class="math display">\[
-\langle \psi | UV\phi\rangle = \langle \psi | U(V\phi)\rangle= \langle U^\dagger \psi |V\phi \rangle = \langle V^\dagger (U^\dagger \psi)|\phi\rangle
+\langle \psi | \mathsf{UV}\phi\rangle = \langle \psi | \mathsf{U}(\mathsf{V}\phi)\rangle= \langle \mathsf{U}^\dagger \psi |\mathsf{V}\phi \rangle = \langle \mathsf{V}^\dagger (\mathsf{U}^\dagger \psi)|\phi\rangle
 \]</span></p>
-<p>이므로 <span class="math inline">\((UV)^\dagger = V^\dagger U^\dagger\)</span> 이다.</p>
+<p>이므로 <span class="math inline">\((\mathsf{UV})^\dagger = \mathsf{V}^\dagger \mathsf{U}^\dagger\)</span> 이다.</p>
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
@@ -1274,15 +1278,15 @@ c'_\nu = \sum_\mu U_{\nu\mu}c_\mu
 \tag{2.23}\]</span></span></p>
 <p>의 관계를 갖는다. 이것을 행렬 방정식으로 쓰면 다음과 같다.</p>
 <p><span id="eq-VFS_unitary_transform_6"><span class="math display">\[
-\boldsymbol{c}' = U\boldsymbol{c}.
+\boldsymbol{c}' = \mathsf{U}\boldsymbol{c}.
 \tag{2.24}\]</span></span></p>
 <p>이제 그 역변환을 알아보자. <span class="math inline">\(|\varphi'_\mu\rangle\)</span> 을 <span class="math inline">\(|\varphi_\nu\rangle\)</span> 로 전개하고 변환행렬 <span class="math inline">\(U\)</span> 를 사용하면,</p>
 <p><span class="math display">\[
-|\varphi'_\mu \rangle = \sum_{\nu} V_{\nu \mu}\varphi_\nu = \sum_\nu \langle \varphi_\nu|\varphi'_\mu\rangle |\varphi_\nu\rangle = U_{\mu\nu}^\ast |\varphi_\nu\rangle = (U^\dagger)_{\nu\mu}|\varphi_\nu\rangle
+|\varphi'_\mu \rangle = \sum_{\nu} V_{\nu \mu}\varphi_\nu = \sum_\nu \langle \varphi_\nu|\varphi'_\mu\rangle |\varphi_\nu\rangle = U_{\mu\nu}^\ast |\varphi_\nu\rangle = (\mathsf{U}^\dagger)_{\nu\mu}|\varphi_\nu\rangle
 \]</span></p>
 <p>임을 안다. 즉</p>
 <p><span id="eq-VFS_inverse_of_unitary_transform"><span class="math display">\[
-V=U^{-1} = U^\dagger.
+\mathsf{V} = \mathsf{U}^{-1} = \mathsf{U}^\dagger.
 \tag{2.25}\]</span></span></p>
 <br>
 <div class="border" style="background-color:#F2F4F4  ;padding:5px;">
@@ -1336,14 +1340,14 @@ U = \dfrac{1}{\sqrt{2}}\begin{bmatrix} -1 &amp; -i &amp; 0 &amp; 0 &amp; 0 \\ 1 
 <h3 data-number="2.6.1" class="anchored" data-anchor-id="sec-VFS_unitary_transformation_of_operator"><span class="header-section-number">2.6.1</span> 연산자의 유니타리 변환</h3>
 <section id="기저-전개를-통한-변환-유도" class="level4">
 <h4 class="anchored" data-anchor-id="기저-전개를-통한-변환-유도"><strong>기저 전개를 통한 변환 유도</strong></h4>
-<p>우리는 앞서 <a href="#sec-VFS_basis_expansion_of_operators">연산자의 기저 전개</a> 에서 연산자 <span class="math inline">\(A\)</span> 가 <span class="math inline">\((\varphi_\mu)\)</span> 기저에서</p>
+<p>우리는 앞서 <a href="#sec-VFS_basis_expansion_of_operators">연산자의 기저 전개</a> 에서 연산자 <span class="math inline">\(\mathsf{A}\)</span> 가 <span class="math inline">\((\varphi_\mu)\)</span> 기저에서</p>
 <p><span class="math display">\[
-A=\sum_{\mu\nu} |\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu|
+\mathsf{A}=\sum_{\mu\nu} |\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu|
 \]</span></p>
 <p>로 전개된다는 것을 보였다. 이제 <span class="math inline">\((\varphi')\)</span> 기저에서 표현해 보자. 항등 분해(<a href="#eq-VFS_resolution_of_identity" class="quarto-xref">식&nbsp;<span>2.12</span></a>) 를 사용하면</p>
 <p><span class="math display">\[
 \begin{aligned}
-A&amp;=\sum_{\mu\nu}\left({\sum_{\sigma} |\varphi'_\sigma\rangle \langle \varphi'_\sigma|} \right)|\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu| \left({\sum_{\tau} |\varphi'_\tau\rangle \langle \varphi'_\tau|}\right) \\[0.3em]
+\mathsf{A}&amp;=\sum_{\mu\nu}\left({\sum_{\sigma} |\varphi'_\sigma\rangle \langle \varphi'_\sigma|} \right)|\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu| \left({\sum_{\tau} |\varphi'_\tau\rangle \langle \varphi'_\tau|}\right) \\[0.3em]
 &amp;=\sum_{\sigma\tau} |\varphi'_\sigma\rangle \left({\sum_{\mu\nu} \langle \varphi'_\sigma | \varphi_\mu\rangle A_{\mu\nu} \langle \varphi_\nu | \varphi'_\tau\rangle }\right) \langle \varphi'_\tau| \\[0.3em]
 &amp;=\sum_{\sigma\tau} |\varphi'_\sigma\rangle A'_{\sigma\tau} \langle \varphi'_\tau|.
 \end{aligned}
@@ -1358,7 +1362,7 @@ A'_{\sigma \tau} = U_{\sigma\mu}A_{\mu\nu}(U^\dagger)_{\nu\tau}
 \]</span></p>
 <p>이므로 우리는</p>
 <p><span id="eq-VFS_transformation_of_operator"><span class="math display">\[
-A' = UAU^\dagger
+\mathsf{A}' = \mathsf{UAU}^\dagger
 \tag{2.26}\]</span></span></p>
 <p>를 얻는다.</p>
 </section>
@@ -1366,7 +1370,7 @@ A' = UAU^\dagger
 <h4 class="anchored" data-anchor-id="벡터-변환을-통한-변환-유도"><strong>벡터 변환을 통한 변환 유도</strong></h4>
 <p><a href="#eq-VFS_transformation_of_operator" class="quarto-xref">식&nbsp;<span>2.26</span></a> 를 다른 방법으로 유도할 수 있다. 연산자 <span class="math inline">\(A\)</span> 에 의해 <span class="math inline">\(A|\psi\rangle  = |\chi\rangle\)</span> 의 변환이 이루어진다고 하자. <span class="math inline">\((\varphi_\mu)\)</span> 기저로 <span class="math inline">\(\psi = \sum_\mu c_\mu \varphi_\mu\)</span> 이며 <span class="math inline">\(\chi = \sum_\nu b_\nu \varphi_\nu\)</span> 라고 하면 <span class="math inline">\(A\boldsymbol{c}=\boldsymbol{b}\)</span> 이다. 여기서</p>
 <p><span id="eq-VFS_transformation_of_operator_and_vector"><span class="math display">\[
-\left(UAU^{-1}\right)U\boldsymbol{c} = U\boldsymbol{b}
+\left(\mathsf{UAU}^{-1}\right)\mathsf{U}\boldsymbol{c} = \mathsf{U}\boldsymbol{b}
 \tag{2.27}\]</span></span></p>
 <p>를 얻으며 이로부터 <a href="#eq-VFS_transformation_of_operator" class="quarto-xref">식&nbsp;<span>2.26</span></a> 를 얻는다.</p>
 <p><br></p>
@@ -1374,9 +1378,9 @@ A' = UAU^\dagger
 </section>
 <section id="sec-VFS_similarity_transformation_of_operators" class="level3" data-number="2.6.2">
 <h3 data-number="2.6.2" class="anchored" data-anchor-id="sec-VFS_similarity_transformation_of_operators"><span class="header-section-number">2.6.2</span> 연산자의 닮음 변환</h3>
-<p>가역 행렬 <span class="math inline">\(G\)</span> 에 대해 <a href="#eq-VFS_transformation_of_operator_and_vector" class="quarto-xref">식&nbsp;<span>2.27</span></a> 와 유사하게</p>
+<p>가역 연산자 <span class="math inline">\(\mathsf{G}\)</span> 에 대해 <a href="#eq-VFS_transformation_of_operator_and_vector" class="quarto-xref">식&nbsp;<span>2.27</span></a> 와 유사하게</p>
 <p><span class="math display">\[
-\left(GAG^{-1}\right) G\boldsymbol{c} = G\boldsymbol{b}
+\left(\mathsf{GAG}^{-1}\right) \mathsf{G}\boldsymbol{c} = \mathsf{G}\boldsymbol{b}
 \]</span></p>
 <p>를 얻는다. 즉 <span class="math inline">\(G\)</span> 에 의해 변한 기저에서의 연산자는 <span class="math inline">\(GAG^{-1}\)</span> 이며 이를 <strong>닮음 변환 (similarity_transform)</strong> 이라고 한다.</p>
 <br>
@@ -1390,20 +1394,20 @@ A' = UAU^\dagger
 <p><span id="eq-VFS_gram_schmidt_transformation_1"><span class="math display">\[
 \langle \varphi_\mu|\varphi_\nu \rangle = \sum_{ij} \langle T_{i\mu}\chi_i | T_{j\nu} \chi_j\rangle =\sum_{ij} T^\ast_{i\mu}T_{j\nu}S_{ij} = (T^\dagger S T)_{\mu\nu}
 \tag{2.28}\]</span></span></p>
-<p>이 <span class="math inline">\(S\)</span> 를 <strong>겹침 햄렬 (overlap matrix)</strong> 라고 한다. 그런데 <span class="math inline">\((\varphi_\mu)\)</span> 는 정규직교기저이므로 <span class="math inline">\(T^\dagger ST = I\)</span> 이며, 따라서</p>
+<p>이 <span class="math inline">\(S\)</span> 를 <strong>겹침 햄렬 (overlap matrix)</strong> 라고 한다. 그런데 <span class="math inline">\((\varphi_\mu)\)</span> 는 정규직교기저이므로 <span class="math inline">\(\mathsf{T}^\dagger \mathsf{ST} = \mathsf{I}\)</span> 이며, 따라서</p>
 <p><span id="eq-VFS_gram_schmidt_transformation_2"><span class="math display">\[
-S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
+\mathsf{S}=(\mathsf{T}^\dagger)^{-1}\mathsf{T}^{-1} = (\mathsf{TT}^\dagger)^{-1}
 \tag{2.29}\]</span></span></p>
-<p>이다. 이제 연산자 <span class="math inline">\(A\)</span> 에 대한 <span class="math inline">\((\chi)\)</span> 기저 표현에서 <span class="math inline">\((\varphi)\)</span> 기저 표현으로 변환하는 것을 생각하자.</p>
+<p>이다. 이제 연산자 <span class="math inline">\(\mathsf{A}\)</span> 에 대한 <span class="math inline">\((\chi)\)</span> 기저 표현에서 <span class="math inline">\((\varphi)\)</span> 기저 표현으로 변환하는 것을 생각하자.</p>
 <p><span class="math display">\[
 \begin{aligned}
-([A]_{(\varphi)})_{\mu\nu} &amp;= \langle \varphi_\mu|A|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | A |T_{j\nu}\chi_j\rangle \\[0.3em]
-&amp;= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |A|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([A]_{(\chi)})_{ij}T_{j\nu}
+([\mathsf{A}]_{(\varphi)})_{\mu\nu} &amp;= \langle \varphi_\mu|\mathsf{A}|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | \mathsf{A} |T_{j\nu}\chi_j\rangle \\[0.3em]
+&amp;= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |\mathsf{A}|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([\mathsf{A}]_{(\chi)})_{ij}T_{j\nu}
 \end{aligned}
 \]</span></p>
 <p>이므로</p>
 <p><span id="eq-VFS_gram_schmidt_transformation_3"><span class="math display">\[
-[A]_{(\varphi)} = T^\dagger [A]_{(\chi)} T.
+[\mathsf{A}]_{(\varphi)} = \mathsf{T}^\dagger [\mathsf{A}]_{(\chi)} \mathsf{T}.
 \tag{2.30}\]</span></span></p>
 </div>
 </div>
@@ -1412,24 +1416,117 @@ S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
 <h3 class="unnumbered anchored" data-anchor-id="연습문제-5">연습문제</h3>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-arfken_5_6_1" class="theorem exercise">
-<p><span class="theorem-title"><strong>연습문제 2.19 (Arfken 5.6.1)</strong></span> (<span class="math inline">\(1\)</span>) 두 스핀 함수 <span class="math inline">\(\varphi_1=\alpha,\,\varphi_2=\beta\)</span> 를 정규직교기저로 하고 다음 관꼐를 이용하여 <span class="math inline">\(S_x,\,S_y,\,S_z\)</span> 에 대한 <span class="math inline">\(2\times 2\)</span> 행렬을 구성하라.</p>
+<p><span class="theorem-title"><strong>연습문제 2.19 (Arfken 5.6.1)</strong></span> (<span class="math inline">\(a\)</span>) 두 스핀 함수 <span class="math inline">\(\varphi_1=\alpha,\,\varphi_2=\beta\)</span> 를 정규직교기저로 하고 다음 관꼐를 이용하여 <span class="math inline">\(S_x,\,S_y,\,S_z\)</span> 에 대한 <span class="math inline">\(2\times 2\)</span> 행렬을 구성하라.</p>
 <p><span class="math display">\[
-S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2}\alpha,\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
+S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2},\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
 \]</span></p>
-<p>(<span class="math inline">\(2\)</span>)</p>
+<p>(<span class="math inline">\(b\)</span>) 기저를 <span class="math inline">\(\varphi'_1 = C(\alpha+\beta)\)</span>, <span class="math inline">\(\varphi'_2 = C(\alpha-\beta)\)</span> 로 하고,</p>
+<p> (<span class="math inline">\(i\)</span>) <span class="math inline">\(\varphi'_1,\,\varphi'_2\)</span> 가 직교함을 보이고,</p>
+<p> (<span class="math inline">\(ii\)</span>) <span class="math inline">\(\varphi'_1,\,\varphi'_2\)</span> 가 정규직교하도록 <span class="math inline">\(C\)</span> 값을 정하고,</p>
+<p> (<span class="math inline">\(iii\)</span>) <span class="math inline">\((\varphi) \to (\varphi')\)</span> 기저 변환에 대한 유니탈 행렬을 구하라.</p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\((\varphi')\)</span> 기저에서의 <span class="math inline">\(S_x,\,S_y,\,S_z\)</span> 를 구하라.</p>
 </div>
 </div>
 <div class="proof solution">
-<p><span class="proof-title"><em>(해답)</em>. </span></p>
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <span class="math inline">\(S_x = \dfrac{1}{2}\begin{bmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{bmatrix},\, S_y = \dfrac{1}{2}\begin{bmatrix} 0 &amp; i \\ -i &amp; 0 \end{bmatrix}, \, S_z= \dfrac{1}{2}\begin{bmatrix} 1 &amp; 0 \\ 0 &amp; -1\end{bmatrix}\)</span>.</p>
+<p>(<span class="math inline">\(b-i\)</span>) <span class="math inline">\(\langle\varphi'_1|\varphi'_2\rangle = |C|^2 (1-1)=0\)</span></p>
+<p>(<span class="math inline">\(b-ii\)</span>) <span class="math inline">\(1=\|\varphi'_1\|^2 = 2|C|^2\)</span> 이므로 <span class="math inline">\(|C|^2=1/2\)</span> 를 만족하는 어떤 복소수를 잡아도 무방하다. 간단하게 <span class="math inline">\(C=1/\sqrt{2}\)</span> 로 잡을 수 있다.</p>
+<p>(<span class="math inline">\(b-iii\)</span>) <span class="math inline">\(\mathsf{U}=\dfrac{1}{\sqrt{2}}\begin{bmatrix} 1 &amp; 1 \\ 1 &amp; -1\end{bmatrix}\)</span></p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\(\mathsf{U}^{-1} = \mathsf{U}^\dagger = U\)</span> 이다. <span class="math inline">\(S'_i=\mathsf{U}S_i \mathsf{U}^\dagger\)</span> 를 이용하여 구한다.</p>
+<p><span class="math display">\[
+S'_x = \dfrac{1}{2}\begin{bmatrix} 1 &amp; 0 \\ 0 &amp; -1\end{bmatrix},\quad S'_y=\dfrac{1}{2}\begin{bmatrix} 0 &amp; i \\ -i &amp; 0\end{bmatrix}, \quad S'_z = \dfrac{1}{2}\begin{bmatrix} 0 &amp; 1 \\ 1 &amp; 0\end{bmatrix}.
+\]</span></p>
 </div>
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
-<div id="exr-arfken_5_6_3" class="theorem exercise">
-<p><span class="theorem-title"><strong>연습문제 2.20 (Arfken 5.6.3)</strong></span> 기저 <span class="math inline">\((\chi_\nu)\)</span> 를 정규직교기저 <span class="math inline">\((\varphi_\mu)\)</span> 로 변환하는 그람-슈미트 과정을 생각하자.</p>
+<div id="exr-arfken_5_6_2" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.20 (Arfken 5.6.2)</strong></span> <span class="math inline">\(\varphi_1 = Cxe^{-r^2},\,\varphi_2 = Cye^{-r^2},\, \varphi_3 = Cze^{-r^2}\)</span> 를 기저로 하며 내적은 단위 무게함수에 대한 <span class="math inline">\(\mathbb{R}^3\)</span> 의 적분으로 정해지는 힐베르트 공간을 생각하자. 여기서 <span class="math inline">\(r=\sqrt{x^2+y^2+z^2}\)</span> 이며 <span class="math inline">\(C\)</span> 는 <span class="math inline">\(\varphi_i\)</span> 가 정규화되도록 정해진다.</p>
+<p>(<span class="math inline">\(a\)</span>) <span class="math inline">\(L_x = -i\left(y\dfrac{\partial }{\partial z} - z \dfrac{\partial }{\partial y}\right)\)</span> 의 <span class="math inline">\(3\times 3\)</span> 행렬을 구하라.</p>
+<p>(<span class="math inline">\(b\)</span>) 변환 행렬 <span class="math inline">\(\sf{U}= \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1/\sqrt{2} &amp; -i/\sqrt{2} \\ 0 &amp; 1/\sqrt{2} &amp; i/\sqrt{2}\end{bmatrix}\)</span> 를 이용하여 <span class="math inline">\(L_x\)</span> 의 변환형을 구하라.</p>
+<p>(<span class="math inline">\(c\)</span>) (<span class="math inline">\(b\)</span>) 의 <span class="math inline">\(\sf{U}\)</span> 를 이용하여 새로운 기저 함수 <span class="math inline">\(\varphi'_i\)</span> 를 구하라.</p>
+<p>힌트 : <span class="math inline">\(\int e^{-r^2}\,d^3r = \pi^{3/2}\)</span>, <span class="math inline">\(\int x^2 e^{-r^2}\,d^3r=\frac{1}{2}\pi^{3/2}\)</span> 를 사용하라.</p>
 </div>
 </div>
-<div class="soution">
-
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <span class="math inline">\(1= \int  |\varphi_i|^2\,d^3r = |C|^2 \pi^{3/2}\)</span> 이므로 <span class="math inline">\(C=1/\pi^{1/3}\)</span>.</p>
+<p><span class="math display">\[
+\begin{aligned}
+L_x \phi_1 &amp;= -iC\left(-2xyz e^{-r^2} +xyze^{-r^2}\right) = 0, \\[0.3em]
+L_y \phi_2 &amp;= -iC\left(-2y^z2e^{-r^2} -ze^{-r^2}+2y^2z e^{-r^2}  \right) = i\varphi_3, \\[0.3em]
+L_z \phi_3 &amp;= -iC \left(ye^{-r^2} - 2yz^2e^{-r^2} + 2yz^2 e^{-r^2}\right) = -i\varphi_2.
+\end{aligned}
+\]</span></p>
+<p>로부터</p>
+<p><span class="math display">\[
+[L_z]_{(\varphi_i)} = \begin{bmatrix} 0 &amp; 0 &amp; 0 \\  0 &amp; 0 &amp; -i \\ 0 &amp; i &amp; 0\end{bmatrix}.
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>)</p>
+<p><span class="math display">\[
+\mathsf{U}[L_z]_{(\varphi_i)}\mathsf{U}^\dagger = \begin{bmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; -1\end{bmatrix}.
+\]</span></p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\(\varphi'_1 = \varphi_1,\, \varphi'_2 = 1/\sqrt{2}(\varphi_2+\varphi_3),\, \varphi'_3 = i/\sqrt{2}(-\varphi_2 + \varphi_3)\)</span></p>
+</div>
+<p><br></p>
+</section>
+</section>
+<section id="sec-VFS_invariants" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="sec-VFS_invariants"><span class="header-section-number">2.7</span> 불변량</h2>
+<p>기저 변환에 대해 변하지 않는 양을 <strong>불변량 (invariants)</strong> 라고 한다.</p>
+<br>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-VFS_invariants" class="theorem example">
+<p><span class="theorem-title"><strong>예제 2.9 (변환된 기저에서의 기대값)</strong></span> <span class="math inline">\(\psi = \sum_i c_i \varphi_i\)</span> 에 대한 연산자 <span class="math inline">\(A\)</span> 의 기대값 <span class="math inline">\(\langle A\rangle = \langle \psi |A| \psi\rangle\)</span> 이며 행렬 표현으로 <span class="math inline">\(\boldsymbol{c}^\dagger \mathsf{A}\mathbf{c}\)</span> 이다. 유니타리 변환 <span class="math inline">\(\mathsf{U}\)</span> 에 의해 변환된 기저 <span class="math inline">\((\varphi')\)</span> 와 연산자를 생각하자. <span class="math inline">\(\boldsymbol{c}' = \mathsf{U}\boldsymbol{c},\, \mathsf{A}' =\mathsf{UAU}^\dagger\)</span> 이므로</p>
+<p><span class="math display">\[
+\langle A\rangle_{(\varphi')} = (\mathsf{U}\boldsymbol{c})^\dagger (\mathsf{UAU}^\dagger) (\mathsf{U}\boldsymbol{c}) = \boldsymbol{c}^\dagger \mathsf{U}\boldsymbol{c} = \langle A\rangle_{(\varphi)}.
+\]</span></p>
+<p>즉 연산자의 기대값은 기저 변환에 대해 불변량이다. 또한 연산자의 중요한 불변량은 trace 와 행렬식이 있다. 연산자의 trace 의 경우 다음과 같이 보일 수 있다.</p>
+<p><span class="math display">\[
+\begin{aligned}
+\operatorname{tr}(\mathsf{A}') &amp;= \sum_\nu (\mathsf{UAU}^{-1})_{\nu\nu} = \sum_{\nu\mu\tau} U_{\nu\mu} A_{\mu\tau} (\mathsf{U}^{-1})_{\tau\nu} \\[0.3em]
+&amp;=\sum_{\nu\mu\tau} (\mathsf{U}^{-1})_{\tau\nu}U_{\nu\mu}A_{\mu\tau} = \sum_{\nu\mu\tau}\delta_{\tau\mu}A_\mu\tau = \operatorname{tr}(\mathsf{A}).
+\end{aligned}
+\]</span></p>
+<p>행렬식의 경우 두 행렬의 곱의 행렬식은 각 행렬의 행렬식의 곱임을 안다. 즉 <span class="math inline">\(\det (\mathsf{AB})=\det (\mathsf{A})\det (\mathsf{B})\)</span> 이다. 이로부터</p>
+<p><span class="math display">\[
+\det (\mathsf{A}') = \det (\mathsf{UAU}{-1})= \det(\mathsf{UU}^{-1})\det(\mathsf{A})= \det (\mathsf{A}).
+\]</span></p>
+</div>
+</div>
+<section id="연습문제-6" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-6">연습문제</h3>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_7_1" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.21 (Arfken 5.6.1)</strong></span> 유니타리 변환의 특성으로부터 교환자 <span class="math inline">\([x,\,p] = i\hbar\)</span> 는 변환에 대해 불변임을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(x'=\mathsf{U}x\mathsf{U}^\dagger,\, p' = \mathsf{U}p\mathsf{U}^\dagger\)</span> 에 대해 <span class="math display">\[
+[x',\,p'] = \mathsf{U}x'\mathsf{U}^\dagger \mathsf{U}p\mathsf{U}^\dagger - \mathsf{U}p'\mathsf{U}^\dagger \mathsf{U}x\mathsf{U}^\dagger = \mathsf{U}[x,\,p]\mathsf{U}^\dagger = i\hbar.
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_5_7_2" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 2.22 (Arfken 5.6.2)</strong></span> 파울리 행렬</p>
+<p><span class="math display">\[
+\boldsymbol{\sigma}_1 = \begin{bmatrix} 0 &amp; 1 \\ 1 &amp; 0\end{bmatrix},\quad \boldsymbol{\sigma}_2 = \begin{bmatrix} 0 &amp; - i \\ i &amp; 0 \end{bmatrix}, \quad \boldsymbol{\sigma}_3 = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; -1\end{bmatrix}
+\]</span></p>
+<p>은 <span class="math inline">\([\boldsymbol{\sigma}_1,\,\boldsymbol{\sigma}_2] = 2i\boldsymbol{\sigma}_3\)</span> 의 교환관계를 갖는다. 이 행렬이</p>
+<p><span class="math display">\[
+\mathsf{U}= \begin{bmatrix} \cos \theta &amp; \sin \theta \\ - \sin \theta &amp; \cos \theta \end{bmatrix}
+\]</span></p>
+<p>로 변환되었을 때에도 유효함을 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math display">\[
+\begin{aligned}
+\boldsymbol{\sigma}'_1 &amp; = \mathsf{U}\boldsymbol{\sigma}_1 \mathsf{U}^\dagger = \begin{bmatrix} \sin 2\theta &amp; \cos 2\theta \\ \cos 2\theta &amp; - \sin 2\theta\end{bmatrix}, \\[0.3em]
+\boldsymbol{\sigma}'_2 &amp;= \mathsf{U}\boldsymbol{\sigma}_2 \mathsf{U}^\dagger = \begin{bmatrix} 0 &amp; -i \\ i &amp; 0 \end{bmatrix},. \\[0.3em]
+\boldsymbol{\sigma}'_3 &amp;= \mathsf{U}\boldsymbol{\sigma}_3 \mathsf{U}^\dagger = \begin{bmatrix} \cos 2\theta &amp; - \sin 2\theta \\ -\sin 2\theta &amp; - \cos 2\theta\end{bmatrix}
+\end{aligned}
+\]</span></p>
+<p>이로부터 <span class="math inline">\([\boldsymbol{\sigma}'_1,\, \boldsymbol{\sigma}'_2]= 2i\boldsymbol{\sigma}'_3\)</span> 임을 보일 수 있다.</p>
 </div>
 
 

@@ -742,7 +742,7 @@ $$
 
 인 $A^\dagger$ 가 존재하며 이 $A^\dagger$ 를 $A$ 의 **수반 연산자 (adjoint operator)** 라고 한다. 특히 $A^\dagger = A$ 인 연산자를 **자기 수반 연산자 (self-adjoint operator)** 혹은 **에르미트 연산자 (hermitian operator)** 라고 한다. 반대로 $A^\dagger = - A$ 인 연산자를 **반-에르미트 연산자 (anti-hermitian operator)** 라고 한다. 
 
-연산자 $U$ 가 $U^{-1}=U^\dagger$ 일 때 $U$ 를 **유니타리 연산자 (unitary operator)** 라고 한다. 실벡터공간에서 정의된 유니타리 연산자를 특히 **직교연산자 (orthoonal operator)** 라고 한다.
+연산자 $\mathsf{U}$ 가 $\mathsf{U}^{-1}=\mathsf{U}^\dagger$ 일 때 $\mathsf{U}$ 를 **유니타리 연산자 (unitary operator)** 라고 한다. 실벡터공간에서 정의된 유니타리 연산자를 특히 **직교연산자 (orthoonal operator)** 라고 한다.
 
 ### 연산자의 기저 전개 {#sec-VFS_basis_expansion_of_operators}
 
@@ -867,10 +867,10 @@ $$
 
 #### Arfken 5.3.2
 
-두 유니타리 연산자 $U,\,V$ 에 대해 다음이 성립한다는 것을 행렬 전개를 이용하지 않고 보여라. (실제로는 유니타리 뿐만 아니라 연산자에 대해 모두 성립한다.)
+두 유니타리 연산자 $\mathsf{U},\,\mathsf{V}$ 에 대해 다음이 성립한다는 것을 행렬 전개를 이용하지 않고 보여라. (실제로는 유니타리 뿐만 아니라 연산자에 대해 모두 성립한다.)
 
 $$
-(UV)^\dagger = V^\dagger U^\dagger.
+(\mathsf{UV})^\dagger = \mathsf{V}^\dagger \mathsf{U}^\dagger.
 $$
 
 :::
@@ -879,13 +879,13 @@ $$
 
 ::: {.solution}
 
-우선 $\langle \psi |(UV)\phi\rangle = \langle (UV)^{\dagger} \psi |\phi\rangle$ 이다. 또한,
+우선 $\langle \psi |(\mathsf{UV})\phi\rangle = \langle (\mathsf{UV})^{\dagger} \psi |\phi\rangle$ 이다. 또한,
 
 $$
-\langle \psi | UV\phi\rangle = \langle \psi | U(V\phi)\rangle= \langle U^\dagger \psi |V\phi \rangle = \langle V^\dagger (U^\dagger \psi)|\phi\rangle 
+\langle \psi | \mathsf{UV}\phi\rangle = \langle \psi | \mathsf{U}(\mathsf{V}\phi)\rangle= \langle \mathsf{U}^\dagger \psi |\mathsf{V}\phi \rangle = \langle \mathsf{V}^\dagger (\mathsf{U}^\dagger \psi)|\phi\rangle 
 $$
 
-이므로 $(UV)^\dagger = V^\dagger U^\dagger$ 이다. 
+이므로 $(\mathsf{UV})^\dagger = \mathsf{V}^\dagger \mathsf{U}^\dagger$ 이다. 
 :::
 
 
@@ -1218,19 +1218,19 @@ $${#eq-VFS_unitary_transform_5}
 의 관계를 갖는다. 이것을 행렬 방정식으로 쓰면 다음과 같다.
 
 $$
-\bf{c}' = U\bf{c}.
+\bf{c}' = \mathsf{U}\bf{c}.
 $${#eq-VFS_unitary_transform_6}
 
 이제 그 역변환을 알아보자. $|\varphi'_\mu\rangle$ 을 $|\varphi_\nu\rangle$ 로 전개하고 변환행렬 $U$ 를 사용하면,
 
 $$
-|\varphi'_\mu \rangle = \sum_{\nu} V_{\nu \mu}\varphi_\nu = \sum_\nu \langle \varphi_\nu|\varphi'_\mu\rangle |\varphi_\nu\rangle = U_{\mu\nu}^\ast |\varphi_\nu\rangle = (U^\dagger)_{\nu\mu}|\varphi_\nu\rangle
+|\varphi'_\mu \rangle = \sum_{\nu} V_{\nu \mu}\varphi_\nu = \sum_\nu \langle \varphi_\nu|\varphi'_\mu\rangle |\varphi_\nu\rangle = U_{\mu\nu}^\ast |\varphi_\nu\rangle = (\mathsf{U}^\dagger)_{\nu\mu}|\varphi_\nu\rangle
 $$
 
 임을 안다. 즉
 
 $$
-V=U^{-1} = U^\dagger.
+\mathsf{V} = \mathsf{U}^{-1} = \mathsf{U}^\dagger.
 $$ {#eq-VFS_inverse_of_unitary_transform}
 
 
@@ -1308,17 +1308,17 @@ $\sum_\mu c_\mu \chi_\mu = \sum_\nu = c'_\nu \chi'_\nu$ 임을 보이는 것은 
 
 #### **기저 전개를 통한 변환 유도**
 
-우리는 앞서 [연산자의 기저 전개](#sec-VFS_basis_expansion_of_operators) 에서 연산자 $A$ 가 $(\varphi_\mu)$ 기저에서
+우리는 앞서 [연산자의 기저 전개](#sec-VFS_basis_expansion_of_operators) 에서 연산자 $\mathsf{A}$ 가 $(\varphi_\mu)$ 기저에서
 
 $$
-A=\sum_{\mu\nu} |\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu|
+\mathsf{A}=\sum_{\mu\nu} |\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu|
 $$
 
 로 전개된다는 것을 보였다. 이제 $(\varphi')$ 기저에서 표현해 보자. 항등 분해(@eq-VFS_resolution_of_identity) 를 사용하면
 
 $$
 \begin{aligned}
-A&=\sum_{\mu\nu}\left({\sum_{\sigma} |\varphi'_\sigma\rangle \langle \varphi'_\sigma|} \right)|\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu| \left({\sum_{\tau} |\varphi'_\tau\rangle \langle \varphi'_\tau|}\right) \\[0.3em]
+\mathsf{A}&=\sum_{\mu\nu}\left({\sum_{\sigma} |\varphi'_\sigma\rangle \langle \varphi'_\sigma|} \right)|\varphi_\mu\rangle A_{\mu\nu}\langle \varphi_\nu| \left({\sum_{\tau} |\varphi'_\tau\rangle \langle \varphi'_\tau|}\right) \\[0.3em]
 &=\sum_{\sigma\tau} |\varphi'_\sigma\rangle \left({\sum_{\mu\nu} \langle \varphi'_\sigma | \varphi_\mu\rangle A_{\mu\nu} \langle \varphi_\nu | \varphi'_\tau\rangle }\right) \langle \varphi'_\tau| \\[0.3em]
 &=\sum_{\sigma\tau} |\varphi'_\sigma\rangle A'_{\sigma\tau} \langle \varphi'_\tau|.
 \end{aligned}
@@ -1339,7 +1339,7 @@ $$
 이므로 우리는
 
 $$
-A' = UAU^\dagger
+\mathsf{A}' = \mathsf{UAU}^\dagger
 $$ {#eq-VFS_transformation_of_operator}
 
 를 얻는다. 
@@ -1349,7 +1349,7 @@ $$ {#eq-VFS_transformation_of_operator}
 @eq-VFS_transformation_of_operator 를 다른 방법으로 유도할 수 있다. 연산자 $A$ 에 의해 $A|\psi\rangle  = |\chi\rangle$ 의 변환이 이루어진다고 하자. $(\varphi_\mu)$ 기저로 $\psi = \sum_\mu c_\mu \varphi_\mu$ 이며 $\chi = \sum_\nu b_\nu \varphi_\nu$ 라고 하면 $A\bf{c}=\bf{b}$ 이다. 여기서
 
 $$
-\left(UAU^{-1}\right)U\bf{c} = U\bf{b}
+\left(\mathsf{UAU}^{-1}\right)\mathsf{U}\bf{c} = \mathsf{U}\bf{b}
 $$ {#eq-VFS_transformation_of_operator_and_vector}
 
 를 얻으며 이로부터 @eq-VFS_transformation_of_operator 를 얻는다.
@@ -1359,10 +1359,10 @@ $$ {#eq-VFS_transformation_of_operator_and_vector}
 
 ### 연산자의 닮음 변환 {#sec-VFS_similarity_transformation_of_operators}
 
-가역 행렬 $G$ 에 대해 @eq-VFS_transformation_of_operator_and_vector 와 유사하게
+가역 연산자 $\mathsf{G}$ 에 대해 @eq-VFS_transformation_of_operator_and_vector 와 유사하게
 
 $$
-\left(GAG^{-1}\right) G\bf{c} = G\bf{b}
+\left(\mathsf{GAG}^{-1}\right) \mathsf{G}\bf{c} = \mathsf{G}\bf{b}
 $$
 
 를 얻는다. 즉 $G$ 에 의해 변한 기저에서의 연산자는 $GAG^{-1}$ 이며 이를 **닮음 변환 (similarity_transform)** 이라고 한다.
@@ -1385,25 +1385,25 @@ $$
 \langle \varphi_\mu|\varphi_\nu \rangle = \sum_{ij} \langle T_{i\mu}\chi_i | T_{j\nu} \chi_j\rangle =\sum_{ij} T^\ast_{i\mu}T_{j\nu}S_{ij} = (T^\dagger S T)_{\mu\nu} 
 $${#eq-VFS_gram_schmidt_transformation_1}
 
-이 $S$ 를 **겹침 햄렬 (overlap matrix)** 라고 한다. 그런데 $(\varphi_\mu)$ 는 정규직교기저이므로 $T^\dagger ST = I$ 이며, 따라서 
+이 $S$ 를 **겹침 햄렬 (overlap matrix)** 라고 한다. 그런데 $(\varphi_\mu)$ 는 정규직교기저이므로 $\mathsf{T}^\dagger \mathsf{ST} = \mathsf{I}$ 이며, 따라서 
 
 $$
-S=(T^\dagger)^{-1}T^{-1} = (TT^\dagger)^{-1}
+\mathsf{S}=(\mathsf{T}^\dagger)^{-1}\mathsf{T}^{-1} = (\mathsf{TT}^\dagger)^{-1}
 $${#eq-VFS_gram_schmidt_transformation_2}
 
-이다. 이제 연산자 $A$ 에 대한 $(\chi)$ 기저 표현에서 $(\varphi)$ 기저 표현으로 변환하는 것을 생각하자. 
+이다. 이제 연산자 $\mathsf{A}$ 에 대한 $(\chi)$ 기저 표현에서 $(\varphi)$ 기저 표현으로 변환하는 것을 생각하자. 
 
 $$
 \begin{aligned}
-([A]_{(\varphi)})_{\mu\nu} &= \langle \varphi_\mu|A|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | A |T_{j\nu}\chi_j\rangle \\[0.3em]
-&= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |A|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([A]_{(\chi)})_{ij}T_{j\nu} 
+([\mathsf{A}]_{(\varphi)})_{\mu\nu} &= \langle \varphi_\mu|\mathsf{A}|\varphi_\nu\rangle =  \sum_{ij} \langle T_{i\mu}\chi_i | \mathsf{A} |T_{j\nu}\chi_j\rangle \\[0.3em]
+&= \sum_{ij} T_{i\mu}^\ast T_{j\nu} \langle \chi_i |\mathsf{A}|\chi_j \rangle = \sum_{ij} (T^\dagger)_{\mu i} ([\mathsf{A}]_{(\chi)})_{ij}T_{j\nu} 
 \end{aligned}
 $$
 
 이므로
 
 $$
-[A]_{(\varphi)} = T^\dagger [A]_{(\chi)} T.
+[\mathsf{A}]_{(\varphi)} = \mathsf{T}^\dagger [\mathsf{A}]_{(\chi)} \mathsf{T}.
 $${#eq-VFS_gram_schmidt_transformation_3}
 
 
@@ -1420,13 +1420,21 @@ $${#eq-VFS_gram_schmidt_transformation_3}
 
 #### Arfken 5.6.1
 
-($1$) 두 스핀 함수 $\varphi_1=\alpha,\,\varphi_2=\beta$ 를 정규직교기저로 하고 다음 관꼐를 이용하여 $S_x,\,S_y,\,S_z$ 에 대한 $2\times 2$ 행렬을 구성하라.
+($a$) 두 스핀 함수 $\varphi_1=\alpha,\,\varphi_2=\beta$ 를 정규직교기저로 하고 다음 관꼐를 이용하여 $S_x,\,S_y,\,S_z$ 에 대한 $2\times 2$ 행렬을 구성하라.
 
 $$
-S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2}\alpha,\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
+S_x \alpha = \dfrac{\beta}{2},\quad S_x \beta = \dfrac{\alpha}{2},\quad S_y \alpha = \dfrac{i\beta}{2},\quad S_y \beta = - \dfrac{i\alpha}{2},\quad S_z\alpha = \dfrac{\alpha}{2},\quad S_z \beta = - \dfrac{\beta}{2}.
 $$
 
-($2$)
+($b$) 기저를 $\varphi'_1 = C(\alpha+\beta)$, $\varphi'_2 = C(\alpha-\beta)$ 로 하고,
+
+&emsp;($i$) $\varphi'_1,\,\varphi'_2$ 가 직교함을 보이고,
+
+&emsp;($ii$) $\varphi'_1,\,\varphi'_2$ 가 정규직교하도록 $C$ 값을 정하고,
+
+&emsp;($iii$) $(\varphi) \to (\varphi')$ 기저 변환에 대한 유니탈 행렬을 구하라.
+
+($c$) $(\varphi')$ 기저에서의 $S_x,\,S_y,\,S_z$ 를 구하라.
 
 :::
 
@@ -1434,22 +1442,166 @@ $$
 
 ::: {.solution}
 
+($a$) $S_x = \dfrac{1}{2}\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix},\, S_y = \dfrac{1}{2}\begin{bmatrix} 0 & i \\ -i & 0 \end{bmatrix}, \, S_z= \dfrac{1}{2}\begin{bmatrix} 1 & 0 \\ 0 & -1\end{bmatrix}$.
 
+($b-i$) $\langle\varphi'_1|\varphi'_2\rangle = |C|^2 (1-1)=0$
+
+($b-ii$) $1=\|\varphi'_1\|^2 = 2|C|^2$ 이므로 $|C|^2=1/2$ 를 만족하는 어떤 복소수를 잡아도 무방하다. 간단하게 $C=1/\sqrt{2}$ 로 잡을 수 있다.
+
+($b-iii$) $\mathsf{U}=\dfrac{1}{\sqrt{2}}\begin{bmatrix} 1 & 1 \\ 1 & -1\end{bmatrix}$
+
+($c$) $\mathsf{U}^{-1} = \mathsf{U}^\dagger = U$ 이다. $S'_i=\mathsf{U}S_i \mathsf{U}^\dagger$ 를 이용하여 구한다.
+
+$$
+S'_x = \dfrac{1}{2}\begin{bmatrix} 1 & 0 \\ 0 & -1\end{bmatrix},\quad S'_y=\dfrac{1}{2}\begin{bmatrix} 0 & i \\ -i & 0\end{bmatrix}, \quad S'_z = \dfrac{1}{2}\begin{bmatrix} 0 & 1 \\ 1 & 0\end{bmatrix}.
+$$
 :::
+
 
 </br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
-::: {#exr-arfken_5_6_3}
+::: {#exr-arfken_5_6_2}
 
-#### Arfken 5.6.3
+#### Arfken 5.6.2
 
-기저 $(\chi_\nu)$ 를 정규직교기저 $(\varphi_\mu)$ 로 변환하는 그람-슈미트 과정을 생각하자. 
+$\varphi_1 = Cxe^{-r^2},\,\varphi_2 = Cye^{-r^2},\, \varphi_3 = Cze^{-r^2}$ 를 기저로 하며 내적은 단위 무게함수에 대한 $\R^3$ 의 적분으로 정해지는 힐베르트 공간을 생각하자. 여기서 $r=\sqrt{x^2+y^2+z^2}$ 이며 $C$ 는 $\varphi_i$ 가 정규화되도록 정해진다.
+
+($a$) $L_x = -i\left(y\dfrac{\partial }{\partial z} - z \dfrac{\partial }{\partial y}\right)$ 의 $3\times 3$ 행렬을 구하라.
+
+($b$) 변환 행렬 $\sf{U}= \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1/\sqrt{2} & -i/\sqrt{2} \\ 0 & 1/\sqrt{2} & i/\sqrt{2}\end{bmatrix}$ 를 이용하여 $L_x$ 의 변환형을 구하라.
+
+($c$) ($b$) 의 $\sf{U}$ 를 이용하여 새로운 기저 함수 $\varphi'_i$ 를 구하라.
+
+힌트 : $\int e^{-r^2}\,d^3r = \pi^{3/2}$, $\int x^2 e^{-r^2}\,d^3r=\frac{1}{2}\pi^{3/2}$ 를 사용하라.
 
 :::
 
 </div>
 
-::: {.soution}
+::: {.solution}
 
+($a$) $1= \int  |\varphi_i|^2\,d^3r = |C|^2 \pi^{3/2}$ 이므로 $C=1/\pi^{1/3}$.
+
+$$
+\begin{aligned}
+L_x \phi_1 &= -iC\left(-2xyz e^{-r^2} +xyze^{-r^2}\right) = 0, \\[0.3em]
+L_y \phi_2 &= -iC\left(-2y^z2e^{-r^2} -ze^{-r^2}+2y^2z e^{-r^2}  \right) = i\varphi_3, \\[0.3em]
+L_z \phi_3 &= -iC \left(ye^{-r^2} - 2yz^2e^{-r^2} + 2yz^2 e^{-r^2}\right) = -i\varphi_2.
+\end{aligned}
+$$
+
+로부터
+
+$$
+[L_z]_{(\varphi_i)} = \begin{bmatrix} 0 & 0 & 0 \\  0 & 0 & -i \\ 0 & i & 0\end{bmatrix}.
+$$
+
+($b$) 
+
+$$
+\mathsf{U}[L_z]_{(\varphi_i)}\mathsf{U}^\dagger = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1\end{bmatrix}.
+$$
+
+($c$) $\varphi'_1 = \varphi_1,\, \varphi'_2 = 1/\sqrt{2}(\varphi_2+\varphi_3),\, \varphi'_3 = i/\sqrt{2}(-\varphi_2 + \varphi_3)$
 
 :::
+
+</br>
+
+## 불변량 {#sec-VFS_invariants}
+
+기저 변환에 대해 변하지 않는 양을 **불변량 (invariants)** 라고 한다. 
+
+
+</br><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-VFS_invariants}
+
+#### 변환된 기저에서의 기대값
+
+$\psi = \sum_i c_i \varphi_i$ 에 대한 연산자 $A$ 의 기대값 $\langle A\rangle = \langle \psi |A| \psi\rangle$ 이며 행렬 표현으로 $\bf{c}^\dagger \mathsf{A}\mathbf{c}$ 이다. 유니타리 변환 $\mathsf{U}$ 에 의해 변환된 기저 $(\varphi')$ 와 연산자를 생각하자. $\bf{c}' = \mathsf{U}\bf{c},\, \mathsf{A}' =\mathsf{UAU}^\dagger$ 이므로
+
+$$
+\langle A\rangle_{(\varphi')} = (\mathsf{U}\bf{c})^\dagger (\mathsf{UAU}^\dagger) (\mathsf{U}\bf{c}) = \bf{c}^\dagger \mathsf{U}\bf{c} = \langle A\rangle_{(\varphi)}.
+$$
+
+즉 연산자의 기대값은 기저 변환에 대해 불변량이다. 또한 연산자의 중요한 불변량은 trace 와 행렬식이 있다. 연산자의 trace 의 경우 다음과 같이 보일 수 있다.
+
+$$
+\begin{aligned}
+\tr(\mathsf{A}') &= \sum_\nu (\mathsf{UAU}^{-1})_{\nu\nu} = \sum_{\nu\mu\tau} U_{\nu\mu} A_{\mu\tau} (\mathsf{U}^{-1})_{\tau\nu} \\[0.3em]
+&=\sum_{\nu\mu\tau} (\mathsf{U}^{-1})_{\tau\nu}U_{\nu\mu}A_{\mu\tau} = \sum_{\nu\mu\tau}\delta_{\tau\mu}A_\mu\tau = \tr(\mathsf{A}).
+\end{aligned}
+$$
+
+행렬식의 경우 두 행렬의 곱의 행렬식은 각 행렬의 행렬식의 곱임을 안다. 즉 $\det (\mathsf{AB})=\det (\mathsf{A})\det (\mathsf{B})$ 이다. 이로부터 
+
+$$
+\det (\mathsf{A}') = \det (\mathsf{UAU}{-1})= \det(\mathsf{UU}^{-1})\det(\mathsf{A})= \det (\mathsf{A}).
+$$ 
+
+:::
+
+</div>
+
+### 연습문제 {.unnumbered}
+
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_5_7_1}
+
+#### Arfken 5.6.1
+
+유니타리 변환의 특성으로부터 교환자 $[x,\,p] = i\hbar$ 는 변환에 대해 불변임을 보여라.
+
+:::
+
+</div>
+
+::: {.solution}
+
+$x'=\mathsf{U}x\mathsf{U}^\dagger,\, p' = \mathsf{U}p\mathsf{U}^\dagger$ 에 대해 
+$$
+[x',\,p'] = \mathsf{U}x'\mathsf{U}^\dagger \mathsf{U}p\mathsf{U}^\dagger - \mathsf{U}p'\mathsf{U}^\dagger \mathsf{U}x\mathsf{U}^\dagger = \mathsf{U}[x,\,p]\mathsf{U}^\dagger = i\hbar.
+$$
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_5_7_2}
+
+#### Arfken 5.6.2
+
+파울리 행렬
+
+$$
+\bf{\sigma}_1 = \begin{bmatrix} 0 & 1 \\ 1 & 0\end{bmatrix},\quad \bf{\sigma}_2 = \begin{bmatrix} 0 & - i \\ i & 0 \end{bmatrix}, \quad \bf{\sigma}_3 = \begin{bmatrix} 1 & 0 \\ 0 & -1\end{bmatrix}
+$$
+
+은 $[\bf{\sigma}_1,\,\bf{\sigma}_2] = 2i\bf{\sigma}_3$ 의 교환관계를 갖는다. 이 행렬이 
+
+$$
+\mathsf{U}= \begin{bmatrix} \cos \theta & \sin \theta \\ - \sin \theta & \cos \theta \end{bmatrix}
+$$
+
+로 변환되었을 때에도 유효함을 보여라.
+
+:::
+
+</div>
+
+::: {.solution}
+
+$$
+\begin{aligned}
+\bf{\sigma}'_1 & = \mathsf{U}\bf{\sigma}_1 \mathsf{U}^\dagger = \begin{bmatrix} \sin 2\theta & \cos 2\theta \\ \cos 2\theta & - \sin 2\theta\end{bmatrix}, \\[0.3em]
+\bf{\sigma}'_2 &= \mathsf{U}\bf{\sigma}_2 \mathsf{U}^\dagger = \begin{bmatrix} 0 & -i \\ i & 0 \end{bmatrix},. \\[0.3em]
+\bf{\sigma}'_3 &= \mathsf{U}\bf{\sigma}_3 \mathsf{U}^\dagger = \begin{bmatrix} \cos 2\theta & - \sin 2\theta \\ -\sin 2\theta & - \cos 2\theta\end{bmatrix}
+\end{aligned}
+$$
+
+이로부터 $[\bf{\sigma}'_1,\, \bf{\sigma}'_2]= 2i\bf{\sigma}'_3$ 임을 보일 수 있다.
+
+:::
+
