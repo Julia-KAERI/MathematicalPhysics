@@ -295,13 +295,28 @@ $$
 \sum_{n=1}^\infty \dfrac{r^n \cos nx}{n} = \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{inx}}{n} + \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{-inx}}{n}.
 $$
 
-우리는 
+우리는 $\ln (1+x)$ 가 다음과 같이 전개된다는 것을 알고 있다. 
 
 $$
 \ln (1+x) = \sum_{n=1}^\infty \dfrac{(-1)^{n-1} x^n}{n} = x-\dfrac{x^2}{2} + \dfrac{x^3}{3} - \cdots , \qquad -1<x<1
 $$
 
+이로부터
 
+$$
+\begin{aligned}
+\sum_{n=1}^\infty \dfrac{r^n \cos nx}{n} &= -\dfrac{1}{2} \ln (1-re^{ix}) - \dfrac{1}{2}\ln (1-re^{-ix}) \\[0.3em]
+&= -\ln \sqrt{1+r^2-2r \cos x}.
+\end{aligned}
+$$
+
+이제 $r=1$ 로 놓으면,
+
+$$
+\sum_{n=1}^\infty \dfrac{r^n \cos nx}{n} = -\ln \left(2 \sin \dfrac{x}{2}\right), \qquad (0<x<2\pi).
+$$
+
+양변은 $x\to 0$ 과 $x\to 2\pi$ 에서 발산한다.
 :::
 
 </div>
