@@ -688,9 +688,9 @@ f'(x) = \left\{\begin{array}{rc} 1, &amp; 0 &lt; x &lt; \pi, \\ -1, &amp; -\pi&l
 \sum_{n=1}^\infty \dfrac{r^n \cos nx}{n} = \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{inx}}{n} + \dfrac{1}{2} \sum_{n=1}^\infty \dfrac{r^n e^{-inx}}{n}.
 \]</span></p>
 <p>우리는 <span class="math inline">\(\ln (1+x)\)</span> 가 다음과 같이 전개된다는 것을 알고 있다.</p>
-<p><span class="math display">\[
+<p><span id="eq-FourierSeries_expansion_of_ln_1px"><span class="math display">\[
 \ln (1+x) = \sum_{n=1}^\infty \dfrac{(-1)^{n-1} x^n}{n} = x-\dfrac{x^2}{2} + \dfrac{x^3}{3} - \cdots , \qquad -1&lt;x&lt;1
-\]</span></p>
+\tag{23.20}\]</span></span></p>
 <p>이로부터</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -823,12 +823,98 @@ b_n = \dfrac{1}{2\pi}\int_{0}^{2\pi} \dfrac{1}{2}(\pi-x)\sin nx\,dx = \dfrac{1}{
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-arfken_19_1_6" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 23.6 (Arfken 19.1.6)</strong></span> 다음을 보여라. <span class="math display">\[
-\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} = \dfrac{x}{2}
+\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} = \dfrac{x}{2}.
 \]</span></p>
 </div>
 </div>
 <div class="proof solution">
-<p><span class="proof-title"><em>(해답)</em>. </span></p>
+<p><span class="proof-title"><em>(해답)</em>. </span>복소지수함수로 풀수 있다. <a href="#eq-FourierSeries_expansion_of_ln_1px" class="quarto-xref">식&nbsp;<span>23.20</span></a> 를 이용한다.</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} &amp;= \sum_{n=1}^\infty (-1)^{n+1}\dfrac{e^{inx}-e^{-inx}}{2ni} \\[0.3em]
+&amp;= \dfrac{1}{2i}\ln \left(\dfrac{1+e^{ix}}{1+e^{-ix}}\right) = \dfrac{1}{2i}\ln e^{ix} = \dfrac{x}{2}.
+\end{aligned}
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_7" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.7 (Arfken 19.1.7)</strong></span> 삼각급수의 합 <span class="math inline">\(\displaystyle \sum_{n=0}^\infty \dfrac{\sin (2n+1)x}{2n+1}\)</span> 이 다음과 같음을 보여라.</p>
+<p><span class="math display">\[
+\left\{\begin{array}{rr} \dfrac{\pi}{4}, &amp; 0&lt;x&lt;\pi, \\ -\dfrac{\pi}{4}, &amp; -\pi&lt;x&lt;0.\end{array}\right.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>식을 푸리에 전개한다. 기함수 이므로 <span class="math inline">\(a_n=0\)</span>. <span class="math display">\[
+\begin{aligned}
+b_n &amp;= \dfrac{1}{\pi}\left[\int_{-\pi}^0 \left(-\dfrac{\pi}{4}\right)\sin nx\,dx + \int_{0}^{\pi} \left(\dfrac{\pi}{4}\right)\sin nx\,dx\right] \\[0.3em]
+&amp;= \dfrac{1}{2}\dfrac{1+(-1)^{n+1}}{n} = \left\{\begin{array}{rr} 0, &amp;n \text{ is even}, \\ \dfrac{1}{n}, &amp;n \text{ is odd}.\end{array} \right.
+\end{aligned}
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_8" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.8 (Arfken 19.1.8)</strong></span> <span class="math inline">\(\displaystyle f(z) = \ln (1+z) = \sum_{n=1}^\infty \dfrac{(-1)^{n+1} z^n}{n}\)</span>. 이 급수는 <span class="math inline">\(|z|&lt;1\)</span> 영역에서 <span class="math inline">\(z=-1\)</span> 을 제외하고는 <span class="math inline">\(\ln (1+z)\)</span> 로 수렴한다.</p>
+<p>(<span class="math inline">\(a\)</span>) 실수부로부터 다음을 보여라.</p>
+<p><span class="math display">\[
+\ln \left( 2\cos \dfrac{\theta}{2}\right) = \sum_{n=1}^{\infty} (-1)^{n+1}\dfrac{\cos n\theta}{n},\qquad -\pi&lt; \theta &lt; \pi.
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) 변수를 변경하여 (<span class="math inline">\(a\)</span>) 를 다음과 같이 변환하라.</p>
+<p><span class="math display">\[
+-\ln \left(2\sin \dfrac{\theta}{2}\right) = \sum_{n=1}^{\infty}\dfrac{\cos n\theta}{n}, \qquad 0&lt;\theta &lt; 2\pi.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <span class="math inline">\(z=e^{i\theta}\)</span> 로 놓으면</p>
+<p><span class="math display">\[
+\begin{aligned}
+\ln(1+e^{i\theta}) &amp;= \ln \left[2e^{i\theta/2} \cos \dfrac{\theta}{2}\right] = i\dfrac{\theta}{2} + \ln \left(2\cos \dfrac{\theta}{2}\right), \\[0.3em]
+\sum_{n=1}^\infty \dfrac{(-1)^{n+1} e^{in\theta}}{n} &amp;= i \sum_{n=1}^\infty \dfrac{(-1)^{n+1} \sin n\theta}{n} + \sum_{n=1}^\infty \dfrac{(-1)^{n+1} \cos n\theta}{n}.
+\end{aligned}
+\]</span></p>
+<p>두 식의 실수부를 비교하면 주어진 식을 얻는다.</p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(\theta \to \pi+\theta\)</span> 변경하면 <span class="math inline">\(\cos (\pi/2+\theta/2) = \sin \theta/2\)</span> 이며,</p>
+<p><span class="math display">\[
+(-1)^{n+1}\dfrac{\cos (n\pi + n\theta)}{n}=  - \dfrac{\cos n\theta}{n}
+\]</span></p>
+<p>이므로 주어진 식을 얻는다.</p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_9" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.9 (Arfken 19.1.9)</strong></span> (<span class="math inline">\(a\)</span>) <span class="math inline">\(f(x)=x\)</span> 를 <span class="math inline">\((0,\, 2L)\)</span> 구간에서 전개하라. 이 급수를 <span class="math inline">\((-2L,\, 2L)\)</span> 구간에서 그려라.</p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(f(x)=x\)</span> 를 반 구간 <span class="math inline">\((0,\,L)\)</span> 구간에서 사인 급수로 전개하라. 이 급수를 <span class="math inline">\((-2L,\, 2L)\)</span> 구간에서 그려라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>(<span class="math inline">\(a\)</span>) <a href="#sec-FourierSeries_periodic_functions">주기 함수</a> 로부터,</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_0 &amp;= \dfrac{1}{L}\int_{0}^{2L} s\,ds = 2L, \\[0.3em]
+a_n &amp;= \dfrac{1}{L}\int_{0}^{2L} s \cos \dfrac{n\pi s}{L}\,ds = 0, \\[0.3em]
+b_n &amp;= \dfrac{1}{L}\int_{0}^{2L} s \sin \dfrac{n\pi s}{L}\,ds = -\dfrac{2L}{n\pi}.
+\end{aligned}
+\]</span></p>
+<p>따라서</p>
+<p><span class="math display">\[
+f(x) = L - \dfrac{2L}{\pi}\sum_{n=1}^\infty \dfrac{1}{n}\sin \left(\dfrac{n\pi x}{L}\right).
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(f(x)\)</span> 를 반구간 <span class="math inline">\((0,\,L)\)</span> 에서 사인 급수로 전개하려면 <span class="math inline">\((-L,\,L)\)</span> 구간의 기함수 전개가 필요하다.</p>
+<p><span class="math display">\[
+\begin{aligned}
+b_n &amp;= \dfrac{1}{L} \int_{-L}^L s\sin \dfrac{n\pi s}{L}\,ds = (-1)^{n+1}\dfrac{2L}{n\pi}
+\end{aligned}
+\]</span></p>
+<p>이므로</p>
+<p><span class="math display">\[
+f(x) = \dfrac{2L}{\pi}\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right).
+\]</span></p>
+<p><span class="math display">\[
+\sum_{n=0}^{N} \dfrac{2}{2n+1} \sin \left(\dfrac{(2n+1) \pi x}{L}\right) = \sum_{n=0}^{2N+1} \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right)
+\]</span></p>
 </div>
 
 

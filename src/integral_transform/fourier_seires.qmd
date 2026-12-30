@@ -299,7 +299,7 @@ $$
 
 $$
 \ln (1+x) = \sum_{n=1}^\infty \dfrac{(-1)^{n-1} x^n}{n} = x-\dfrac{x^2}{2} + \dfrac{x^3}{3} - \cdots , \qquad -1<x<1
-$$
+$$ {#eq-FourierSeries_expansion_of_ln_1px}
 
 이로부터
 
@@ -502,7 +502,6 @@ $$
 
 :::
 
-
 </br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-arfken_19_1_6}
@@ -511,7 +510,36 @@ $$
 
 다음을 보여라. 
 $$
-\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} = \dfrac{x}{2}
+\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} = \dfrac{x}{2}.
+$$
+
+:::
+
+</div>
+
+::: {.solution}
+
+복소지수함수로 풀수 있다. @eq-FourierSeries_expansion_of_ln_1px 를 이용한다.
+
+$$
+\begin{aligned}
+\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} &= \sum_{n=1}^\infty (-1)^{n+1}\dfrac{e^{inx}-e^{-inx}}{2ni} \\[0.3em]
+&= \dfrac{1}{2i}\ln \left(\dfrac{1+e^{ix}}{1+e^{-ix}}\right) = \dfrac{1}{2i}\ln e^{ix} = \dfrac{x}{2}.
+\end{aligned}
+$$
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_7}
+
+#### Arfken 19.1.7
+
+삼각급수의 합 $\displaystyle \sum_{n=0}^\infty \dfrac{\sin (2n+1)x}{2n+1}$ 이 다음과 같음을 보여라.
+
+$$
+\left\{\begin{array}{rr} \dfrac{\pi}{4}, & 0<x<\pi, \\ -\dfrac{\pi}{4}, & -\pi<x<0.\end{array}\right.
 $$
 
 
@@ -521,6 +549,112 @@ $$
 
 ::: {.solution}
 
+식을 푸리에 전개한다. 기함수 이므로 $a_n=0$. 
+$$
+\begin{aligned}
+b_n &= \dfrac{1}{\pi}\left[\int_{-\pi}^0 \left(-\dfrac{\pi}{4}\right)\sin nx\,dx + \int_{0}^{\pi} \left(\dfrac{\pi}{4}\right)\sin nx\,dx\right] \\[0.3em]
+&= \dfrac{1}{2}\dfrac{1+(-1)^{n+1}}{n} = \left\{\begin{array}{rr} 0, &n \text{ is even}, \\ \dfrac{1}{n}, &n \text{ is odd}.\end{array} \right.
+\end{aligned}
+$$
 
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_8}
+
+#### Arfken 19.1.8
+
+$\displaystyle f(z) = \ln (1+z) = \sum_{n=1}^\infty \dfrac{(-1)^{n+1} z^n}{n}$. 이 급수는 $|z|<1$ 영역에서 $z=-1$ 을 제외하고는 $\ln (1+z)$ 로 수렴한다.
+
+($a$) 실수부로부터 다음을 보여라.
+
+$$
+\ln \left( 2\cos \dfrac{\theta}{2}\right) = \sum_{n=1}^{\infty} (-1)^{n+1}\dfrac{\cos n\theta}{n},\qquad -\pi< \theta < \pi.
+$$
+
+
+($b$) 변수를 변경하여 ($a$) 를 다음과 같이 변환하라.
+
+$$
+-\ln \left(2\sin \dfrac{\theta}{2}\right) = \sum_{n=1}^{\infty}\dfrac{\cos n\theta}{n}, \qquad 0<\theta < 2\pi.
+$$
+
+:::
+
+</div>
+
+::: {.solution}
+
+($a$) $z=e^{i\theta}$ 로 놓으면
+
+$$
+\begin{aligned}
+\ln(1+e^{i\theta}) &= \ln \left[2e^{i\theta/2} \cos \dfrac{\theta}{2}\right] = i\dfrac{\theta}{2} + \ln \left(2\cos \dfrac{\theta}{2}\right), \\[0.3em]
+\sum_{n=1}^\infty \dfrac{(-1)^{n+1} e^{in\theta}}{n} &= i \sum_{n=1}^\infty \dfrac{(-1)^{n+1} \sin n\theta}{n} + \sum_{n=1}^\infty \dfrac{(-1)^{n+1} \cos n\theta}{n}.
+\end{aligned}
+$$
+
+두 식의 실수부를 비교하면 주어진 식을 얻는다.
+
+($b$) $\theta \to \pi+\theta$ 변경하면 $\cos (\pi/2+\theta/2) = \sin \theta/2$ 이며,
+
+$$
+(-1)^{n+1}\dfrac{\cos (n\pi + n\theta)}{n}=  - \dfrac{\cos n\theta}{n}
+$$
+
+이므로 주어진 식을 얻는다.
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_9}
+
+#### Arfken 19.1.9
+
+($a$) $f(x)=x$ 를 $(0,\, 2L)$ 구간에서 전개하라. 이 급수를 $(-2L,\, 2L)$ 구간에서 그려라.
+
+($b$) $f(x)=x$ 를 반 구간 $(0,\,L)$ 구간에서 사인 급수로 전개하라. 이 급수를 $(-2L,\, 2L)$ 구간에서 그려라.
+
+:::
+
+</div>
+
+::: {.solution}
+
+($a$) [주기 함수](#sec-FourierSeries_periodic_functions) 로부터,
+
+$$
+\begin{aligned}
+a_0 &= \dfrac{1}{L}\int_{0}^{2L} s\,ds = 2L, \\[0.3em]
+a_n &= \dfrac{1}{L}\int_{0}^{2L} s \cos \dfrac{n\pi s}{L}\,ds = 0, \\[0.3em]
+b_n &= \dfrac{1}{L}\int_{0}^{2L} s \sin \dfrac{n\pi s}{L}\,ds = -\dfrac{2L}{n\pi}. 
+\end{aligned}
+$$
+
+따라서 
+
+$$
+f(x) = L - \dfrac{2L}{\pi}\sum_{n=1}^\infty \dfrac{1}{n}\sin \left(\dfrac{n\pi x}{L}\right).
+$$
+
+($b$) $f(x)$ 를 반구간 $(0,\,L)$ 에서 사인 급수로 전개하려면 $(-L,\,L)$ 구간의 기함수 전개가 필요하다. 
+
+$$
+\begin{aligned}
+b_n &= \dfrac{1}{L} \int_{-L}^L s\sin \dfrac{n\pi s}{L}\,ds = (-1)^{n+1}\dfrac{2L}{n\pi}
+\end{aligned}
+$$
+
+이므로 
+
+$$
+f(x) = \dfrac{2L}{\pi}\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right).
+$$
+
+$$
+\sum_{n=0}^{N} \dfrac{2}{2n+1} \sin \left(\dfrac{(2n+1) \pi x}{L}\right) = \sum_{n=0}^{2N+1} \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right)
+$$
 
 :::
