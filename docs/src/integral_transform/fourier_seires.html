@@ -475,7 +475,7 @@ b_n = \dfrac{1}{\pi}\int_0^{2\pi} f(s) \sin(ns) \,ds, \qquad n=1,\,2,\ldots .
 <p><span class="math inline">\(f(x)\)</span> 가 <span class="math inline">\([0,\,2\pi]\)</span> 구간에서 유한개의, 유한한 불연속점을 가지며, 극값 역시 유한개이면 푸리에 전개가 가능하다는 것이 알려져 있다. 이 조건을 만족하는 함수를 <strong>piecewise regualar</strong> 하다고 하며 이 조건을 <strong>디리클레 조건(Dirichlet conditions)</strong> 이라고 한다. 우리가 다루는 대부분의 함수는 이 조건을 만족한다.</p>
 <p>푸리에 급수를 복소수로 표현하면</p>
 <p><span id="eq-FourierSeries_fourier_transform_in_complex_number"><span class="math display">\[
-f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}
+f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}, \qquad \text{where} \quad c_n = \dfrac{1}{2\pi}\int_{0}^{2\pi} f(x) e^{-inx}\,dx.
 \tag{23.4}\]</span></span></p>
 <p>이며, 여기서</p>
 <p><span id="eq-FourierSeries_coefficients_of_fourier_transform_in_complex_number"><span class="math display">\[
@@ -914,6 +914,59 @@ f(x) = \dfrac{2L}{\pi}\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n
 \]</span></p>
 <p><span class="math display">\[
 \sum_{n=0}^{N} \dfrac{2}{2n+1} \sin \left(\dfrac{(2n+1) \pi x}{L}\right) = \sum_{n=0}^{2N+1} \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right)
+\]</span></p>
+<div id="fig-FourierSeries_arfken_19_1_9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-FourierSeries_arfken_19_1_9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/arfken_19_1_9.png" class="img-fluid figure-img" width="400">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-FourierSeries_arfken_19_1_9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;23.6: 39 항까지의 합.
+</figcaption>
+</figure>
+</div>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_10" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.10 (Arfken 19.1.10)</strong></span> 몇몇 문제에서 <span class="math inline">\(\sin \pi x\)</span> 를 <span class="math inline">\([0,\,1]\)</span> 구간에서 <span class="math inline">\(ax(1-x)\)</span> 의 포물선으로 근사하는 겻이 편리하다. 이 근사의 정확도에 대해 알아보기 위해 <span class="math inline">\(4x(1-x)\)</span> 에 대한 푸리에 급수를 <span class="math inline">\([-1,\,1]\)</span> 구간에서 구해보자.</p>
+<p><span class="math display">\[
+f(x) = \left\{\begin{array}{rr} 4x(1-x), &amp; 0\le x \le 1, \\ 4x(x+1), &amp;-1\le x\le 0. \end{array}\right. = \sum_{n=1}^\infty b_n \sin n\pi x.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(x)\)</span> 가 기함수이므로 <span class="math inline">\(b_n\)</span> 만 생각하면 된다. <span class="math inline">\([0,\,1]\)</span> 구간에서 구하고 2배 하면 되므로</p>
+<p><span class="math display">\[
+\begin{aligned}
+b_n &amp;= 2\int_{0}^1 4x(1-x) \sin n\pi x\, dx = 8\int_0^1 (x-x^2)\sin n\pi x\, dx \\[0.3em]
+&amp;= \cancelto{0}{\left[\dfrac{-8(x-x^2)}{n\pi} \cos n\pi x\right]_{0}^1} + \dfrac{8}{n\pi} \int_0^1 (1-2x)\cos n\pi x \, dx \\[0.3em]
+&amp;= \cancelto{0}{\left[\dfrac{8(1-2x)}{n^2\pi^2} \sin n\pi x\right]_0^1} + \dfrac{16}{n^2\pi^2} \int_0^1 \sin n\pi x \, dx \\[0.3em]
+&amp;= \dfrac{16(1-(-1)^n)}{n^3\pi^3} = \left\{\begin{array}{rr} \dfrac{32}{n^3\pi^3}, &amp;n\text{ odd},\\ 0, &amp;n\text{ even}.\end{array}\right.
+\end{aligned}
+\]</span></p>
+<p>즉</p>
+<p><span class="math display">\[
+f(x) \approx \dfrac{32}{\pi^3} \sin \pi x + \dfrac{32}{27\pi^3} \sin 3nx + \cdots
+\]</span></p>
+<p>인데 <span class="math inline">\(32/\pi^3 \approx 1.032,\, 32/(27\pi^3) \approx 0.038\)</span>.</p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_11" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.11 (Arfken 19.1.11)</strong></span> <span class="math inline">\(\displaystyle \dfrac{1}{2\pi}\sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)}\)</span> 가 디렉 델타 함수 <span class="math inline">\(\delta(\varphi_1-\varphi_2)\)</span> 임을 보이고자 한다. 다음을 보여라.</p>
+<p><span class="math display">\[
+\int_{-\pi}^\pi f(\varphi_1)\dfrac{1}{2\pi} \sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)} \,d\varphi_1 = f(\varphi_2)
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span>복소 푸리에 변환 <span class="math inline">\(\displaystyle f(\varphi ) = \sum_{n=-\infty}^\infty c_n e^{in\varphi}\)</span> 에서 <span class="math inline">\(\displaystyle c_n = \dfrac{1}{2\pi} \int_{-\pi}^\pi f(\varphi)\, e^{-in\varphi}\,d\varphi\)</span> 이다.</p>
+<p><span class="math display">\[
+\begin{aligned}
+\int_{-\pi}^\pi f(\varphi_1)\dfrac{1}{2\pi} \sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)} \,d\varphi_1 &amp;= \sum_{m=-\infty}^\infty e^{-im\varphi} \int_{-\pi}^\pi f(\varphi_1)e^{im\varphi}\,d\varphi_1 \\[0.3em]
+&amp;\xlongequal[m\to -m]{} \sum_{m=-\infty}^\infty e^{im\varphi_2}  \underbrace{\int_{-\pi}^\pi f(\varphi_1)e^{-im\varphi_1}\,d\varphi_1}_{\large = c_n} = f(\varphi_2)
+\end{aligned}
 \]</span></p>
 </div>
 

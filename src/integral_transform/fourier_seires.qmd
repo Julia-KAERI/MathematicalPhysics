@@ -43,7 +43,7 @@ $f(x)$ 가 $[0,\,2\pi]$ 구간에서 유한개의, 유한한 불연속점을 가
 푸리에 급수를 복소수로 표현하면
 
 $$
-f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}
+f(x) = \sum_{n=-\infty}^{\infty} c_n e^{inx}, \qquad \text{where} \quad c_n = \dfrac{1}{2\pi}\int_{0}^{2\pi} f(x) e^{-inx}\,dx. 
 $$ {#eq-FourierSeries_fourier_transform_in_complex_number}
 
 이며, 여기서
@@ -656,5 +656,77 @@ $$
 $$
 \sum_{n=0}^{N} \dfrac{2}{2n+1} \sin \left(\dfrac{(2n+1) \pi x}{L}\right) = \sum_{n=0}^{2N+1} \dfrac{(-1)^{n+1}}{n}\sin \left(\dfrac{n\pi x}{L}\right)
 $$
+
+![39 항까지의 합.](figures/arfken_19_1_9.png){#fig-FourierSeries_arfken_19_1_9 width=400}
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_10}
+
+#### Arfken 19.1.10
+
+몇몇 문제에서 $\sin \pi x$ 를 $[0,\,1]$ 구간에서 $ax(1-x)$ 의 포물선으로 근사하는 겻이 편리하다. 이 근사의 정확도에 대해 알아보기 위해 $4x(1-x)$ 에 대한 푸리에 급수를 $[-1,\,1]$ 구간에서 구해보자. 
+
+$$
+f(x) = \left\{\begin{array}{rr} 4x(1-x), & 0\le x \le 1, \\ 4x(x+1), &-1\le x\le 0. \end{array}\right. = \sum_{n=1}^\infty b_n \sin n\pi x.
+$$
+
+:::
+
+</div>
+
+::: {.solution}
+
+$f(x)$ 가 기함수이므로 $b_n$ 만 생각하면 된다. $[0,\,1]$ 구간에서 구하고 2배 하면 되므로
+
+$$
+\begin{aligned}
+b_n &= 2\int_{0}^1 4x(1-x) \sin n\pi x\, dx = 8\int_0^1 (x-x^2)\sin n\pi x\, dx \\[0.3em]
+&= \cancelto{0}{\left[\dfrac{-8(x-x^2)}{n\pi} \cos n\pi x\right]_{0}^1} + \dfrac{8}{n\pi} \int_0^1 (1-2x)\cos n\pi x \, dx \\[0.3em] 
+&= \cancelto{0}{\left[\dfrac{8(1-2x)}{n^2\pi^2} \sin n\pi x\right]_0^1} + \dfrac{16}{n^2\pi^2} \int_0^1 \sin n\pi x \, dx \\[0.3em] 
+&= \dfrac{16(1-(-1)^n)}{n^3\pi^3} = \left\{\begin{array}{rr} \dfrac{32}{n^3\pi^3}, &n\text{ odd},\\ 0, &n\text{ even}.\end{array}\right.
+\end{aligned}
+$$
+
+즉
+
+$$
+f(x) \approx \dfrac{32}{\pi^3} \sin \pi x + \dfrac{32}{27\pi^3} \sin 3nx + \cdots
+$$
+
+인데 $32/\pi^3 \approx 1.032,\, 32/(27\pi^3) \approx 0.038$.
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_11}
+
+#### Arfken 19.1.11
+
+$\displaystyle \dfrac{1}{2\pi}\sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)}$ 가 디렉 델타 함수 $\delta(\varphi_1-\varphi_2)$ 임을 보이고자 한다. 다음을 보여라.
+
+$$
+\int_{-\pi}^\pi f(\varphi_1)\dfrac{1}{2\pi} \sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)} \,d\varphi_1 = f(\varphi_2)
+$$
+
+
+:::
+
+</div>
+
+::: {.solution}
+
+복소 푸리에 변환 $\displaystyle f(\varphi ) = \sum_{n=-\infty}^\infty c_n e^{in\varphi}$ 에서 $\displaystyle c_n = \dfrac{1}{2\pi} \int_{-\pi}^\pi f(\varphi)\, e^{-in\varphi}\,d\varphi$ 이다. 
+
+$$
+\begin{aligned}
+\int_{-\pi}^\pi f(\varphi_1)\dfrac{1}{2\pi} \sum_{m=-\infty}^\infty e^{im(\varphi_1-\varphi_2)} \,d\varphi_1 &= \sum_{m=-\infty}^\infty e^{-im\varphi} \int_{-\pi}^\pi f(\varphi_1)e^{im\varphi}\,d\varphi_1 \\[0.3em]
+&\xlongequal[m\to -m]{} \sum_{m=-\infty}^\infty e^{im\varphi_2}  \underbrace{\int_{-\pi}^\pi f(\varphi_1)e^{-im\varphi_1}\,d\varphi_1}_{\large = c_n} = f(\varphi_2) 
+\end{aligned} 
+$$
+
 
 :::
