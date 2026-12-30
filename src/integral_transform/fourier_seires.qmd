@@ -320,3 +320,207 @@ $$
 :::
 
 </div>
+
+### 연습문제 {.unnumbered}
+
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_1}
+
+#### Arfken 19.1.1
+
+함수 $f(x)$ 는 유한 푸리에 급수로 표혀 될 수 있다고 하자. 편리한 정확성의 척도는 차이의 제곱을 적분하는 것, 즉
+
+$$
+\Delta_p = \int_0^{2\pi} \left[ f(x) - \dfrac{a_0}{2} - \sum_{n=1}^p (a_n \cos nx + b_n \sin nx)\right]^2\, dx.
+$$
+
+
+$\Delta_p$ 가 최소값이기 위한 조건은 각각의 $n$ 에 대해
+
+$$
+\dfrac{\partial \Delta_p}{\partial a_n} = 0,\qquad \dfrac{\partial \Delta p_n}{\partial b_n}= 0
+$$
+
+인데, 이것이 $a_n,\,b_n$ 이 각각 @eq-FourierSeries_first_coefficients_of_fourier_series 와 @eq-FourierSeries_second_coefficients_of_fourier_series 임을 보여라.
+
+:::
+
+</div>
+
+::: {.solution}
+
+$\partial \Delta_p/\partial a_n=0$ 으로 부터
+$$
+0 = a_n\int_0^{2\pi} \cos^2 nx\, dx - \int_0^{2\pi} \cos nx \left[ f(x) - \dfrac{a_0}{2} - \sum_{k=1,\, k\ne n}^p a_k \cos kx + \sum_{k=1}^n b_k \sin kx\right]\, dx.
+$$
+
+
+여기서 $\int_0^{2\pi} \cos nx\,dx = 0$, $\int_0^{2\pi} \cos nx \sin kx \,dx= 0$, $n\ne k$ 일 때 $\int_0^{2\pi} \cos nx \cos kx \,dx= 0$ 이며 $\int_0^{2\pi} \cos^2nx = \pi$ 이므로
+
+$$
+a_n = \dfrac{1}{\pi} \int_0^{2\pi} f(x)\,\cos nx\, dx.
+$$
+
+같은 방법으로
+
+$$
+b_n = \dfrac{1}{\pi} \int_0^{2\pi} f(x)\,\sin nx\, dx.
+$$
+
+임을 보일 수 있다.
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_2}
+
+#### Arfken 19.1.2
+
+복잡함 파형 해석에서 푸리에 급수를
+
+$$
+f(x) = \dfrac{a_0}{2} + \sum_{n=1}^\infty \alpha_n \cos (nx-\theta_n)
+$$
+
+으로 놓는것이 편리하다. @eq-FourierSeries_definition_of_fourier_series 에서
+
+$$
+a_n = \cos \theta_n,\quad b_n = \alpha_n \sin \theta_n
+$$
+
+으로 놓으면 동등해짐을 보여라.
+
+
+:::
+
+</div>
+
+::: {.solution}
+
+trivial.
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_3}
+
+#### Arfken 19.1.3
+
+$f(x)$ 가 지수 푸리에 급수
+
+$$
+f(x) = \sum_{n=-\infty}^\infty c_n e^{inx}
+$$
+
+로 전개되었다. $f(x)$ 가 실함수이면, 즉 $f(x) = f^\ast (x)$ 이면 $c_n$ 은 어떠해야 하는가?
+
+:::
+
+</div>
+
+::: {.solution}
+
+$f^\ast(x) = \sum_{n=-\infty}^\infty c_n^\ast e^{-inx}$ 이므로 $c_n^\ast = c_{-n}$ 이어야 한다. 
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_4}
+
+#### Arfken 19.1.4
+
+$\int_{-\pi}^{\pi} [f(x)]^2<\infty$라고 하자. 이 그렇다면
+
+$$
+\lim_{m\to \infty} a_m = 0,\qquad \lim_{m\to \infty} b_m = 0
+$$
+
+임을 보여라.
+
+
+:::
+
+</div>
+
+::: {.solution}
+
+$s_n := \displaystyle \dfrac{a_0}{2} + \sum_{k=1}^n (a_k \cos kx + b_k \sin kx)$ 라고 하자. 그리고 $C_f = \int_{-\pi}^\pi [f(x)]^2$ 라고 하자. [베셀 부등식](../vector_space/vector_space.qmd#sec-VFS_bessel_inequality) 을 이용하면
+
+$$
+\begin{aligned}
+0\le \int_{-\pi}^\pi &[f(x)-s_n(x)]^2\,dx =C_f - 2\int_{-\pi}^\pi f(x)\, s_n(x) \,dx + \int_{-\pi}^\pi |s_n(x)|^2\,dx \\[0.3em]
+&= C_f - 2\left[\dfrac{a_0}{2} \underbrace{\int_{-\pi}^\pi f(x)\,dx}_{\large = \pi a_0} + \sum_{k=1}^n a_k \underbrace{\int_{-\pi}^\pi f(x) \cos kx \,dx}_{\large = \pi a_k} + \sum_{k=1}^n b_k \underbrace{\int_{-\pi}^\pi f(x) \sin kx \,dx}_{\large = \pi b_k}\right] \\[0.3em]
+&\qquad +\sum_{k, m=1}^n a_kb_m \underbrace{\int_{-\pi}^{\pi}\cos kx \sin mx \, dx}_{\large = 0} +  \dfrac{\pi a_0^2}{2} + \sum_{k=1}^\infty\left[a_0a_k\underbrace{\int_{-\pi}^\pi \cos kx\,dx}_{\large = 0} + a_0b_k \underbrace{\int_{-\pi}^\pi \sin kx\,dx}_{\large = 0}\right] \\[0.3em]
+&=C_f - \dfrac{\pi a_0^2}{2} - \pi \sum_{k=1}^\infty (a_k^2+b_k^2) 
+\end{aligned} 
+$$
+
+이며, 이로부터
+
+$$
+C_f \ge \dfrac{\pi a_0^2}{2} + \pi \sum_{k=1}^\infty (a_k^2+b_k^2) 
+$$
+
+이어야 한다. 문제의 조건이 $C_f$ 가 음이 아닌 실수이므로 우변이 수렴해야 하며 이를 위해서는 $a_k$ 와 $b_k$ 0 으로 수렴해야 한다.
+
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_5}
+
+#### Arfken 19.1.5
+
+다음이 성립함을 보여라.
+
+$$
+\sum_{n=1}^\infty \dfrac{\sin nx}{n} = \left\{\begin{array}{rr} \dfrac{1}{2}(\pi - x), & 0 < x \le \pi \\ -\dfrac{1}{2}(\pi+x), & -\pi \le x < 0. \end{array}\right.
+$$
+
+이 함수는 아래 @fig-FourierSeries_reverse_sawtooth 의 역톱니파이다.
+
+![역삼각파.](figures/reverse_sawtooth/reverse_sawtooth.png){#fig-FourierSeries_reverse_sawtooth width=350}
+
+:::
+
+</div>
+
+::: {.solution}
+
+기함수 이므로 $a_n=0$
+
+$$
+\begin{aligned}
+b_n = \dfrac{1}{2\pi}\int_{0}^{2\pi} \dfrac{1}{2}(\pi-x)\sin nx\,dx = \dfrac{1}{n}.
+\end{aligned}
+$$
+
+
+:::
+
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-arfken_19_1_6}
+
+#### Arfken 19.1.6
+
+다음을 보여라. 
+$$
+\sum_{n=1}^\infty (-1)^{n+1}\dfrac{\sin nx}{n} = \dfrac{x}{2}
+$$
+
+
+:::
+
+</div>
+
+::: {.solution}
+
+
+
+:::
