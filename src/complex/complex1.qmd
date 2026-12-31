@@ -12,20 +12,17 @@ crossref:
 
 ## 복소변수와 복소함수
 
-::: {.callout-note appearance="minimal"}
+::: {.callout-note icon="false"}
+
+#### **복소수와 복소함수에서 사용하는 다양한 개념들**
 
 ::: {#def-CF_complex_start}
-
-#### 복소수와 복소함수에서 사용하는 다양한 개념들
 
 $x,\,y\in\mathbb{R}$ 에 대해 복소수 $z=x+iy$ 를 생각 할 수 있다. 이 때 $z$ 에 대한 **conjugate** 를 $z^\ast$ 라고 표기하며 $z^\ast :=x-iy$ 로 정의된다. 복소수 $z$ 를 $r,\, \theta\in \mathbb{R}$ 에 대해 극좌표계에서 $z=re^{i\theta}$ 로 표현 할 수 있으며 $r$ 을 **modulus** 라고 하고 $\theta$ 를 **argument** 혹은 **phase** 라고 한다. 
 
 :::
 
 :::
-
-
-</br>
 
 ### 복소 함수 {#sec-CF_complex_function}
 
@@ -42,8 +39,6 @@ f(z) = u(z) + iv(z) \qquad \text{or}\qquad f(x,\,y) = u(x,\,y) + i v(x,\,y)
 $$
 
 이 때 $u,\, v$ 는 $\mathbb{C}\mapsto \mathbb{R}$ 함수이다.
-
-</br>
 
 ### 복소수의 지수와 로그 {#sec-CF_exponential_and_log}
 
@@ -69,19 +64,17 @@ $$
 
 이므로 $z$ 에 대한 로그함수 값은 무한개의 값을 가질 수 있다. 이렇게 어떤 함수가 여려개의 값을 가질 때 이를 **다가 함수(multivalued function)** 라고 한다. 다가함수는 엄밀한 의미에서의 함수는 아니지만 여기서는 이 용어를 사용하기로 한다.
 
-
 </br>
-
 
 ## 코시-리만 조건 과 해석 함수
 
 ### 코시-리만 조건 {#sec-CF_cauchy_riemann_condition}
 
-::: {.callout-note appearance="minimal"}
+::: {.callout-note icon="false"}
+
+#### **복소함수의 미분**
 
 ::: {#def-CF_differentiability_of_complex_valued_function}
-
-#### 복소함수의 미분
 
 $f:Z\subset \mathbb{C}\to \mathbb{C}$ 에 대해 $z\in Z$ 로 접근하는 경로와 상관 없이 아래의 극한이 존재한다면 $f$ 는 $z$ 에서 미분가능하다고 한다.
 
@@ -157,27 +150,22 @@ $$ {#eq-CF_derivative_of_complex_function}
 
 이다. @eq-CF_derivative_of_complex_function 은 $\delta x$ 와 $\delta y$ 의 상대적인 값에 무관하며 따라서 경로에 무관하다. 즉 $f$ 에 대한 $z$ 에서의 미분값이 존재한다.
 
-</br>
-
 ### 해석 함수 {#sec-CF_analytic_function}
 
-::: {.callout-note appearance="minimal"}
-::: {#def-CF_analytic_function}
+::: {.callout-note icon="false"}
 
-#### 해석 함수, 전해석 함수, 특이점
+#### **해석 함수, 전해석 함수, 특이점**
+
+::: {#def-CF_analytic_function}
 
 복소평면의 어떤 열린 부분집합 $U \subset \mathbb{C}$ 에서 정의된 함수 $f:U \to \mathbb{C}$ 가 각각의 $z\in U$ 에서 미분가능하며, 다가 함수(multivalued function) 가 아닐 때 이 함수를 **해석 함수(analytic function)** 라고 한다. $U=\mathbb{C}$ 일 때 이 함수를 **전해석 함수(entire function)** 이라고 한다. $z_0\in Z$ 에서 도함수가 존재하지 않을 경우 이 $z_0$ 를 **특이점 (singular point)** 라고 한다.
 
 :::
 :::
 
-
-</br>
-
 실함수와 구별되는 복소함수의 가장 큰 특징을 나열하고자 한다. 여기에 대한 증명은 복소해석학의 다양한 교과서를 참고하라. 
 
 </br><div class="border" style="background-color:#FFF0F5 ;padding:5px;">
-
 
 ::: {#prp-CF_properties_of_analytic_function}
 
@@ -226,8 +214,7 @@ $$
 
 :::
 
-</div></br>
-
+</div>
 
 ### 해석함수와 라플라스 방정식 {#sec-CF_analytic_function_and_laplace_equation}
 
@@ -272,7 +259,7 @@ $$
 
 :::
 
-</div></br>
+</div>
 
 ### 해석함수의 미분 {#sec-CF_derivative_of_analytic_function}
 
@@ -334,16 +321,13 @@ $$ {#eq-CF_derivative_of_ln_z}
 
 :::
 
-</div></br>
+</div>
 
 ### 무한원점 {#sec-CF_point_at_infinity}
 
 복소수를 다룰 때 무한대는 하나의 점으로 다루게 되며 이 점을 무한원점이라고 한다. 무한원점의 근방(neighborhood) 를 다룰 때는 $w=1/z$ 로 변환시킨 후 $w = 0$ 근방을 다룬다. 이렇게 되면 큰 양의 실수 $R$ 에 대해 $z=-R$ 을 다룰 때 $w=1/z$ 근처의 미분을 다루게 되면 $z=R$ 이 모두 $w=1/z$ 근처에 있기 때문에 영향을 끼치게 된다. 이외의 특이한 사항에 대해서는 차후 다루기로 한다.
 
-
-</br>
-
-### 연습문제
+### 연습문제 {.unnumbered}
 
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
@@ -386,7 +370,6 @@ $$
 \end{aligned}
 $$
 
-
 이며 $\det(H_v) \le 0$ 도 같은 방법으로 보일 수 있다.
 
 :::
@@ -398,7 +381,6 @@ $$
 #### Arfken 11.2.4
 
 $w_1 = u(x,\,y) + i v(x,\,y)$, $w_2= w_1^\ast = u(x,\,y) - iv(x,\,y)$ 가 공통으로 해석함수가 되는 영역을 가진다면 $u(x,\,y)$ 와 $v(x,\,y)$ 는 상수임을 보여라.
-
 
 :::
 
@@ -557,12 +539,11 @@ $$
 
 </br>
 
-
 ## 코시의 적분 정리
 
 ### Contour 적분 {#sec-CF_contour_integral}
 
-복소평면에서 특정 경로에 대해 적분할 때 이 경로를 **contour** 라고 한다. 보통 countour 는 $C$ 로 표기한다. 경로의 시작점과 끝점을 각각 $z_0,\,z_n$ 이라고 하고 경로 중간에 점 $z_1,\ldots,\,z_{n-1}$ 을 위치시켰다고 하자(@fig-CF_contour). 이 때 $z_{j}$ 와 $z_{j+1}$ 사이의 어떤 점을 선택하여 $\xi_j$ 라고 하고 다음의 합을 생각한다.
+복소평면에서 특정 경로에 대해 적분할 때 이 경로를 **contour** 라고 한다. 보통 contour 는 $C$ 로 표기한다. 경로의 시작점과 끝점을 각각 $z_0,\,z_n$ 이라고 하고 경로 중간에 점 $z_1,\ldots,\,z_{n-1}$ 을 위치시켰다고 하자(@fig-CF_contour). 이 때 $z_{j}$ 와 $z_{j+1}$ 사이의 어떤 점을 선택하여 $\xi_j$ 라고 하고 다음의 합을 생각한다.
 
 $$
 S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
@@ -570,8 +551,9 @@ $$ {#eq-CF_summation_before_integration}
 
 이 때 $n\to \infty$ 극한에서 $|z_{j+1}-z_j|\to 0$ 이며 $S_n \to \int_C f(z)\,dz$ 가 된다. 
 
+::: {.column-margin}
 ![적분 경로](figures/fig-complex_contour.png){#fig-CF_contour width=400}
-
+:::
 혹은 $z_0 = x_0+iy_0,\, z_n = x_n +iy_n$ 에 대해
 
 $$
@@ -584,9 +566,6 @@ $$
 라고 볼 수도 있다. 위의 식은 복소 경로에서의 복소함수의 적분을 2차원 유클리드 공간에서의 실함수의 적분으로 바꾼다. 
 
 많은 경우 우리는 경로가 닫혀 있는, 즉 $z_0=z_n$ 인 contour 에 대해 다룬다. 
-
-
-</br>
 
 ### 코시 적분 정리 {#sec-CF_cauthy_integral_theorem}
 
@@ -605,7 +584,7 @@ $$
 $$ {#eq-CF_cauthy_theorem}
 :::
 
-</div></br>
+</div>
 
 ::: {.proof}
 
@@ -656,17 +635,17 @@ $$
 
 :::
 
-</div></br>
-
-</br>
+</div>
 
 ### 다중 연결 영역 {#sec-CF_multiply_connected_regions}
 
 단일 연결 영역이 아닌 영역을  다중 연결 영역(multiply connected region) 이라고 한다. @fig-CF_multiply_connected_reigon 의 (A) 는 단순연결영역이 아니므로 다중연결영역이다.
 
+::: {.column-margin}
 ![다중 연결 영역](figures/fig-multply_connected_region.png){#fig-CF_multiply_connected_reigon width=500}
+:::
 
-함수 $f$ 가 하얀 부분($R$) 에서 해석함수라고 하자. 코시 정리는 contour $C$ 에 대한 적분에 사용 될 수 없다. 그러나 그림 (B) 의 $C'$ 과 같이 경로를 잡는다면 코시 적분을 수행할 수 있다. (B) 에서와 같이 $R$ 내부에 얇은 틈을 만들어 $R'$ 을 외부의 영역과 연결한다. 그렇다면 새로운 영역에 어떤 폐곡선을 그리더라도 폐곡선의 내부에 영역이 아닌 점을 포함하지 않는다. 즉 틈을 통해 단순연결영역이 된다. 그리고 $ABDEFGA$ 를 연결하는 새로운 경로 $C'$ 을 생각하자. 이 경로는 단순 연결 영역 내의 경로이므로 코시 정리가 성립한다. 또한 $f(z)$ 가 원래의 영역에서 연속이기 때문에 $C'$ 의 부분경로 $AG$ 와 $DE$ 에 대한 적분은 서로 상쇄한다는 것을 알 수 있다. 즉
+함수 $f$ 가 하얀 부분($R$) 에서 해석함수라고 하자. 코시 정리는 contour $C$ 에 대한 적분에 사용 될 수 없다. 그러나 그림 (B) 의 $C'$ 과 같이 경로를 잡는다면 코시 적분을 수행할 수 있다. @fig-CF_multiply_connected_reigon (B) 에서와 같이 $R$ 내부에 얇은 틈을 만들어 $R'$ 을 외부의 영역과 연결한다. 그렇다면 새로운 영역에 어떤 폐곡선을 그리더라도 폐곡선의 내부에 영역이 아닌 점을 포함하지 않는다. 즉 틈을 통해 단순연결영역이 된다. 그리고 $ABDEFGA$ 를 연결하는 새로운 경로 $C'$ 을 생각하자. 이 경로는 단순 연결 영역 내의 경로이므로 코시 정리가 성립한다. 또한 $f(z)$ 가 원래의 영역에서 연속이기 때문에 $C'$ 의 부분경로 $AG$ 와 $DE$ 에 대한 적분은 서로 상쇄한다는 것을 알 수 있다. 즉
 
 $$
 \int_G^A f(z)\,dz = -\int_D^E f(z)\, dz
@@ -760,7 +739,6 @@ $$
 
 ## 코시 적분 공식 {#sec-CF_cauthy_integral_formular}
 
-
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
 ::: {#thm-CF_cauthy_integral_formula}
@@ -776,13 +754,16 @@ $$ {#eq-CF_cauchy_integral_formula}
 
 :::
 
-</div></br>
+</div>
 
 ::: {.proof}
 
 $z_0$ 가 $C$ 의 내부에 있으므로 각각의 $z\in C$ 에 대해 $z\ne z_0$ 이며 따라서 위의 적분은 잘 정의된다. $f(z)$ 가 해석적이라도 $z-z_0$ 로 인해 $f(z)/(z-z_0)$ 는 $z=z_0$ 에서 해석적이 아니다. 아래 @fig-CF_contour_z0 와 같이 $C$ 내부에 $z_0$ 주위의 반경 $r$ 의 반시계방향으로 회전하는 원형 경로 $C'$ 을 생각하자. 
 
+::: {.column-margin}
+
 ![$z_0$ 주위의 두 coutour](figures/fig-complex_contour_z0.png){#fig-CF_contour_z0 width=350}
+:::
 
 우리느 $C$ 경로로의 적분과 $C'$ 경로로의 적분값이 같다는 것을 안다. $C'$ 경로에 대해 적분하고자 한다. $z=z_0 +re^{i\theta}$ 이며 $dz=ire^{i\theta}\,d\theta$ 이므로
 
@@ -858,11 +839,9 @@ I = \dfrac{2\pi i}{3!} \left[\dfrac{d^3}{dz^3} \sin z^2\right]_{z=a} = - \dfrac{
 $$
 :::
 
-</div></br>
-
+</div>
 
 ### 모레라의 정리 {#sec-CF_Morera_theorem}
-
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
@@ -874,7 +853,7 @@ $f(z)$ 가 단순 연결 영역 $R$ 에서 연속이며 $R$ 에서의 모든 닫
 
 :::
 
-</div></br>
+</div>
 
 ::: {.proof}
 
@@ -922,16 +901,11 @@ $$ {#eq-CF_morera_3}
 이다. 즉 $F$ 가 $R$ 에서 해석적이므로 $F'(z) = f(z)$ 역시 $R$ 에서 해석적이다. $\square$
 :::
 
-
-</br>
-
 모레라의 정리는 다중 연결 영역까지 확장되지 않는다는 것에 유의해야 한다. 단순 연결 영역이 아닐 경우 @eq-CF_morera_1 가 경로에 무관하게 정의된다는 보장이 없기 때문이다. 종합적으로 보면 다중 연결 영역에서 해석적인 함수는 모든 $n$-계 도함수가 존재하지만 그 적분이 경로-독립적으로 존재한다는 보장이 없다. 이 문제는 이후 다시 다루기로 한다. 
 
 어쨌든 모레라의 정리는 우리에게 복소함수에 대한 부정적분을 생각할 수 있도록 해 준다. 즉 함수 $f(z)$ 에 대한 경로-독립적인 적분을 생각 할 수 있다면 이 적분 함수의 미분이 $f(z)$ 라는 것이다.
 
-</br>
-
-### 코시부등식과 리우빌 정리
+### 코시부등식과 리우빌 정리 {#sec-CF_cauchy_inequality_and_liouville_theorem}
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
@@ -948,7 +922,7 @@ $$
 이 성립한다.
 
 :::
-</div></br>
+</div>
 
 ::: {.proof}
 
@@ -968,8 +942,6 @@ $$
 
 :::
 
-</br>
-
 우리는 이로부터 아주 중요한 결과를 얻을 수 있다.
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
@@ -982,15 +954,13 @@ $f(z)$ 가 유계이며 전해석함수이면 $f(z)$ 는 상수함수이다.
 
 
 :::
-</div></br>
+</div>
 
 ::: {.proof}
 
 $f(z)$ 가 유계, 즉 $z\in \mathbb{C}$ 에 대해 $|f(z)|\le M$ 인 $M>0$ 이 존재한다 하자. $n\ge 1$ 이고 아주 큰 $r$ 에 대해 $|a_n| \le Mr^{-n}$ 이어야 하므로 $a_n=0$ 이다. 즉 $f(z) = a_0$ 인 상수함수이다. $\square$
 
 :::
-
-</br>
 
 @thm-CF_liouville 로부터 $f(z)$ 가 상수함수가 아니라면 $f(z)$ 가 유계가 아니거나 전해석 함수가 아니어야 한다. 우리는 이로부터 놀라운 증명을 할 수 있다.
 
@@ -1003,17 +973,16 @@ $f(z)$ 가 유계, 즉 $z\in \mathbb{C}$ 에 대해 $|f(z)|\le M$ 인 $M>0$ 이 
 $n$ 차 다항식 $p_n(z)= \sum_{k=0}^n a_k z^k$ 는 $n$ 개의 근을 갖는다.
 
 :::
-</div></br>
+</div>
 
-::: {.solution}
+::: {.proof}
 
 $n$ 차 다항식이므로 $a_n \ne 0$ 이다. $p_n(z)$ 의 근이 없다고 하자. $1/p_n(z)$ 는 유계인 전해석함수이며 따라서 리우빌의 정리에 따라 상수함수인데 이는 가정에 모순된다. 따라서 $p_n(z)$ 는 근을 가지며 이를 $z_1$ 이라고 하자. $p_{n-1}(z) = p_n(z)/(z-1)$ 역시 다항식이며 앞의 논리를 그대로 사용 할 수 있다. 이를 $n$ 번 계속 할 수 있으며 이는 $p_n(z)$ 가 $n$ 개의 해를 갖는다는 의미이다. $\square$
 
 :::
 
-</br>
 
-### 연습문제
+### 연습문제 {.unnumbered}
 
 *명시적으로 달리 언급하지 않는다면 여기서의 닫힌 contour 는 반시계방향의 경로이다.*
 
@@ -1031,15 +1000,15 @@ $$
 
 :::
 
+</div>
+
 ::: {.solution}
 
 @exm-CF_integration_of_zn_in_circular_contour 에 따라 $m-n-1 = -1$ 일 경우, 즉 $m=n$ 인 경우를 제외하면 $0$ 이며 $m=n$ 일 경우 우변이 $1$ 이다. 
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_2}
 
@@ -1048,6 +1017,8 @@ $$
 $C$ 가 $|z-1|=1$ 인 원 일 때 $\displaystyle \oint_C \dfrac{dz}{z^2-1}\,dz$ 를 계산하라.
 
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1061,9 +1032,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_3}
 
@@ -1077,6 +1046,8 @@ $$
 
 :::
 
+</div>
+
 ::: {.solution}
 
 $f(z)$ 를 $C$ 안에서 $z_0$ 를 중심으로 테일러 전개하면 
@@ -1089,9 +1060,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_4}
 
@@ -1107,6 +1076,8 @@ $$
 
 :::
 
+</div>
+
 ::: {.solution}
 
 $n=0$ 일 경우가 코시 적분 공식이다. $n$ 에 대해 성립함을 가정하자.
@@ -1119,10 +1090,7 @@ $$
 
 :::
 
-</div></br>
-
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_5}
 
@@ -1132,6 +1100,8 @@ $$
 
 ($b$) 생략.
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1151,6 +1121,8 @@ $$ {#eq-CF_gauss_mean_value_theorem}
 
 :::
 
+</div>
+
 ::: {.proof}
 
 $z_0$ 를 중심으로 반경 $r$ 인 원의 경로는 $z=z_0+re^{i\theta}$ 로 표현 할 수 있다. $dz=ire^{i\theta}\,d\theta$ 이므로 코시 적분 공식을 사용하면
@@ -1162,7 +1134,8 @@ $$
 이다. $\square$
 
 :::
-</div></br>
+
+</br>
 
 
 ($a$)  소위 최대 절대값 원리(Maximum modulus principle)의 제한된 버젼이다. 
@@ -1177,6 +1150,8 @@ $$
 
 :::
 
+</div>
+
 ::: {.proof}
 
 $|f(z)|$ 를 최대로 하는 $z_0$ 가 $C$ 의 내부에 존재한다고 가정하자. 그렇다면 $z_0$ 를 중심으로 $C$ 내부에 위치하는 원이 존재하며 이 원의 반지름을 $r$ 이라고 하자. $z_0$ 에서 $|f(z)|$ 가 최대값이며 상수함수가 아니므로 $|f(z_0+re^{i\theta})| < |f(z_0)|$ 이어야 한다. 가우스의 평균값 정리의 @eq-CF_gauss_mean_value_theorem 에서
@@ -1189,14 +1164,13 @@ $$
 
 :::
 
-</div></br>
+</br>
 
 $w(z) = 1/f(z)$ 라고 하면 $w(z)$ 도 $|w(z)| \ge 1/M$ 이며 $f(z)\ne 0$ 이므로 $w(z)$ 도 해석적이다. 따라서 최대절대값 원리에 따라 $w(z)$ 를 최대로 하는 $z_0$ 는 $C$ 상에 존재한다. 즉 $f(z)=1/w(z)$ 를 최소로 하는 $z_0$ 역시 $C$ 상에 존재한다.
 
-
 :::
 
-</div></br>
+</br>
 
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
@@ -1207,6 +1181,8 @@ $w(z) = 1/f(z)$ 라고 하면 $w(z)$ 도 $|w(z)| \ge 1/M$ 이며 $f(z)\ne 0$ 이
 $z=0$ 를 중심으로 한 변의 길이가 $a>1$ 인 정사각형으로 이루어진 contour $C$ 에 대해 $\displaystyle \oint_C \dfrac{e^{iz}}{z^3}\, dz$ 를 계산하라.
 
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1220,9 +1196,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_7}
 
@@ -1231,6 +1205,8 @@ $$
 $z=a$ 를 포함하는 원에 대한 contour $C$ 에서 $\displaystyle \oint_C \dfrac{\sin^2z - z^2}{(z-a)^3}\, dz$ 를 구하라.
 
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1242,9 +1218,7 @@ $$
 
 :::
   
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_8}
 
@@ -1254,6 +1228,8 @@ $$
 
 :::
 
+</div>
+
 ::: {.solution}
 
 $$
@@ -1262,9 +1238,7 @@ $$
 
 :::
   
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_4_9}
 
@@ -1272,6 +1246,8 @@ $$
 
 단위원 contour $C$ 에 대해 $\displaystyle \oint_C \dfrac{f(z)}{z(2z+1)^2}\, dz$ 를 구하라.
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1286,15 +1262,18 @@ $$
 
 :::
   
-</div></br>
+</br>
 
 ## 로랑 급수
 
 ### 테일러 전개 {#sec-CF_tayler_expansion}
 
+::: {.column-margin}
 ![테일러 전개를 위한 원형 도메인](figures/fig-complex_taylor_expansion.png){#fig-CF_tayler_expansion width=350}
 
-$f(z)$ 를 $z_0$ 를 중심으로 테일러 전개하고자 한다. $z_1$ 이 $z_0$ 에서 가장 가까운 특이점이라고 하자. 즉 $f(z)$ 는 $z_0$ 주위에서 해석적이다. $z_0$ 를 중심으로 반지름이 $z_1$ 까지의 거리보다 짧도록 원형 contour $C$ 를 잡을 수 있으며 $C$ 내부에서 $f$ 는 해석적이다. $z$ 가 $C$ 내부의 점일 때 코시 적분 공식(@eq-CF_cauchy_integral_formula)  으로부터
+:::
+
+$f(z)$ 를 $z_0$ 를 중심으로 테일러 전개하고자 한다. $z_1$ 이 $z_0$ 에서 가장 가까운 특이점이라고 하자. 즉 $f(z)$ 는 $z_0$ 주위에서 해석적이다. $z_0$ 를 중심으로 반지름이 $z_1$ 까지의 거리보다 짧도록 원형 contour $C$ 를 잡을 수 있으며(@fig-CF_tayler_expansion) $C$ 내부에서 $f$ 는 해석적이다. $z$ 가 $C$ 내부의 점일 때 코시 적분 공식(@eq-CF_cauchy_integral_formula)  으로부터
 
 $$
 \begin{aligned}
@@ -1329,12 +1308,12 @@ $$ {#eq-CF_tayler_expansion4}
 
 를 얻는다. 우리는 앞서 $z_0$ 로 부터 가장 가까운 특이점을 $z_1$ 이라고 할 때 적분 contour 를 $z_0$ 를 중심으로 $|z_0-z|< |z_0-z_1|$ 인 원으로 잡았다. 이때문에 @eq-CF_tayler_expansion4 테일러 전개의 수렴 반경은 $|z_0-z_1|$ 이다. 
 
-</br>
-
 ### 로랑 급수 {#sec-CF_laurent_series}
 
+::: {.column-margin}
 ![로랑 급수를 위한 영역](figures/fig-complex_laurant_expansion.png){#fig-CF_laurant_expansion width=350}
 
+:::
 
 많은 경우 $z_0$ 를 중심으로 내경 $r$, 외경 $R$ 인 두 원의 사이에서 해석적인 함수를 생각해야 한다(@fig-CF_laurant_expansion). 이 영역은 다중 연결 영역이며 가상의 아주 얇은 벽을 만들어 단순연결 영역으로 간주할 수 있으며 단순연결영역에 대해서는 코시 적분 정리(@thm-CF_cauthy_integral_theorem) 를 사용 할 수 있다. 이제 @fig-CF_laurant_expansion 에서와 같이 원형 경로 $C_1$ 과 $C_2$ 를 잡고 각각의 반지름을 각각 $r_1,\,r_2$ 라고 하자. Contour line 위아래의 얇은 직선 경로는 서로 상쇄하므로 다음이 성립한다.
 
@@ -1403,9 +1382,9 @@ $$
 
 :::
 
-</div></br>
+</div>
 
-### 연습문제
+### 연습문제 {.unnumbered}
 
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
@@ -1416,6 +1395,8 @@ $$
 $\ln (1+z)$ 의 테일러 전개를 구하라.
 
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1428,9 +1409,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_5_2}
 
@@ -1444,8 +1423,9 @@ $$
 
 이 전개는 $|z|<1$ 의 경우에만 수렴한다. 왜인가?
 
-
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1460,9 +1440,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_5_3}
 
@@ -1470,6 +1448,8 @@ $$
 
 $f(z)$ 가 단위원 과 그 내부에서 해석적이라고 하자. 또한 $|z|\le 1$ 에서 $|f(z)|<1$ 이며 $f(0)=0$ 이라고 하자. 모든 $|z|\le 1$ 에 대해 $|f(z)|< |z|$ 임을 보여라.
 :::
+
+</div>
 
 ::: {.solution}
 
@@ -1483,9 +1463,7 @@ $$
 
 :::
 
-</div></br>
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_5_4}
 
@@ -1494,15 +1472,15 @@ $$
 $f$ 는 real function of complex variable 함수이다. 즉 $f^\ast(x) =f(x)$ 이다. 또한 $f(z)$ 의 원점에 대한 로랑 전개 $f(z) = \sum a_n z^n$ 에서 어떤 자연수 $N$ 에 대해 $n<-N$ 이면 $a_n = 0$ 이라고 하자. 이 때 모든 계수 $a_n$ 이 실수임을 보여라. 
 :::
 
+</div>
+
 ::: {.solution}
 
 $f(z) = a_{-N}z^{-N} + a_{-N+1} z^{-N+1} + \cdots$ 에 대해 $g(z) = z^{N}f(z)$ 을 생각하자. $g(z)$ 는 해석적이며 $g^\ast(z) = (z^{N}f(z))^\ast = z^N f^\ast(z) = z^N f(z) = g(z)$ 이다. $0 = g(x) - g^\ast(x) = \sum_{k=0}^\infty (a_{-N+k} - \overline{a_{-N+k}})x^k$ 이므로 $a_n$ 은 실수이다. 
 
 :::
-</div></br>
 
-
-<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-Arfken7_11_5_5}
 
@@ -1518,10 +1496,12 @@ $$
 
 :::
 
+</div>
+
 ::: {.solution}
 
 $f(z) (z-z_0)^{N} = \sum_{k=0}^\infty a_{-N+k} (z-z_0)^k =  \sum_{k=0}^\infty b_{-N+k} (z-z_0)^k$ 는 해석적이므로 $a_n=b_n$ 이다.
 
 :::
 
-</div></br>
+</br>

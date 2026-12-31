@@ -62,6 +62,10 @@ book:
       chapters :
       - src/integral_transform/fourier_seires.qmd
 
+
+    - part : 팁과 트릭
+      chapters :
+      - src/tricks/tricks01.qmd
 bibliography: references.bib
 
 format:

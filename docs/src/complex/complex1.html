@@ -401,6 +401,23 @@ window.Quarto = {
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">팁과 트릭</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../src/tricks/tricks01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Tip &amp; Tricks</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -423,7 +440,7 @@ window.Quarto = {
   <li><a href="#sec-CF_analytic_function_and_laplace_equation" id="toc-sec-CF_analytic_function_and_laplace_equation" class="nav-link" data-scroll-target="#sec-CF_analytic_function_and_laplace_equation"><span class="header-section-number">18.2.3</span> 해석함수와 라플라스 방정식</a></li>
   <li><a href="#sec-CF_derivative_of_analytic_function" id="toc-sec-CF_derivative_of_analytic_function" class="nav-link" data-scroll-target="#sec-CF_derivative_of_analytic_function"><span class="header-section-number">18.2.4</span> 해석함수의 미분</a></li>
   <li><a href="#sec-CF_point_at_infinity" id="toc-sec-CF_point_at_infinity" class="nav-link" data-scroll-target="#sec-CF_point_at_infinity"><span class="header-section-number">18.2.5</span> 무한원점</a></li>
-  <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제"><span class="header-section-number">18.2.6</span> 연습문제</a></li>
+  <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul></li>
   <li><a href="#코시의-적분-정리" id="toc-코시의-적분-정리" class="nav-link" data-scroll-target="#코시의-적분-정리"><span class="header-section-number">18.3</span> 코시의 적분 정리</a>
   <ul class="collapse">
@@ -436,14 +453,14 @@ window.Quarto = {
   <li><a href="#sec-CF_derivatives_of_Cauchy_integral" id="toc-sec-CF_derivatives_of_Cauchy_integral" class="nav-link" data-scroll-target="#sec-CF_derivatives_of_Cauchy_integral"><span class="header-section-number">18.5</span> 미분</a>
   <ul class="collapse">
   <li><a href="#sec-CF_Morera_theorem" id="toc-sec-CF_Morera_theorem" class="nav-link" data-scroll-target="#sec-CF_Morera_theorem"><span class="header-section-number">18.5.1</span> 모레라의 정리</a></li>
-  <li><a href="#코시부등식과-리우빌-정리" id="toc-코시부등식과-리우빌-정리" class="nav-link" data-scroll-target="#코시부등식과-리우빌-정리"><span class="header-section-number">18.5.2</span> 코시부등식과 리우빌 정리</a></li>
-  <li><a href="#연습문제-1" id="toc-연습문제-1" class="nav-link" data-scroll-target="#연습문제-1"><span class="header-section-number">18.5.3</span> 연습문제</a></li>
+  <li><a href="#sec-CF_cauchy_inequality_and_liouville_theorem" id="toc-sec-CF_cauchy_inequality_and_liouville_theorem" class="nav-link" data-scroll-target="#sec-CF_cauchy_inequality_and_liouville_theorem"><span class="header-section-number">18.5.2</span> 코시부등식과 리우빌 정리</a></li>
+  <li><a href="#연습문제-1" id="toc-연습문제-1" class="nav-link" data-scroll-target="#연습문제-1">연습문제</a></li>
   </ul></li>
   <li><a href="#로랑-급수" id="toc-로랑-급수" class="nav-link" data-scroll-target="#로랑-급수"><span class="header-section-number">18.6</span> 로랑 급수</a>
   <ul class="collapse">
   <li><a href="#sec-CF_tayler_expansion" id="toc-sec-CF_tayler_expansion" class="nav-link" data-scroll-target="#sec-CF_tayler_expansion"><span class="header-section-number">18.6.1</span> 테일러 전개</a></li>
   <li><a href="#sec-CF_laurent_series" id="toc-sec-CF_laurent_series" class="nav-link" data-scroll-target="#sec-CF_laurent_series"><span class="header-section-number">18.6.2</span> 로랑 급수</a></li>
-  <li><a href="#연습문제-2" id="toc-연습문제-2" class="nav-link" data-scroll-target="#연습문제-2"><span class="header-section-number">18.6.3</span> 연습문제</a></li>
+  <li><a href="#연습문제-2" id="toc-연습문제-2" class="nav-link" data-scroll-target="#연습문제-2">연습문제</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -469,19 +486,21 @@ window.Quarto = {
 <p><br></p>
 <section id="복소변수와-복소함수" class="level2" data-number="18.1">
 <h2 data-number="18.1" class="anchored" data-anchor-id="복소변수와-복소함수"><span class="header-section-number">18.1</span> 복소변수와 복소함수</h2>
-<div class="callout callout-style-simple callout-note no-icon">
-<div class="callout-body d-flex">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-body-container">
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>복소수와 복소함수에서 사용하는 다양한 개념들</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <div id="def-CF_complex_start" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 18.1 (복소수와 복소함수에서 사용하는 다양한 개념들)</strong></span> <span class="math inline">\(x,\,y\in\mathbb{R}\)</span> 에 대해 복소수 <span class="math inline">\(z=x+iy\)</span> 를 생각 할 수 있다. 이 때 <span class="math inline">\(z\)</span> 에 대한 <strong>conjugate</strong> 를 <span class="math inline">\(z^\ast\)</span> 라고 표기하며 <span class="math inline">\(z^\ast :=x-iy\)</span> 로 정의된다. 복소수 <span class="math inline">\(z\)</span> 를 <span class="math inline">\(r,\, \theta\in \mathbb{R}\)</span> 에 대해 극좌표계에서 <span class="math inline">\(z=re^{i\theta}\)</span> 로 표현 할 수 있으며 <span class="math inline">\(r\)</span> 을 <strong>modulus</strong> 라고 하고 <span class="math inline">\(\theta\)</span> 를 <strong>argument</strong> 혹은 <strong>phase</strong> 라고 한다.</p>
+<p><span class="theorem-title"><strong>정의 18.1</strong></span> <span class="math inline">\(x,\,y\in\mathbb{R}\)</span> 에 대해 복소수 <span class="math inline">\(z=x+iy\)</span> 를 생각 할 수 있다. 이 때 <span class="math inline">\(z\)</span> 에 대한 <strong>conjugate</strong> 를 <span class="math inline">\(z^\ast\)</span> 라고 표기하며 <span class="math inline">\(z^\ast :=x-iy\)</span> 로 정의된다. 복소수 <span class="math inline">\(z\)</span> 를 <span class="math inline">\(r,\, \theta\in \mathbb{R}\)</span> 에 대해 극좌표계에서 <span class="math inline">\(z=re^{i\theta}\)</span> 로 표현 할 수 있으며 <span class="math inline">\(r\)</span> 을 <strong>modulus</strong> 라고 하고 <span class="math inline">\(\theta\)</span> 를 <strong>argument</strong> 혹은 <strong>phase</strong> 라고 한다.</p>
 </div>
 </div>
 </div>
-</div>
-<p><br></p>
 <section id="sec-CF_complex_function" class="level3" data-number="18.1.1">
 <h3 data-number="18.1.1" class="anchored" data-anchor-id="sec-CF_complex_function"><span class="header-section-number">18.1.1</span> 복소 함수</h3>
 <p>어떤 함수 <span class="math inline">\(f\)</span> 가 실수에서 급수로 표현된다고 하자. <span class="math inline">\(f(x)= \sum_{j=0}^\infty c_j x^j\)</span> 이고 <span class="math inline">\(x\)</span> 의 수렴반경이 <span class="math inline">\(R\)</span> 이라고 하면 <span class="math inline">\(|z|&lt;R\)</span> 인 복소수 <span class="math inline">\(z\)</span> 에 대해 <span class="math inline">\(f(z)=\sum_{j=0}^\infty c_j z^j\)</span> 라고 정의 할 수 있다. 예를 들어 <span class="math inline">\(\exp (x)\)</span> 는 모든 <span class="math inline">\(x\in \mathbb{R}\)</span> 에 대해 수렴하므로 모든 <span class="math inline">\(z\in \mathbb{C}\)</span> 에 대해</p>
@@ -493,7 +512,6 @@ window.Quarto = {
 f(z) = u(z) + iv(z) \qquad \text{or}\qquad f(x,\,y) = u(x,\,y) + i v(x,\,y)
 \]</span></p>
 <p>이 때 <span class="math inline">\(u,\, v\)</span> 는 <span class="math inline">\(\mathbb{C}\mapsto \mathbb{R}\)</span> 함수이다.</p>
-<p><br></p>
 </section>
 <section id="sec-CF_exponential_and_log" class="level3" data-number="18.1.2">
 <h3 data-number="18.1.2" class="anchored" data-anchor-id="sec-CF_exponential_and_log"><span class="header-section-number">18.1.2</span> 복소수의 지수와 로그</h3>
@@ -518,19 +536,22 @@ z^n = (x+iy)^n = r^n e^{in\theta}
 <h2 data-number="18.2" class="anchored" data-anchor-id="코시-리만-조건-과-해석-함수"><span class="header-section-number">18.2</span> 코시-리만 조건 과 해석 함수</h2>
 <section id="sec-CF_cauchy_riemann_condition" class="level3" data-number="18.2.1">
 <h3 data-number="18.2.1" class="anchored" data-anchor-id="sec-CF_cauchy_riemann_condition"><span class="header-section-number">18.2.1</span> 코시-리만 조건</h3>
-<div class="callout callout-style-simple callout-note no-icon">
-<div class="callout-body d-flex">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-body-container">
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>복소함수의 미분</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <div id="def-CF_differentiability_of_complex_valued_function" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 18.2 (복소함수의 미분)</strong></span> <span class="math inline">\(f:Z\subset \mathbb{C}\to \mathbb{C}\)</span> 에 대해 <span class="math inline">\(z\in Z\)</span> 로 접근하는 경로와 상관 없이 아래의 극한이 존재한다면 <span class="math inline">\(f\)</span> 는 <span class="math inline">\(z\)</span> 에서 미분가능하다고 한다.</p>
+<p><span class="theorem-title"><strong>정의 18.2</strong></span> <span class="math inline">\(f:Z\subset \mathbb{C}\to \mathbb{C}\)</span> 에 대해 <span class="math inline">\(z\in Z\)</span> 로 접근하는 경로와 상관 없이 아래의 극한이 존재한다면 <span class="math inline">\(f\)</span> 는 <span class="math inline">\(z\)</span> 에서 미분가능하다고 한다.</p>
 <p><span class="math display">\[
 \lim_{\delta z \to 0} \dfrac{f(z+\delta z)-f(z)}{\delta z}
 \]</span></p>
 <p>이 때 위 극한값을 <span class="math inline">\(f'(z)\)</span> 라고 표기한다.</p>
-</div>
 </div>
 </div>
 </div>
@@ -575,23 +596,24 @@ z^n = (x+iy)^n = r^n e^{in\theta}
 \dfrac{d f}{d z} = \dfrac{\partial u}{\partial x} + i \dfrac{\partial v}{\partial x} = \dfrac{\partial v}{\partial y} - i\dfrac{\partial u}{\partial y}
 \tag{18.3}\]</span></span></p>
 <p>이다. <a href="#eq-CF_derivative_of_complex_function" class="quarto-xref">식&nbsp;<span>18.3</span></a> 은 <span class="math inline">\(\delta x\)</span> 와 <span class="math inline">\(\delta y\)</span> 의 상대적인 값에 무관하며 따라서 경로에 무관하다. 즉 <span class="math inline">\(f\)</span> 에 대한 <span class="math inline">\(z\)</span> 에서의 미분값이 존재한다.</p>
-<p><br></p>
 </section>
 <section id="sec-CF_analytic_function" class="level3" data-number="18.2.2">
 <h3 data-number="18.2.2" class="anchored" data-anchor-id="sec-CF_analytic_function"><span class="header-section-number">18.2.2</span> 해석 함수</h3>
-<div class="callout callout-style-simple callout-note no-icon">
-<div class="callout-body d-flex">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-body-container">
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>해석 함수, 전해석 함수, 특이점</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <div id="def-CF_analytic_function" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 18.3 (해석 함수, 전해석 함수, 특이점)</strong></span> 복소평면의 어떤 열린 부분집합 <span class="math inline">\(U \subset \mathbb{C}\)</span> 에서 정의된 함수 <span class="math inline">\(f:U \to \mathbb{C}\)</span> 가 각각의 <span class="math inline">\(z\in U\)</span> 에서 미분가능하며, 다가 함수(multivalued function) 가 아닐 때 이 함수를 <strong>해석 함수(analytic function)</strong> 라고 한다. <span class="math inline">\(U=\mathbb{C}\)</span> 일 때 이 함수를 <strong>전해석 함수(entire function)</strong> 이라고 한다. <span class="math inline">\(z_0\in Z\)</span> 에서 도함수가 존재하지 않을 경우 이 <span class="math inline">\(z_0\)</span> 를 <strong>특이점 (singular point)</strong> 라고 한다.</p>
+<p><span class="theorem-title"><strong>정의 18.3</strong></span> 복소평면의 어떤 열린 부분집합 <span class="math inline">\(U \subset \mathbb{C}\)</span> 에서 정의된 함수 <span class="math inline">\(f:U \to \mathbb{C}\)</span> 가 각각의 <span class="math inline">\(z\in U\)</span> 에서 미분가능하며, 다가 함수(multivalued function) 가 아닐 때 이 함수를 <strong>해석 함수(analytic function)</strong> 라고 한다. <span class="math inline">\(U=\mathbb{C}\)</span> 일 때 이 함수를 <strong>전해석 함수(entire function)</strong> 이라고 한다. <span class="math inline">\(z_0\in Z\)</span> 에서 도함수가 존재하지 않을 경우 이 <span class="math inline">\(z_0\)</span> 를 <strong>특이점 (singular point)</strong> 라고 한다.</p>
 </div>
 </div>
 </div>
-</div>
-<p><br></p>
 <p>실함수와 구별되는 복소함수의 가장 큰 특징을 나열하고자 한다. 여기에 대한 증명은 복소해석학의 다양한 교과서를 참고하라.</p>
 <br>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
@@ -624,7 +646,6 @@ z^n = (x+iy)^n = r^n e^{in\theta}
 <p>이므로 <span class="math inline">\(f(z)\)</span> 는 해석 함수가 아니다.</p>
 </div>
 </div>
-<p><br></p>
 </section>
 <section id="sec-CF_analytic_function_and_laplace_equation" class="level3" data-number="18.2.3">
 <h3 data-number="18.2.3" class="anchored" data-anchor-id="sec-CF_analytic_function_and_laplace_equation"><span class="header-section-number">18.2.3</span> 해석함수와 라플라스 방정식</h3>
@@ -655,7 +676,6 @@ z^n = (x+iy)^n = r^n e^{in\theta}
 <p>이다. 즉 <span class="math inline">\(x_0,\,y_0\)</span> 에서의 <span class="math inline">\(u(x,\,y) = u(x_0,\,y_0)\)</span> 와 <span class="math inline">\(v(x,\,y) = v(x_0,\,y_0)\)</span> 의 두 곡선은 항상 직교한다.</p>
 </div>
 </div>
-<p><br></p>
 </section>
 <section id="sec-CF_derivative_of_analytic_function" class="level3" data-number="18.2.4">
 <h3 data-number="18.2.4" class="anchored" data-anchor-id="sec-CF_derivative_of_analytic_function"><span class="header-section-number">18.2.4</span> 해석함수의 미분</h3>
@@ -698,15 +718,13 @@ f'(z) = \dfrac{df}{dz} = \dfrac{\partial f}{\partial x}
 <p>이다. 주의해야 할 것은 <span class="math inline">\(\ln z\)</span> 는 다가함수(multivalued function) 이므로 함수의 영역을 제한해야 해석함수가 된다. 여기에 대해서는 이후 다루기로 한다.</p>
 </div>
 </div>
-<p><br></p>
 </section>
 <section id="sec-CF_point_at_infinity" class="level3" data-number="18.2.5">
 <h3 data-number="18.2.5" class="anchored" data-anchor-id="sec-CF_point_at_infinity"><span class="header-section-number">18.2.5</span> 무한원점</h3>
 <p>복소수를 다룰 때 무한대는 하나의 점으로 다루게 되며 이 점을 무한원점이라고 한다. 무한원점의 근방(neighborhood) 를 다룰 때는 <span class="math inline">\(w=1/z\)</span> 로 변환시킨 후 <span class="math inline">\(w = 0\)</span> 근방을 다룬다. 이렇게 되면 큰 양의 실수 <span class="math inline">\(R\)</span> 에 대해 <span class="math inline">\(z=-R\)</span> 을 다룰 때 <span class="math inline">\(w=1/z\)</span> 근처의 미분을 다루게 되면 <span class="math inline">\(z=R\)</span> 이 모두 <span class="math inline">\(w=1/z\)</span> 근처에 있기 때문에 영향을 끼치게 된다. 이외의 특이한 사항에 대해서는 차후 다루기로 한다.</p>
-<p><br></p>
 </section>
-<section id="연습문제" class="level3" data-number="18.2.6">
-<h3 data-number="18.2.6" class="anchored" data-anchor-id="연습문제"><span class="header-section-number">18.2.6</span> 연습문제</h3>
+<section id="연습문제" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제">연습문제</h3>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_2_1" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.1 (Arfken 11.2.1)</strong></span> <span class="math inline">\(f(z) = \text{Re}(z)= x\)</span> 가 해석함수인지 여부를 확인하라.</p>
@@ -840,13 +858,15 @@ f(z) = \dfrac{1}{(x+iy)^n} = \dfrac{(x-iy)^n}{(x^2+y^2)^n}
 </section>
 <section id="코시의-적분-정리" class="level2 page-columns page-full" data-number="18.3">
 <h2 data-number="18.3" class="anchored" data-anchor-id="코시의-적분-정리"><span class="header-section-number">18.3</span> 코시의 적분 정리</h2>
-<section id="sec-CF_contour_integral" class="level3" data-number="18.3.1">
+<section id="sec-CF_contour_integral" class="level3 page-columns page-full" data-number="18.3.1">
 <h3 data-number="18.3.1" class="anchored" data-anchor-id="sec-CF_contour_integral"><span class="header-section-number">18.3.1</span> Contour 적분</h3>
-<p>복소평면에서 특정 경로에 대해 적분할 때 이 경로를 <strong>contour</strong> 라고 한다. 보통 countour 는 <span class="math inline">\(C\)</span> 로 표기한다. 경로의 시작점과 끝점을 각각 <span class="math inline">\(z_0,\,z_n\)</span> 이라고 하고 경로 중간에 점 <span class="math inline">\(z_1,\ldots,\,z_{n-1}\)</span> 을 위치시켰다고 하자(<a href="#fig-CF_contour" class="quarto-xref">그림&nbsp;<span>18.1</span></a>). 이 때 <span class="math inline">\(z_{j}\)</span> 와 <span class="math inline">\(z_{j+1}\)</span> 사이의 어떤 점을 선택하여 <span class="math inline">\(\xi_j\)</span> 라고 하고 다음의 합을 생각한다.</p>
+<p>복소평면에서 특정 경로에 대해 적분할 때 이 경로를 <strong>contour</strong> 라고 한다. 보통 contour 는 <span class="math inline">\(C\)</span> 로 표기한다. 경로의 시작점과 끝점을 각각 <span class="math inline">\(z_0,\,z_n\)</span> 이라고 하고 경로 중간에 점 <span class="math inline">\(z_1,\ldots,\,z_{n-1}\)</span> 을 위치시켰다고 하자(<a href="#fig-CF_contour" class="quarto-xref">그림&nbsp;<span>18.1</span></a>). 이 때 <span class="math inline">\(z_{j}\)</span> 와 <span class="math inline">\(z_{j+1}\)</span> 사이의 어떤 점을 선택하여 <span class="math inline">\(\xi_j\)</span> 라고 하고 다음의 합을 생각한다.</p>
 <p><span id="eq-CF_summation_before_integration"><span class="math display">\[
 S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 \tag{18.8}\]</span></span></p>
 <p>이 때 <span class="math inline">\(n\to \infty\)</span> 극한에서 <span class="math inline">\(|z_{j+1}-z_j|\to 0\)</span> 이며 <span class="math inline">\(S_n \to \int_C f(z)\,dz\)</span> 가 된다.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
 <div id="fig-CF_contour" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-CF_contour-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -857,7 +877,7 @@ S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 </figcaption>
 </figure>
 </div>
-<p>혹은 <span class="math inline">\(z_0 = x_0+iy_0,\, z_n = x_n +iy_n\)</span> 에 대해</p>
+</div></div><p>혹은 <span class="math inline">\(z_0 = x_0+iy_0,\, z_n = x_n +iy_n\)</span> 에 대해</p>
 <p><span class="math display">\[
 \begin{aligned}
 \int_{z_0}^{z_n} f(z)\,dz &amp;= \int_{(x_0,\,y_0)}^{(x_n,\,y_n)} \left[u(x,\,y)+iv(x,\,y)\right] \, (dx+idy) \\
@@ -866,7 +886,6 @@ S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 \]</span></p>
 <p>라고 볼 수도 있다. 위의 식은 복소 경로에서의 복소함수의 적분을 2차원 유클리드 공간에서의 실함수의 적분으로 바꾼다.</p>
 <p>많은 경우 우리는 경로가 닫혀 있는, 즉 <span class="math inline">\(z_0=z_n\)</span> 인 contour 에 대해 다룬다.</p>
-<p><br></p>
 </section>
 <section id="sec-CF_cauthy_integral_theorem" class="level3 page-columns page-full" data-number="18.3.2">
 <h3 data-number="18.3.2" class="anchored" data-anchor-id="sec-CF_cauthy_integral_theorem"><span class="header-section-number">18.3.2</span> 코시 적분 정리</h3>
@@ -879,7 +898,6 @@ S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 \tag{18.9}\]</span></span></p>
 </div>
 </div>
-<p><br></p>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(z=x+iy\)</span> 에 대해 <span class="math inline">\(f(z) = u(x,\,y) +i v(x,\,y)\)</span> 라고 하자. <span class="math inline">\(dz=dx+idy\)</span> 이므로</p>
 <p><span class="math display">\[
@@ -912,12 +930,12 @@ S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 <p>이다. <span class="math inline">\(n\ge 0\)</span> 인 경우 <span class="math inline">\(z^n\)</span> 은 유한한 <span class="math inline">\(z\)</span> 에 대해 해석 함수이므로 코시-정리에 따라 적분이 <span class="math inline">\(0\)</span> 이 되는 것이 당연하다. <span class="math inline">\(n&lt;0\)</span> 인 경우 <span class="math inline">\(z=0\)</span> 에서 특이점이며 따라서 원점을 포함하는 영역에서는 코시 정리를 사용 할 수 없다.</p>
 </div>
 </div>
-<p><br></p>
-<p><br></p>
 </section>
-<section id="sec-CF_multiply_connected_regions" class="level3" data-number="18.3.3">
+<section id="sec-CF_multiply_connected_regions" class="level3 page-columns page-full" data-number="18.3.3">
 <h3 data-number="18.3.3" class="anchored" data-anchor-id="sec-CF_multiply_connected_regions"><span class="header-section-number">18.3.3</span> 다중 연결 영역</h3>
 <p>단일 연결 영역이 아닌 영역을 다중 연결 영역(multiply connected region) 이라고 한다. <a href="#fig-CF_multiply_connected_reigon" class="quarto-xref">그림&nbsp;<span>18.2</span></a> 의 (A) 는 단순연결영역이 아니므로 다중연결영역이다.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
 <div id="fig-CF_multiply_connected_reigon" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-CF_multiply_connected_reigon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -928,7 +946,7 @@ S_n = \sum_{j=0}^{n-1} f(\xi_j) (z_{j+1}-z_j).
 </figcaption>
 </figure>
 </div>
-<p>함수 <span class="math inline">\(f\)</span> 가 하얀 부분(<span class="math inline">\(R\)</span>) 에서 해석함수라고 하자. 코시 정리는 contour <span class="math inline">\(C\)</span> 에 대한 적분에 사용 될 수 없다. 그러나 그림 (B) 의 <span class="math inline">\(C'\)</span> 과 같이 경로를 잡는다면 코시 적분을 수행할 수 있다. (B) 에서와 같이 <span class="math inline">\(R\)</span> 내부에 얇은 틈을 만들어 <span class="math inline">\(R'\)</span> 을 외부의 영역과 연결한다. 그렇다면 새로운 영역에 어떤 폐곡선을 그리더라도 폐곡선의 내부에 영역이 아닌 점을 포함하지 않는다. 즉 틈을 통해 단순연결영역이 된다. 그리고 <span class="math inline">\(ABDEFGA\)</span> 를 연결하는 새로운 경로 <span class="math inline">\(C'\)</span> 을 생각하자. 이 경로는 단순 연결 영역 내의 경로이므로 코시 정리가 성립한다. 또한 <span class="math inline">\(f(z)\)</span> 가 원래의 영역에서 연속이기 때문에 <span class="math inline">\(C'\)</span> 의 부분경로 <span class="math inline">\(AG\)</span> 와 <span class="math inline">\(DE\)</span> 에 대한 적분은 서로 상쇄한다는 것을 알 수 있다. 즉</p>
+</div></div><p>함수 <span class="math inline">\(f\)</span> 가 하얀 부분(<span class="math inline">\(R\)</span>) 에서 해석함수라고 하자. 코시 정리는 contour <span class="math inline">\(C\)</span> 에 대한 적분에 사용 될 수 없다. 그러나 그림 (B) 의 <span class="math inline">\(C'\)</span> 과 같이 경로를 잡는다면 코시 적분을 수행할 수 있다. <a href="#fig-CF_multiply_connected_reigon" class="quarto-xref">그림&nbsp;<span>18.2</span></a> (B) 에서와 같이 <span class="math inline">\(R\)</span> 내부에 얇은 틈을 만들어 <span class="math inline">\(R'\)</span> 을 외부의 영역과 연결한다. 그렇다면 새로운 영역에 어떤 폐곡선을 그리더라도 폐곡선의 내부에 영역이 아닌 점을 포함하지 않는다. 즉 틈을 통해 단순연결영역이 된다. 그리고 <span class="math inline">\(ABDEFGA\)</span> 를 연결하는 새로운 경로 <span class="math inline">\(C'\)</span> 을 생각하자. 이 경로는 단순 연결 영역 내의 경로이므로 코시 정리가 성립한다. 또한 <span class="math inline">\(f(z)\)</span> 가 원래의 영역에서 연속이기 때문에 <span class="math inline">\(C'\)</span> 의 부분경로 <span class="math inline">\(AG\)</span> 와 <span class="math inline">\(DE\)</span> 에 대한 적분은 서로 상쇄한다는 것을 알 수 있다. 즉</p>
 <p><span class="math display">\[
 \int_G^A f(z)\,dz = -\int_D^E f(z)\, dz
 \]</span></p>
@@ -992,7 +1010,7 @@ F(\pi i) &amp;= \int_{\pi(1+i)}^{i \pi} \dfrac{e^{2i\zeta} + e^{-2i\zeta}}{2} \,
 <p><br></p>
 </section>
 </section>
-<section id="sec-CF_cauthy_integral_formular" class="level2" data-number="18.4">
+<section id="sec-CF_cauthy_integral_formular" class="level2 page-columns page-full" data-number="18.4">
 <h2 data-number="18.4" class="anchored" data-anchor-id="sec-CF_cauthy_integral_formular"><span class="header-section-number">18.4</span> 코시 적분 공식</h2>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-CF_cauthy_integral_formula" class="theorem">
@@ -1002,9 +1020,10 @@ F(\pi i) &amp;= \int_{\pi(1+i)}^{i \pi} \dfrac{e^{2i\zeta} + e^{-2i\zeta}}{2} \,
 \tag{18.10}\]</span></span></p>
 </div>
 </div>
-<p><br></p>
-<div class="proof">
+<div class="proof page-columns page-full">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(z_0\)</span> 가 <span class="math inline">\(C\)</span> 의 내부에 있으므로 각각의 <span class="math inline">\(z\in C\)</span> 에 대해 <span class="math inline">\(z\ne z_0\)</span> 이며 따라서 위의 적분은 잘 정의된다. <span class="math inline">\(f(z)\)</span> 가 해석적이라도 <span class="math inline">\(z-z_0\)</span> 로 인해 <span class="math inline">\(f(z)/(z-z_0)\)</span> 는 <span class="math inline">\(z=z_0\)</span> 에서 해석적이 아니다. 아래 <a href="#fig-CF_contour_z0" class="quarto-xref">그림&nbsp;<span>18.3</span></a> 와 같이 <span class="math inline">\(C\)</span> 내부에 <span class="math inline">\(z_0\)</span> 주위의 반경 <span class="math inline">\(r\)</span> 의 반시계방향으로 회전하는 원형 경로 <span class="math inline">\(C'\)</span> 을 생각하자.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
 <div id="fig-CF_contour_z0" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-CF_contour_z0-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1015,7 +1034,7 @@ F(\pi i) &amp;= \int_{\pi(1+i)}^{i \pi} \dfrac{e^{2i\zeta} + e^{-2i\zeta}}{2} \,
 </figcaption>
 </figure>
 </div>
-<p>우리느 <span class="math inline">\(C\)</span> 경로로의 적분과 <span class="math inline">\(C'\)</span> 경로로의 적분값이 같다는 것을 안다. <span class="math inline">\(C'\)</span> 경로에 대해 적분하고자 한다. <span class="math inline">\(z=z_0 +re^{i\theta}\)</span> 이며 <span class="math inline">\(dz=ire^{i\theta}\,d\theta\)</span> 이므로</p>
+</div></div><p>우리느 <span class="math inline">\(C\)</span> 경로로의 적분과 <span class="math inline">\(C'\)</span> 경로로의 적분값이 같다는 것을 안다. <span class="math inline">\(C'\)</span> 경로에 대해 적분하고자 한다. <span class="math inline">\(z=z_0 +re^{i\theta}\)</span> 이며 <span class="math inline">\(dz=ire^{i\theta}\,d\theta\)</span> 이므로</p>
 <p><span class="math display">\[
 \oint_{C'} \dfrac{f(z)}{z-z_0}\,dz = \int_{0}^{2\pi} \dfrac{f(re^{i\theta})}{re^{i\theta}} ire^{i\theta}\,d\theta = i\int_0^{2\pi} f(re^{i\theta})\, d\theta
 \]</span></p>
@@ -1066,7 +1085,6 @@ I = \dfrac{2\pi i}{3!} \left[\dfrac{d^3}{dz^3} \sin z^2\right]_{z=a} = - \dfrac{
 \]</span></p>
 </div>
 </div>
-<p><br></p>
 <section id="sec-CF_Morera_theorem" class="level3" data-number="18.5.1">
 <h3 data-number="18.5.1" class="anchored" data-anchor-id="sec-CF_Morera_theorem"><span class="header-section-number">18.5.1</span> 모레라의 정리</h3>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
@@ -1074,7 +1092,6 @@ I = \dfrac{2\pi i}{3!} \left[\dfrac{d^3}{dz^3} \sin z^2\right]_{z=a} = - \dfrac{
 <p><span class="theorem-title"><strong>정리 18.3 (모레라의 정리)</strong></span> <span class="math inline">\(f(z)\)</span> 가 단순 연결 영역 <span class="math inline">\(R\)</span> 에서 연속이며 <span class="math inline">\(R\)</span> 에서의 모든 닫힌 contour <span class="math inline">\(C\)</span> 에서 <span class="math inline">\(\oint_C f(z)\,dz=0\)</span> 이면 <span class="math inline">\(f(z)\)</span> 는 <span class="math inline">\(R\)</span> 에서 해석적이다.</p>
 </div>
 </div>
-<p><br></p>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(z_0 \in R\)</span> 을 하나 선택하자. 조건에 의해 <span class="math inline">\(F:R \to \mathbb{C}\)</span> 인 <span class="math inline">\(F(z)\)</span> 를 다음과 같이 정의 할 수 있다.</p>
 <p><span id="eq-CF_morera_0"><span class="math display">\[
@@ -1106,13 +1123,11 @@ f(z_1) = F'(z_1)
 \tag{18.16}\]</span></span></p>
 <p>이다. 즉 <span class="math inline">\(F\)</span> 가 <span class="math inline">\(R\)</span> 에서 해석적이므로 <span class="math inline">\(F'(z) = f(z)\)</span> 역시 <span class="math inline">\(R\)</span> 에서 해석적이다. <span class="math inline">\(\square\)</span></p>
 </div>
-<p><br></p>
 <p>모레라의 정리는 다중 연결 영역까지 확장되지 않는다는 것에 유의해야 한다. 단순 연결 영역이 아닐 경우 <a href="#eq-CF_morera_1" class="quarto-xref">식&nbsp;<span>18.14</span></a> 가 경로에 무관하게 정의된다는 보장이 없기 때문이다. 종합적으로 보면 다중 연결 영역에서 해석적인 함수는 모든 <span class="math inline">\(n\)</span>-계 도함수가 존재하지만 그 적분이 경로-독립적으로 존재한다는 보장이 없다. 이 문제는 이후 다시 다루기로 한다.</p>
 <p>어쨌든 모레라의 정리는 우리에게 복소함수에 대한 부정적분을 생각할 수 있도록 해 준다. 즉 함수 <span class="math inline">\(f(z)\)</span> 에 대한 경로-독립적인 적분을 생각 할 수 있다면 이 적분 함수의 미분이 <span class="math inline">\(f(z)\)</span> 라는 것이다.</p>
-<p><br></p>
 </section>
-<section id="코시부등식과-리우빌-정리" class="level3" data-number="18.5.2">
-<h3 data-number="18.5.2" class="anchored" data-anchor-id="코시부등식과-리우빌-정리"><span class="header-section-number">18.5.2</span> 코시부등식과 리우빌 정리</h3>
+<section id="sec-CF_cauchy_inequality_and_liouville_theorem" class="level3" data-number="18.5.2">
+<h3 data-number="18.5.2" class="anchored" data-anchor-id="sec-CF_cauchy_inequality_and_liouville_theorem"><span class="header-section-number">18.5.2</span> 코시부등식과 리우빌 정리</h3>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="prp-CF_cauchy_inequality" class="theorem proposition">
 <p><span class="theorem-title"><strong>명제 18.3 (코시 부등식)</strong></span> <span class="math inline">\(f(z) = \sum a_n z^n\)</span> 이 해석적이며 반경 <span class="math inline">\(r\)</span> 인 원에서 <span class="math inline">\(|f(z)|\le M\)</span> 이면</p>
@@ -1122,7 +1137,6 @@ f(z_1) = F'(z_1)
 <p>이 성립한다.</p>
 </div>
 </div>
-<p><br></p>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span>코시 적분 공식을 이용하면</p>
 <p><span id="eq-CF_cauchy_inequality"><span class="math display">\[
@@ -1134,32 +1148,27 @@ a_n = \dfrac{1}{2\pi} \oint_{|z|=r} \dfrac{f(z)}{z^{n+1}}\, dz
 \]</span></p>
 <p>이다. 즉 <a href="#eq-CF_cauchy_inequality" class="quarto-xref">식&nbsp;<span>18.17</span></a> 이 성립한다. <span class="math inline">\(\square\)</span></p>
 </div>
-<p><br></p>
 <p>우리는 이로부터 아주 중요한 결과를 얻을 수 있다.</p>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-CF_liouville" class="theorem">
 <p><span class="theorem-title"><strong>정리 18.4 (리우빌 정리)</strong></span> <span class="math inline">\(f(z)\)</span> 가 유계이며 전해석함수이면 <span class="math inline">\(f(z)\)</span> 는 상수함수이다.</p>
 </div>
 </div>
-<p><br></p>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(f(z)\)</span> 가 유계, 즉 <span class="math inline">\(z\in \mathbb{C}\)</span> 에 대해 <span class="math inline">\(|f(z)|\le M\)</span> 인 <span class="math inline">\(M&gt;0\)</span> 이 존재한다 하자. <span class="math inline">\(n\ge 1\)</span> 이고 아주 큰 <span class="math inline">\(r\)</span> 에 대해 <span class="math inline">\(|a_n| \le Mr^{-n}\)</span> 이어야 하므로 <span class="math inline">\(a_n=0\)</span> 이다. 즉 <span class="math inline">\(f(z) = a_0\)</span> 인 상수함수이다. <span class="math inline">\(\square\)</span></p>
 </div>
-<p><br></p>
 <p><a href="#thm-CF_liouville" class="quarto-xref">정리&nbsp;<span>18.4</span></a> 로부터 <span class="math inline">\(f(z)\)</span> 가 상수함수가 아니라면 <span class="math inline">\(f(z)\)</span> 가 유계가 아니거나 전해석 함수가 아니어야 한다. 우리는 이로부터 놀라운 증명을 할 수 있다.</p>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-CF_fundamental_theorem_of_algebra" class="theorem">
 <p><span class="theorem-title"><strong>정리 18.5 (대수학의 기본정리)</strong></span> <span class="math inline">\(n\)</span> 차 다항식 <span class="math inline">\(p_n(z)= \sum_{k=0}^n a_k z^k\)</span> 는 <span class="math inline">\(n\)</span> 개의 근을 갖는다.</p>
 </div>
 </div>
-<p><br></p>
-<div class="proof solution">
-<p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(n\)</span> 차 다항식이므로 <span class="math inline">\(a_n \ne 0\)</span> 이다. <span class="math inline">\(p_n(z)\)</span> 의 근이 없다고 하자. <span class="math inline">\(1/p_n(z)\)</span> 는 유계인 전해석함수이며 따라서 리우빌의 정리에 따라 상수함수인데 이는 가정에 모순된다. 따라서 <span class="math inline">\(p_n(z)\)</span> 는 근을 가지며 이를 <span class="math inline">\(z_1\)</span> 이라고 하자. <span class="math inline">\(p_{n-1}(z) = p_n(z)/(z-1)\)</span> 역시 다항식이며 앞의 논리를 그대로 사용 할 수 있다. 이를 <span class="math inline">\(n\)</span> 번 계속 할 수 있으며 이는 <span class="math inline">\(p_n(z)\)</span> 가 <span class="math inline">\(n\)</span> 개의 해를 갖는다는 의미이다. <span class="math inline">\(\square\)</span></p>
+<div class="proof">
+<p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(n\)</span> 차 다항식이므로 <span class="math inline">\(a_n \ne 0\)</span> 이다. <span class="math inline">\(p_n(z)\)</span> 의 근이 없다고 하자. <span class="math inline">\(1/p_n(z)\)</span> 는 유계인 전해석함수이며 따라서 리우빌의 정리에 따라 상수함수인데 이는 가정에 모순된다. 따라서 <span class="math inline">\(p_n(z)\)</span> 는 근을 가지며 이를 <span class="math inline">\(z_1\)</span> 이라고 하자. <span class="math inline">\(p_{n-1}(z) = p_n(z)/(z-1)\)</span> 역시 다항식이며 앞의 논리를 그대로 사용 할 수 있다. 이를 <span class="math inline">\(n\)</span> 번 계속 할 수 있으며 이는 <span class="math inline">\(p_n(z)\)</span> 가 <span class="math inline">\(n\)</span> 개의 해를 갖는다는 의미이다. <span class="math inline">\(\square\)</span></p>
 </div>
-<p><br></p>
 </section>
-<section id="연습문제-1" class="level3" data-number="18.5.3">
-<h3 data-number="18.5.3" class="anchored" data-anchor-id="연습문제-1"><span class="header-section-number">18.5.3</span> 연습문제</h3>
+<section id="연습문제-1" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-1">연습문제</h3>
 <p><em>명시적으로 달리 언급하지 않는다면 여기서의 닫힌 contour 는 반시계방향의 경로이다.</em></p>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_1" class="theorem exercise">
@@ -1168,14 +1177,15 @@ a_n = \dfrac{1}{2\pi} \oint_{|z|=r} \dfrac{f(z)}{z^{n+1}}\, dz
 \dfrac{1}{2\pi i} \oint z^{m-n-1}\, dz = \delta_{mn}
 \]</span></p>
 </div>
+</div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><a href="#exm-CF_integration_of_zn_in_circular_contour" class="quarto-xref">예제&nbsp;<span>18.6</span></a> 에 따라 <span class="math inline">\(m-n-1 = -1\)</span> 일 경우, 즉 <span class="math inline">\(m=n\)</span> 인 경우를 제외하면 <span class="math inline">\(0\)</span> 이며 <span class="math inline">\(m=n\)</span> 일 경우 우변이 <span class="math inline">\(1\)</span> 이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_2" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.10 (Arfken 11.4.2)</strong></span> <span class="math inline">\(C\)</span> 가 <span class="math inline">\(|z-1|=1\)</span> 인 원 일 때 <span class="math inline">\(\displaystyle \oint_C \dfrac{dz}{z^2-1}\,dz\)</span> 를 계산하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(\dfrac{1}{z^2-1}= \dfrac{1}{2}\left(\dfrac{1}{z-1}- \dfrac{1}{z+1}\right)\)</span> 이며 <span class="math inline">\(\dfrac{1}{z+1}\)</span> 은 <span class="math inline">\(C\)</span> 를 포함하는 어떤 영역에서 해석적이므로 적분하면 <span class="math inline">\(0\)</span> 이 된다. <span class="math inline">\(z=1+e^{i\theta}\)</span> 라고 놓으면 <span class="math inline">\(dz = ie^{i\theta}\)</span> 이며,</p>
@@ -1184,14 +1194,14 @@ a_n = \dfrac{1}{2\pi} \oint_{|z|=r} \dfrac{f(z)}{z^{n+1}}\, dz
 \]</span></p>
 <p>이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_3" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.11 (Arfken 11.4.3)</strong></span> <span class="math inline">\(f(z)\)</span> 가 닫히 countour <span class="math inline">\(C\)</span> 안에서 해석적이며 <span class="math inline">\(z_i\)</span> 가 <span class="math inline">\(C\)</span> 의 내부에 있다고 할 때 다음이 성립한다는 것을 보여라.</p>
 <p><span class="math display">\[
 \oint_C \dfrac{f'(z)}{z-z_0}\, dz = \oint_{C}\dfrac{f(z)}{(z-z_0)^2}\, dz.
 \]</span></p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(z)\)</span> 를 <span class="math inline">\(C\)</span> 안에서 <span class="math inline">\(z_0\)</span> 를 중심으로 테일러 전개하면</p>
@@ -1200,8 +1210,7 @@ f(z) = \sum_{j=0^\infty} a_j (z-z_0)^j
 \]</span></p>
 <p>이며 따라서 위의 적분값은 좌우변 모두 <span class="math inline">\(2\pi i a_2\)</span> 이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_4" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.12 (Arfken 11.4.4)</strong></span> <span class="math inline">\(f(z)\)</span> 가 닫힌 countour <span class="math inline">\(C\)</span> 내부에서 해석적이라고 하자. Induction 을 이용하여</p>
@@ -1210,6 +1219,7 @@ f^{(n)} (z_0) = \dfrac{n!}{2\pi i} \oint_C \dfrac{f(z)}{(z-z_0)^{n+1}}\,dz
 \]</span></p>
 <p>임을 보여라.</p>
 </div>
+</div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(n=0\)</span> 일 경우가 코시 적분 공식이다. <span class="math inline">\(n\)</span> 에 대해 성립함을 가정하자.</p>
 <p><span class="math display">\[
@@ -1217,12 +1227,12 @@ f^{(n+1)}(z_0) = \dfrac{d}{dz_0}f^{(n)}(z_0) = \dfrac{(n+1)!}{2\pi i} \oint \dfr
 \]</span></p>
 <p>이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_5" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.13 (Arfken 11.4.5)</strong></span> (<span class="math inline">\(a\)</span>) <span class="math inline">\(f(z)\)</span> 가 닫힌 contour <span class="math inline">\(C\)</span> 내에서 해석적이며 <span class="math inline">\(C\)</span> 에서 연속이다. <span class="math inline">\(C\)</span> 내부에서 <span class="math inline">\(f(z)\ne 0\)</span> 이며 <span class="math inline">\(C\)</span> 에서 <span class="math inline">\(|f(z)|\le M\)</span> 이라면 <span class="math inline">\(C\)</span> 내부에서 <span class="math inline">\(|f(z)|\le M\)</span> 임을 보여라.</p>
 <p>(<span class="math inline">\(b\)</span>) 생략.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span>아래의 가우스 평균값 정리를 사용한다.</p>
@@ -1233,6 +1243,7 @@ f^{(n+1)}(z_0) = \dfrac{d}{dz_0}f^{(n)}(z_0) = \dfrac{(n+1)!}{2\pi i} \oint \dfr
 f(z_0) = \dfrac{1}{2\pi } \int_0^{2\pi} f(z_0+re^{i\theta}) d\theta
 \tag{18.18}\]</span></span></p>
 </div>
+</div>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(z_0\)</span> 를 중심으로 반경 <span class="math inline">\(r\)</span> 인 원의 경로는 <span class="math inline">\(z=z_0+re^{i\theta}\)</span> 로 표현 할 수 있다. <span class="math inline">\(dz=ire^{i\theta}\,d\theta\)</span> 이므로 코시 적분 공식을 사용하면</p>
 <p><span class="math display">\[
@@ -1240,12 +1251,12 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 \]</span></p>
 <p>이다. <span class="math inline">\(\square\)</span></p>
 </div>
-</div>
 <p><br></p>
 <p>(<span class="math inline">\(a\)</span>) 소위 최대 절대값 원리(Maximum modulus principle)의 제한된 버젼이다.</p>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-CF_maximum_modulus_theorem" class="theorem">
 <p><span class="theorem-title"><strong>정리 18.7 (최대 절대값 원리)</strong></span> 함수 <span class="math inline">\(f(z)\)</span> 가 단순 폐경로 <span class="math inline">\(C\)</span> 상에서 연속이고 내부에서 해석적이며, 어떤 점에서도 상수함수가 아니라고 하자. <span class="math inline">\(C\)</span> 와 <span class="math inline">\(C\)</span> 내부에서의 <span class="math inline">\(|f(z)|\)</span> 의 최대값은 <span class="math inline">\(C\)</span> 상에 존재한다.</p>
+</div>
 </div>
 <div class="proof">
 <p><span class="proof-title"><em>(증명)</em>. </span><span class="math inline">\(|f(z)|\)</span> 를 최대로 하는 <span class="math inline">\(z_0\)</span> 가 <span class="math inline">\(C\)</span> 의 내부에 존재한다고 가정하자. 그렇다면 <span class="math inline">\(z_0\)</span> 를 중심으로 <span class="math inline">\(C\)</span> 내부에 위치하는 원이 존재하며 이 원의 반지름을 <span class="math inline">\(r\)</span> 이라고 하자. <span class="math inline">\(z_0\)</span> 에서 <span class="math inline">\(|f(z)|\)</span> 가 최대값이며 상수함수가 아니므로 <span class="math inline">\(|f(z_0+re^{i\theta})| &lt; |f(z_0)|\)</span> 이어야 한다. 가우스의 평균값 정리의 <a href="#eq-CF_gauss_mean_value_theorem" class="quarto-xref">식&nbsp;<span>18.18</span></a> 에서</p>
@@ -1254,15 +1265,14 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 \]</span></p>
 <p>이므로 모순된다. 따라서 <span class="math inline">\(|f(z)|\)</span> 의 최대값은 <span class="math inline">\(C\)</span> 상에 위치한다. <span class="math inline">\(\square\)</span></p>
 </div>
-</div>
 <p><br></p>
 <p><span class="math inline">\(w(z) = 1/f(z)\)</span> 라고 하면 <span class="math inline">\(w(z)\)</span> 도 <span class="math inline">\(|w(z)| \ge 1/M\)</span> 이며 <span class="math inline">\(f(z)\ne 0\)</span> 이므로 <span class="math inline">\(w(z)\)</span> 도 해석적이다. 따라서 최대절대값 원리에 따라 <span class="math inline">\(w(z)\)</span> 를 최대로 하는 <span class="math inline">\(z_0\)</span> 는 <span class="math inline">\(C\)</span> 상에 존재한다. 즉 <span class="math inline">\(f(z)=1/w(z)\)</span> 를 최소로 하는 <span class="math inline">\(z_0\)</span> 역시 <span class="math inline">\(C\)</span> 상에 존재한다.</p>
-</div>
 </div>
 <p><br></p>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_6" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.14 (Arfken 11.4.6)</strong></span> <span class="math inline">\(z=0\)</span> 를 중심으로 한 변의 길이가 <span class="math inline">\(a&gt;1\)</span> 인 정사각형으로 이루어진 contour <span class="math inline">\(C\)</span> 에 대해 <span class="math inline">\(\displaystyle \oint_C \dfrac{e^{iz}}{z^3}\, dz\)</span> 를 계산하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(e^{iz}\)</span> 는 해석적이므로 <a href="#eq-CF_derivative_of_cauchy_integral" class="quarto-xref">식&nbsp;<span>18.12</span></a> 을 이용하면</p>
@@ -1271,11 +1281,11 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 \]</span></p>
 <p>이므로 적분값은 <span class="math inline">\(-i\pi\)</span> 이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_7" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.15 (Arfken 11.4.7)</strong></span> <span class="math inline">\(z=a\)</span> 를 포함하는 원에 대한 contour <span class="math inline">\(C\)</span> 에서 <span class="math inline">\(\displaystyle \oint_C \dfrac{\sin^2z - z^2}{(z-a)^3}\, dz\)</span> 를 구하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math display">\[
@@ -1283,22 +1293,22 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 \]</span></p>
 <p>이므로 적분값은 <span class="math inline">\(2 \pi i (\cos 2a -1)\)</span> 이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_8" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.16 (Arfken 11.4.8)</strong></span> 단위원 contour <span class="math inline">\(C\)</span> 에서 <span class="math inline">\(\displaystyle \oint_C \dfrac{dz}{z(2z+1)}\)</span> 을 구하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math display">\[
 \oint_C \dfrac{dz}{z(2z+1)} = \dfrac{1}{2}\oint_C \dfrac{dz}{z} - \dfrac{1}{2}\oint_C \dfrac{dz}{z+1/2} = 0
 \]</span></p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_4_9" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.17 (Arfken 11.4.9)</strong></span> 단위원 contour <span class="math inline">\(C\)</span> 에 대해 <span class="math inline">\(\displaystyle \oint_C \dfrac{f(z)}{z(2z+1)^2}\, dz\)</span> 를 구하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(z)\)</span> 가 단위원을 포함하는 어떤 영역에서 해석적이라고 하자.</p>
@@ -1309,14 +1319,15 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 \end{aligned}
 \]</span></p>
 </div>
-</div>
 <p><br></p>
 </section>
 </section>
-<section id="로랑-급수" class="level2" data-number="18.6">
+<section id="로랑-급수" class="level2 page-columns page-full" data-number="18.6">
 <h2 data-number="18.6" class="anchored" data-anchor-id="로랑-급수"><span class="header-section-number">18.6</span> 로랑 급수</h2>
-<section id="sec-CF_tayler_expansion" class="level3" data-number="18.6.1">
+<section id="sec-CF_tayler_expansion" class="level3 page-columns page-full" data-number="18.6.1">
 <h3 data-number="18.6.1" class="anchored" data-anchor-id="sec-CF_tayler_expansion"><span class="header-section-number">18.6.1</span> 테일러 전개</h3>
+
+<div class="no-row-height column-margin column-container"><div class="">
 <div id="fig-CF_tayler_expansion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-CF_tayler_expansion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1327,7 +1338,7 @@ f(z_0)= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z-z_0}\, dz = \dfrac{1}{2\pi i} \
 </figcaption>
 </figure>
 </div>
-<p><span class="math inline">\(f(z)\)</span> 를 <span class="math inline">\(z_0\)</span> 를 중심으로 테일러 전개하고자 한다. <span class="math inline">\(z_1\)</span> 이 <span class="math inline">\(z_0\)</span> 에서 가장 가까운 특이점이라고 하자. 즉 <span class="math inline">\(f(z)\)</span> 는 <span class="math inline">\(z_0\)</span> 주위에서 해석적이다. <span class="math inline">\(z_0\)</span> 를 중심으로 반지름이 <span class="math inline">\(z_1\)</span> 까지의 거리보다 짧도록 원형 contour <span class="math inline">\(C\)</span> 를 잡을 수 있으며 <span class="math inline">\(C\)</span> 내부에서 <span class="math inline">\(f\)</span> 는 해석적이다. <span class="math inline">\(z\)</span> 가 <span class="math inline">\(C\)</span> 내부의 점일 때 코시 적분 공식(<a href="#eq-CF_cauchy_integral_formula" class="quarto-xref">식&nbsp;<span>18.10</span></a>) 으로부터</p>
+</div></div><p><span class="math inline">\(f(z)\)</span> 를 <span class="math inline">\(z_0\)</span> 를 중심으로 테일러 전개하고자 한다. <span class="math inline">\(z_1\)</span> 이 <span class="math inline">\(z_0\)</span> 에서 가장 가까운 특이점이라고 하자. 즉 <span class="math inline">\(f(z)\)</span> 는 <span class="math inline">\(z_0\)</span> 주위에서 해석적이다. <span class="math inline">\(z_0\)</span> 를 중심으로 반지름이 <span class="math inline">\(z_1\)</span> 까지의 거리보다 짧도록 원형 contour <span class="math inline">\(C\)</span> 를 잡을 수 있으며(<a href="#fig-CF_tayler_expansion" class="quarto-xref">그림&nbsp;<span>18.4</span></a>) <span class="math inline">\(C\)</span> 내부에서 <span class="math inline">\(f\)</span> 는 해석적이다. <span class="math inline">\(z\)</span> 가 <span class="math inline">\(C\)</span> 내부의 점일 때 코시 적분 공식(<a href="#eq-CF_cauchy_integral_formula" class="quarto-xref">식&nbsp;<span>18.10</span></a>) 으로부터</p>
 <p><span id="eq-CF_taylor_expansion1"><span class="math display">\[
 \begin{aligned}
 f(z) &amp;= \dfrac{1}{2\pi i} \oint_C \dfrac{f(z')}{z'-z}\, dz' = \dfrac{1}{2\pi i} \oint_C \dfrac{f(z')}{(z'-z_0) - (z-z_0)}\, dz' \\[0.3em]
@@ -1351,10 +1362,11 @@ f(z) = \dfrac{1}{2\pi i} \sum_{k=0}^\infty (z-z_0)^k \oint_C \dfrac{f(z')}{(z'-z
 f(z) = \sum_{k=0}^\infty \dfrac{f^{(k)}(z_0)}{k!} (z-z_0)^k
 \tag{18.23}\]</span></span></p>
 <p>를 얻는다. 우리는 앞서 <span class="math inline">\(z_0\)</span> 로 부터 가장 가까운 특이점을 <span class="math inline">\(z_1\)</span> 이라고 할 때 적분 contour 를 <span class="math inline">\(z_0\)</span> 를 중심으로 <span class="math inline">\(|z_0-z|&lt; |z_0-z_1|\)</span> 인 원으로 잡았다. 이때문에 <a href="#eq-CF_tayler_expansion4" class="quarto-xref">식&nbsp;<span>18.23</span></a> 테일러 전개의 수렴 반경은 <span class="math inline">\(|z_0-z_1|\)</span> 이다.</p>
-<p><br></p>
 </section>
-<section id="sec-CF_laurent_series" class="level3" data-number="18.6.2">
+<section id="sec-CF_laurent_series" class="level3 page-columns page-full" data-number="18.6.2">
 <h3 data-number="18.6.2" class="anchored" data-anchor-id="sec-CF_laurent_series"><span class="header-section-number">18.6.2</span> 로랑 급수</h3>
+
+<div class="no-row-height column-margin column-container"><div class="">
 <div id="fig-CF_laurant_expansion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-CF_laurant_expansion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1365,7 +1377,7 @@ f(z) = \sum_{k=0}^\infty \dfrac{f^{(k)}(z_0)}{k!} (z-z_0)^k
 </figcaption>
 </figure>
 </div>
-<p>많은 경우 <span class="math inline">\(z_0\)</span> 를 중심으로 내경 <span class="math inline">\(r\)</span>, 외경 <span class="math inline">\(R\)</span> 인 두 원의 사이에서 해석적인 함수를 생각해야 한다(<a href="#fig-CF_laurant_expansion" class="quarto-xref">그림&nbsp;<span>18.5</span></a>). 이 영역은 다중 연결 영역이며 가상의 아주 얇은 벽을 만들어 단순연결 영역으로 간주할 수 있으며 단순연결영역에 대해서는 코시 적분 정리(<a href="#thm-CF_cauthy_integral_theorem" class="quarto-xref">정리&nbsp;<span>18.1</span></a>) 를 사용 할 수 있다. 이제 <a href="#fig-CF_laurant_expansion" class="quarto-xref">그림&nbsp;<span>18.5</span></a> 에서와 같이 원형 경로 <span class="math inline">\(C_1\)</span> 과 <span class="math inline">\(C_2\)</span> 를 잡고 각각의 반지름을 각각 <span class="math inline">\(r_1,\,r_2\)</span> 라고 하자. Contour line 위아래의 얇은 직선 경로는 서로 상쇄하므로 다음이 성립한다.</p>
+</div></div><p>많은 경우 <span class="math inline">\(z_0\)</span> 를 중심으로 내경 <span class="math inline">\(r\)</span>, 외경 <span class="math inline">\(R\)</span> 인 두 원의 사이에서 해석적인 함수를 생각해야 한다(<a href="#fig-CF_laurant_expansion" class="quarto-xref">그림&nbsp;<span>18.5</span></a>). 이 영역은 다중 연결 영역이며 가상의 아주 얇은 벽을 만들어 단순연결 영역으로 간주할 수 있으며 단순연결영역에 대해서는 코시 적분 정리(<a href="#thm-CF_cauthy_integral_theorem" class="quarto-xref">정리&nbsp;<span>18.1</span></a>) 를 사용 할 수 있다. 이제 <a href="#fig-CF_laurant_expansion" class="quarto-xref">그림&nbsp;<span>18.5</span></a> 에서와 같이 원형 경로 <span class="math inline">\(C_1\)</span> 과 <span class="math inline">\(C_2\)</span> 를 잡고 각각의 반지름을 각각 <span class="math inline">\(r_1,\,r_2\)</span> 라고 하자. Contour line 위아래의 얇은 직선 경로는 서로 상쇄하므로 다음이 성립한다.</p>
 <p><span id="eq-CF_laurant_expansion_1"><span class="math display">\[
 f(z) = \dfrac{1}{2\pi i} \oint_{C_1}\dfrac{f(z')\,dz'}{z'-z} - \dfrac{1}{2\pi i} \oint_{C_2} \dfrac{f(z')\, dz'}{z'-z}
 \tag{18.24}\]</span></span></p>
@@ -1413,13 +1425,13 @@ a_k = \left\{\begin{array}{ll} -1, \qquad &amp;k\ge -1,\\ 0, &amp;\text{otherwis
 <p>이고 로랑 전개의 결과는 앞부분의 급수(<a href="#eq-exm_CF_laurant_expansion_1" class="quarto-xref">식&nbsp;<span>18.27</span></a>) 와 일치한다.</p>
 </div>
 </div>
-<p><br></p>
 </section>
-<section id="연습문제-2" class="level3" data-number="18.6.3">
-<h3 data-number="18.6.3" class="anchored" data-anchor-id="연습문제-2"><span class="header-section-number">18.6.3</span> 연습문제</h3>
+<section id="연습문제-2" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="연습문제-2">연습문제</h3>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_5_1" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.18 (Arfken 11.5.1)</strong></span> <span class="math inline">\(\ln (1+z)\)</span> 의 테일러 전개를 구하라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(k\ge 0\)</span> 에 대해 <span class="math inline">\(f^{(k)}(z) = \dfrac{(-1)^{k-1} (k-1)!}{(1+z)^k}\)</span> 이므로 <span class="math inline">\(f^{(k)}(0)= (-1)^{k-1}(k-1)!\)</span> 이다. 따라서</p>
@@ -1427,8 +1439,7 @@ a_k = \left\{\begin{array}{ll} -1, \qquad &amp;k\ge -1,\\ 0, &amp;\text{otherwis
 f(z) = \sum_{k=0}^{\infty} \dfrac{f^{(k)}(0)}{k!}z^k = \sum_{k=0}^\infty \dfrac{(-1)^{k-1}}{k}z^k.
 \]</span></p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_5_2" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.19 (Arfken 11.5.2)</strong></span> 실수 <span class="math inline">\(m\)</span> 에 대한 아래의 이항전개를 유도하라.</p>
@@ -1437,6 +1448,7 @@ f(z) = \sum_{k=0}^{\infty} \dfrac{f^{(k)}(0)}{k!}z^k = \sum_{k=0}^\infty \dfrac{
 \]</span></p>
 <p>이 전개는 <span class="math inline">\(|z|&lt;1\)</span> 의 경우에만 수렴한다. 왜인가?</p>
 </div>
+</div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span>테일러 전개를 이용한다. <span class="math inline">\(f(z) = (1+z)^m\)</span> 이라고 하면 induction 을 통해 다음을 보일 수 있다.</p>
 <p><span class="math display">\[
@@ -1444,11 +1456,11 @@ f^{(k)}(0)=\dfrac{m(m-1)\cdots (m-k+1)}{k!}
 \]</span></p>
 <p>이를 이용하면 위의 식이 성립함을 보일 수 있다. <span class="math inline">\(m&lt;0\)</span> 일 때 <span class="math inline">\(z=-1\)</span> 이 <span class="math inline">\(z=0\)</span> 에서 가장 가까운 singular point 이며 따라서 <span class="math inline">\(|z|=1\)</span> 이 수렴반경이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_5_3" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.20 (Arfken 11.5.3 (슈바르츠 정리))</strong></span> <span class="math inline">\(f(z)\)</span> 가 단위원 과 그 내부에서 해석적이라고 하자. 또한 <span class="math inline">\(|z|\le 1\)</span> 에서 <span class="math inline">\(|f(z)|&lt;1\)</span> 이며 <span class="math inline">\(f(0)=0\)</span> 이라고 하자. 모든 <span class="math inline">\(|z|\le 1\)</span> 에 대해 <span class="math inline">\(|f(z)|&lt; |z|\)</span> 임을 보여라.</p>
+</div>
 </div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(z) = \sum_{k=1}^\infty a_k z^k\)</span> 이므로 <span class="math inline">\(g(z) = f(z)/z\)</span> 역시 단위원과 그 내부에서 해석적이다. 앞서 최대 절대값 원리(<a href="#thm-CF_maximum_modulus_theorem" class="quarto-xref">정리&nbsp;<span>18.7</span></a>) 에서 보았듯이 최대값은 단위원에서 존재하며 단위원에서</p>
@@ -1457,17 +1469,16 @@ f^{(k)}(0)=\dfrac{m(m-1)\cdots (m-k+1)}{k!}
 \]</span></p>
 <p>이므로 <span class="math inline">\(|f(z)|/|z|&lt;1\)</span> 이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_5_4" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.21 (Arfken 11.5.4)</strong></span> <span class="math inline">\(f\)</span> 는 real function of complex variable 함수이다. 즉 <span class="math inline">\(f^\ast(x) =f(x)\)</span> 이다. 또한 <span class="math inline">\(f(z)\)</span> 의 원점에 대한 로랑 전개 <span class="math inline">\(f(z) = \sum a_n z^n\)</span> 에서 어떤 자연수 <span class="math inline">\(N\)</span> 에 대해 <span class="math inline">\(n&lt;-N\)</span> 이면 <span class="math inline">\(a_n = 0\)</span> 이라고 하자. 이 때 모든 계수 <span class="math inline">\(a_n\)</span> 이 실수임을 보여라.</p>
 </div>
+</div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(z) = a_{-N}z^{-N} + a_{-N+1} z^{-N+1} + \cdots\)</span> 에 대해 <span class="math inline">\(g(z) = z^{N}f(z)\)</span> 을 생각하자. <span class="math inline">\(g(z)\)</span> 는 해석적이며 <span class="math inline">\(g^\ast(z) = (z^{N}f(z))^\ast = z^N f^\ast(z) = z^N f(z) = g(z)\)</span> 이다. <span class="math inline">\(0 = g(x) - g^\ast(x) = \sum_{k=0}^\infty (a_{-N+k} - \overline{a_{-N+k}})x^k\)</span> 이므로 <span class="math inline">\(a_n\)</span> 은 실수이다.</p>
 </div>
-</div>
-<p><br></p>
+<br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-Arfken7_11_5_5" class="theorem exercise">
 <p><span class="theorem-title"><strong>연습문제 18.22 (Arfken 11.5.5)</strong></span> 주어진 점에 대한 로랑급수가 유일함을 보여라. 즉</p>
@@ -1476,9 +1487,9 @@ f(z) = \sum_{k=-N}^\infty a_k (z-z_0)^k = \sum_{k=-N}^\infty b_k (z-z_0)^k
 \]</span></p>
 <p>일 때 모든 <span class="math inline">\(k\)</span> 에 대해 <span class="math inline">\(a_k = b_k\)</span> 임을 보여라.</p>
 </div>
+</div>
 <div class="proof solution">
 <p><span class="proof-title"><em>(해답)</em>. </span><span class="math inline">\(f(z) (z-z_0)^{N} = \sum_{k=0}^\infty a_{-N+k} (z-z_0)^k =  \sum_{k=0}^\infty b_{-N+k} (z-z_0)^k\)</span> 는 해석적이므로 <span class="math inline">\(a_n=b_n\)</span> 이다.</p>
-</div>
 </div>
 <p><br></p>
 

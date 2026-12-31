@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
+<link href="../../src/tricks/tricks01.html" rel="next">
 <link href="../../src/special_functions/legendre.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -400,6 +401,23 @@ window.Quarto = {
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">팁과 트릭</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="토글 섹션">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../src/tricks/tricks01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Tip &amp; Tricks</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -528,7 +546,7 @@ f(x) = \left\{ \begin{array}{ll}x,&amp; 0 \le x \le \pi, \\ x-2\pi, \quad &amp; 
 \tag{23.6}\]</span></span></p>
 <p><a href="#eq-FourierSeries_first_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.2</span></a> 과 <a href="#eq-FourierSeries_second_coefficients_of_fourier_series" class="quarto-xref">식&nbsp;<span>23.3</span></a> 를 이용하여 푸리에 전개를 수행하면</p>
 <p><span id="eq-FourierSeries_fourier_sawtooth_wave"><span class="math display">\[
-f(x) = 2\left[\sin x - \dfrac{\sin 2x}{2} + \dfrac{\sin 3x}{3} - +\cdots + (-1)^n \dfrac{\sin nx}{n} + \cdots \right]
+f(x) = 2\left[\sin x - \dfrac{\sin 2x}{2} + \dfrac{\sin 3x}{3} - +\cdots + (-1)^{n+1} \dfrac{\sin nx}{n} + \cdots \right]
 \tag{23.7}\]</span></span></p>
 <p>이며, 유한한 항에 대한 합을 그래프로 그리면 <a href="#fig-FourierSeries_fourier_sawtooth_wave" class="quarto-xref">그림&nbsp;<span>23.2</span></a> 와 같다.</p>
 <ol type="1">
@@ -969,6 +987,68 @@ f(x) \approx \dfrac{32}{\pi^3} \sin \pi x + \dfrac{32}{27\pi^3} \sin 3nx + \cdot
 \end{aligned}
 \]</span></p>
 </div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_12" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.12 (Arfken 19.1.12)</strong></span> <span class="math inline">\(f(x)=x,\, -\pi&lt;x&lt;\pi\)</span> 의 푸리에 급수를 적분하면 다음을 얻는다는 것을 보여라.</p>
+<p><span class="math display">\[
+\dfrac{\pi^2}{12} = \sum_{n=1}^\infty \dfrac{(-1)^n}{n^2} = 1 - \dfrac{1}{4} + \dfrac{1}{9} - \dfrac{1}{16} + \cdots.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><a href="#exm-FourierSeries_sawtooth_wave" class="quarto-xref">예제&nbsp;<span>23.1</span></a> 의 <a href="#eq-FourierSeries_fourier_sawtooth_wave" class="quarto-xref">식&nbsp;<span>23.7</span></a> 을 <span class="math inline">\((0,\,\pi)\)</span> 구간에서 적분하면 <span class="math inline">\(f(x)=x\)</span> 이므로</p>
+<p><span class="math display">\[
+\begin{aligned}
+\dfrac{\pi^2}{2} &amp;= 2\sum_{k=1}^\infty \int_0^\pi \dfrac{(-1)^{k+1}\sin kx}{k}\,dx = 2\sum_{k=1}^\infty (-1)^{k}\left. \dfrac{\cos kx}{k^2}\right|_{0}^\pi = 2\sum_{k=1}^\infty \dfrac{1}{k^2} - 2\sum_{k}^\infty \dfrac{(-1)^{k+1}}{k^2}
+\end{aligned}
+\]</span></p>
+<p>여기서 <span class="math inline">\(\displaystyle \sum_{k=1}^\infty \dfrac{1}{k^2}  = \dfrac{\pi^2}{6}\)</span> 임을 안다. 이로부터</p>
+<p><span class="math display">\[
+\sum_{k=0}^\infty \dfrac{(-1)^k}{k^2} = \dfrac{\pi^2}{4} - \dfrac{\pi^2}{6} = \dfrac{\pi^2}{12}.
+\]</span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-arfken_19_1_13" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 23.13 (Arfken 19.1.13)</strong></span> (<span class="math inline">\(a\)</span>) <span class="math inline">\(f(x)\)</span> 의 푸리에 급수가 균등 수렴한다고 가정할 때 다음을 보여라.</p>
+<p><span class="math display">\[
+\dfrac{1}{\pi}\int_{-\pi}^\pi \left[f(x)\right]^2\, dx = \dfrac{a_0^2}{2} + \sum_{n=1}^\infty(a_n^2+b_n^2).
+\]</span></p>
+<p>이를 <strong>파르스발 항등식 (Parseval’s identity)</strong> 라고 한다.</p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(\displaystyle x^2 = \dfrac{\pi^2}{3} + 4\sum_{n=1}^\infty \dfrac{(-1)^n \cos nx}{n^2}\)</span>, <span class="math inline">\(-\pi \le x \le \pi\)</span> 와 파르스발 항등식을 이용하여 <span class="math inline">\(\zeta(4)\)</span> 를 닫힌 형태로 구하라.</p>
+<p>(<span class="math inline">\(c\)</span>) 균등수렴 조건은 필요 없다. 파르스발 항등식을 사각파에 적용하여 다음이 성립함을 보여라.</p>
+<p><span class="math display">\[
+f(x) = \left\{\begin{array}{rr} -1, &amp; -\pi &lt; x &lt; 0, \\ 1, &amp; 0 &lt; x &lt; \pi.\end{array}\right. = \dfrac{4}{\pi} \sum_{n=1}^\infty \dfrac{\sin (2n-1)x}{2n-1}.
+\]</span></p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><span class="math display">\[
+\begin{aligned}
+\int_{-\pi}^\pi \left[f(x)\right]^2\, dx &amp;=\int_{-\pi}^\pi \left[\dfrac{a_0}{2} + \sum_{n=1}^\infty (a_n \cos nx + b_n \sin nx) \right]^2\, dx  \\[0.3em]
+&amp;= \int_{-\pi}^\pi \left(\dfrac{a_0^2}{4}\right)\,dx + a_0 \cancelto{0}{\sum_{n=1}^\infty \int_{-\pi}^\pi (a_n\cos nx + b_n \sin nx)\, dx} \\[0.3em]
+&amp;\qquad + \sum_{m, n=1}^\infty a_na_m \underbrace{\int_{-\pi}^\pi \cos mx \cos nx\,dx}_{= \pi \delta_{mn}} \\[0.3em]
+&amp;\qquad +\sum_{m, n=1}^\infty a_nb_m \cancelto{0}{\int_{-\pi}^\pi \cos mx \sin nx\,dx} \\[0.3em]
+&amp;\qquad + \sum_{m, n=1}^\infty b_nb_m \underbrace{\int_{-\pi}^\pi \sin mx \sin nx\,dx}_{\large = \delta_{mn}} \\[0.3em]
+&amp;= \dfrac{\pi^2 a_0^2}{2} + \pi \sum_{n=1}(a_n^2+b_n^2).
+\end{aligned}
+\]</span></p>
+<p>(<span class="math inline">\(b\)</span>) <span class="math inline">\(\displaystyle \dfrac{1}{\pi} \int_{-\pi}^\pi x^4\,dx = \dfrac{2\pi^4}{5}\)</span> 이므로</p>
+<p><span class="math display">\[
+\begin{aligned}
+\dfrac{2\pi^4}{5} &amp;= \dfrac{2\pi^4}{9} + \sum_{n=1}^\infty \dfrac{16}{n^4} =  \dfrac{2\pi^4}{9} + 16\zeta(4).
+\end{aligned}
+\]</span></p>
+<p>이로부터</p>
+<p><span class="math display">\[
+\zeta (4) = \dfrac{\pi^4}{90}.
+\]</span></p>
+<p>(<span class="math inline">\(c\)</span>) <span class="math inline">\(\dfrac{1}{\pi}\displaystyle \int_{-\pi}^\pi (f(x))^2 \, dx = 2\)</span>. 파르스발 항등식으로부터</p>
+<p><span class="math display">\[
+\dfrac{4}{\pi} \sum_{n=1}^\infty \dfrac{\sin (2n-1)x}{2n-1} = \left(\dfrac{16}{\pi^2}\right)\sum_{n=1}^\infty \dfrac{1}{(2n-1)^2}
+\]</span></p>
+</div>
 
 
 </section>
@@ -1382,6 +1462,9 @@ f(x) \approx \dfrac{32}{\pi^3} \sin \pi x + \dfrac{32}{27\pi^3} \sin 3nx + \cdot
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="../../src/tricks/tricks01.html" class="pagination-link" aria-label="Tip &amp; Tricks">
+        <span class="nav-page-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Tip &amp; Tricks</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->
