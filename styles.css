@@ -2,6 +2,13 @@ p {
   text-align: justify
 }
 
+.w400 table, table.w600 {
+  width: 400px;
+  max-width: 100%;      /* 좁은 화면에서는 줄어들게 */
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* 전체 KaTeX 수식 크기 조절 (기본값: 1.21em) */
 .katex {
   font-size: 1.1em;

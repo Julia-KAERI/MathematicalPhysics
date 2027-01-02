@@ -1,0 +1,300 @@
+---
+title: "Tip & Tricks"
+number-sections: true
+number-depth: 3
+crossref:
+  chapters: true
+--- 
+
+## 급수 {#sec-Tips_series}
+
+### 바젤 문제 {#sec-Tips-besel_problem}
+
+<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#thm-Tips_basel_problem}
+
+#### 바젤 문제
+$$
+\sum _{n=1}^{\infty }\frac{1}{n^{2}}=1+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\frac{1}{4^{2}}+\cdots = \dfrac{\pi^2}{6}.
+$$ {#eq-Tips_basel_problem}
+
+:::
+
+</div>
+
+#### **오일러의 증명**
+
+핵심 아이디어는 $\frac{\sin x}{x}$ 를 테일러 급수와 무한 곱(인수분해) 두 가지 방식으로 쓴 뒤 $x^2$ 의 계수를 비교하는 것이다.
+
+**테일러 급수로 표현하기**
+
+$\sin x$ 는 다음과 같다.
+$$
+\sin x=x-\dfrac{x^{3}}{3!}+\dfrac{x^{5}}{5!}-\dfrac{x^{7}}{7!}+\cdots
+$$
+
+$x\ne 0$ 일 때 양변을 x로 나누면
+
+$$
+\dfrac{\sin x}{x}=1-\dfrac{x^{2}}{3!}+\dfrac{x^{4}}{5!}-\dfrac{x^{6}}{7!}+\cdots =1-\dfrac{x^{2}}{6}+\cdots 
+$$
+
+여기서 $x^2$ 의 계수는 $-\frac{1}{6}$. 
+
+**근을 이용한 무한 곱 전개**
+
+[전해석 함수의 곱전개](../complex/complex2.qmd#sec-CF_product_expansion) 를 참고하라. 오일러는 유한 다항식처럼 $\sin x = 0$ 의 근 $x = 0$, $\pm\pi$, $\pm 2\pi$, $\pm 3\pi$, $\dots$ 를 이용해 다음과 같이 인수분해할 수 있다고 보았다.
+
+$$\sin x=Ax\left(1-\frac{x}{\pi }\right)\left(1+\frac{x}{\pi }\right)\left(1-\frac{x}{2\pi }\right)\left(1+\frac{x}{2\pi }\right)\cdots 
+$$
+
+양변을 $x$ 로 나누고 합차 공식을 적용하면, (여기에 )
+
+$$\frac{\sin x}{x}=A\prod _{n=1}^{\infty }\left(1-\frac{x^{2}}{n^{2}\pi ^{2}}\right)=A\left(1-\frac{x^{2}}{\pi ^{2}}\right)\left(1-\frac{x^{2}}{4\pi ^{2}}\right)\left(1-\frac{x^{2}}{9\pi ^{2}}\right)\cdots $$
+
+$x \to 0$ 일 때 $\frac{\sin x}{x} \to 1$ 이므로 상수 $A = 1$ 이다.
+
+**$x^2$ 계수 비교**
+
+무한 곱을 전개했을 때 $x^2$ 항은 각 괄호에서 $-\frac{x^{2}}{n^{2}\pi ^{2}}$를 하나 고르고 나머지는 1을 곱해 얻는다.
+
+$$\frac{\sin x}{x}=1-\frac{1}{\pi ^{2}}\left(\frac{1}{1^{2}}+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\cdots \right)x^{2}+\cdots
+$$
+
+두 식의 x² 계수를 서로 같다고 두면,
+
+$$
+-\frac{1}{\pi ^{2}}\sum _{n=1}^{\infty }\frac{1}{n^{2}}=-\frac{1}{6}
+$$ 
+
+이며, 이로부터 바젤 문제의 정답을 얻는다. $\square$
+
+#### **푸리에 전개를 이용한 증명**
+
+**$f(x) = x^2$ 의 푸리에 급수 구하기**
+
+구간 $[-\pi, \pi]$ 에서 정의된 함수 $f(x) = x^2$ 을 주기 $2\pi$ 인 주기함수로 확장하면 푸리에 급수는 다음과 같다.
+
+$$f(x)=\frac{a_{0}}{2}+\sum _{n=1}^{\infty }\left(a_{n}\cos (nx)+b_{n}\sin (nx)\right)
+$$
+
+$f(x) = x^2$은 우함수이므로 사인 계수 $b_{n}$ 은 모두 $0$ 이 되므로 $a_0$ 과 $a_{n}$ 을 계산한다.
+$$
+\begin{aligned}
+a_{0}&=\frac{1}{\pi }\int _{-\pi }^{\pi }x^{2}\,dx=\frac{2}{\pi }\int _{0}^{\pi }x^{2}\,dx=\frac{2}{\pi }\left[\frac{x^{3}}{3}\right]_{0}^{\pi }=\frac{2\pi ^{2}}{3} \\[0.3em]
+a_{n}&=\frac{1}{\pi }\int _{-\pi }^{\pi }x^{2}\cos (nx)\,dx = \frac{2}{\pi }\int _{0}^{\pi }x^{2}\cos (nx)\,dx\\ 
+&=\frac{2}{\pi }\left(\left[\frac{x^{2}\sin (nx)}{n}\right]_{0}^{\pi }-\frac{2}{n}\int _{0}^{\pi }x\sin (nx)\,dx\right)\\ 
+&=-\frac{4}{n\pi }\left(\left[-\frac{x\cos (nx)}{n}\right]_{0}^{\pi }+\frac{1}{n}\int _{0}^{\pi }\cos (nx)\,dx\right)\\ 
+&=\frac{4\pi \cos (n\pi )}{n^{2}\pi }=\frac{4(-1)^{n}}{n^{2}}.
+\end{aligned}
+$$
+
+따라서 $f(x) = x^2$ 의 푸리에 급수는 다음과 같다.
+
+$$
+x^{2}=\frac{\pi ^{2}}{3}+4\sum _{n=1}^{\infty }\frac{(-1)^{n}}{n^{2}}\cos (nx).
+$${#eq-Tips_basel_fourier_0}
+
+$f(x) = x^2$ 은 구간 $[-\pi, \pi]$ 전체(양 끝점 $x = \pm \pi$ 포함)에서 연속이며 조각마다 매끄러우므로(piecewise smooth), 푸리에 급수는 구간 내 모든 점에서 원래 함숫값으로 수렴한다. @eq-Tips_basel_fourier_0 의 양변에 $x = \pi$ 를 대입한다. $\cos(n\pi) = (-1)^n$ 이므로 $(-1)^n \cos(n\pi) = (-1)^{2n} = 1$ 이 된다.
+
+$$
+\pi ^{2}=\frac{\pi ^{2}}{3}+4\sum _{n=1}^{\infty }\frac{1}{n^{2}}
+$$
+
+이며 이 식을 정리하면 바젤 문제의 결과를 얻는다.
+
+혹은 @eq-Tips_basel_fourier_0 에서 파르시발 항등식을 사용하여 얻을 수 있다.
+
+함수 $f(x) = x$ 의 푸리에 급수 $\displaystyle x = 2 \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n} \sin(nx)$ $(-\pi < x < pi)$ 에 파르스발 항등식을 적용하여 얻을 수 있다.
+$$
+\frac{1}{\pi }\int _{-\pi }^{\pi }|{}f(x)|{}^{2}\,dx=\frac{a_{0}^{2}}{2}+\sum _{n=1}^{\infty }(a_{n}^{2}+b_{n}^{2}).
+$$
+
+$f(x) = x$ 에 대해 $a_0 = a_n = 0$ 이고 $b_n = \frac{2(-1)^{n-1}}{n}$ 이므로 대입하면 다음과 같다
+.
+$$
+\begin{aligned}
+\frac{1}{\pi }\int _{-\pi }^{\pi }x^{2}\,dx&=\sum _{n=1}^{\infty }\left(\frac{2(-1)^{n-1}}{n}\right)^{2},\\ 
+\frac{2\pi ^{2}}{3}&=4\sum _{n=1}^{\infty }\frac{1}{n^{2}},
+\\ \sum _{n=1}^{\infty }\frac{1}{n^{2}}&=\frac{\pi ^{2}}{6}. 
+\end{aligned}
+$$
+
+$\square$
+
+#### **코시의 증명**
+귀스탱 루이 코시(Augustin-Louis Cauchy)가 《해석학 강의(Cours d'analyse, 1821)》에서 제시한 바젤 문제의 증명은 바이어슈트라스 곱 정리 같은 무거운 복소해석학 없이, 삼각함수 부등식, 드 무아브르 공식, 비에타 정리, 조임 정리만으로 바젤 문제를 증명한다.
+
+<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#thm-Tips_de_moivre}
+
+#### 드 무아부르의 공식 (de Moivre's formula)
+
+$$
+\cos nx + i\sin nx = (\cos x+i \sin x)^n.
+$$ {#eq-Tips_de_moivre} 
+
+:::
+
+</div> 
+
+</br><div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#thm-Tips_viete}
+
+#### 비에타 정리 (Viète theorem)
+
+일반 $n$ 차방정식 $p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0$ 의 중복을 포함한 근 $x_1, \dots, x_n$ 에 대해 
+
+&emsp;($1$) $k$ 개씩 뽑아 곱한 값의 합은 $(-1)^k \dfrac{a_{n-k}}{a_n}$ 이고,
+
+&emsp;($2$) 특히 모든 근의 합은 $-\dfrac{a_{n-1}}{a_{n}}$ 이며, 
+
+&emsp;($3$) 모든 근의 곱은 $(-1)^n \dfrac{a_0}{a_n}$ 이다.
+:::
+
+</div>
+
+</br>
+
+**삼각함수 부등식**
+
+$0 < x < \frac{\pi}{2}$ 에서 $\sin x < x < \tan x$ 가 성립하며. 각 변을 $\sin x$ 로 나누고 역수를 취하면:
+$$
+\cos x < \dfrac{\sin x}{x} < 1
+$$
+
+제곱한 뒤 $\csc^2 x = 1 + \cot^2 x$ 를 이용하면 다음 부등식을 얻는다.
+
+$$
+\cot ^{2}x<\frac{1}{x^{2}}<\csc ^{2}x=1+\cot ^{2}x.
+$$ {#eq-Tips_basel_cauchy_1}
+
+**드 무아부르의 공식**
+
+드 무아부르의 공식(@eq-Tips_de_moivre) 에서 양의 정수 $m$ 에 대해 $n = 2m+1$ 로 두면.
+
+$$
+\cos ((2m+1)x)+i\sin ((2m+1)x)=(\cos x+i\sin x)^{2m+1}.
+$$
+
+여기서 허수부만 모으면,
+
+$$
+\sin ((2m+1)x)=\sum _{j=0}^{m}(-1)^{j}{2m+1 \choose 2j+1}\cos ^{2m-2j}x\sin ^{2j+1}x
+$$
+
+이다. $\sin x \neq 0$ 일 때 양변을 $\sin^{2m+1} x$ 로 나누면
+
+$$
+\frac{\sin ((2m+1)x)}{\sin ^{2m+1}x}=\sum _{j=0}^{m}(-1)^{j}{2m+1 \choose 2j+1}\cot ^{2m-2j}x
+$$
+
+이며, 이제 $t = \cot^2 x$ 로 치환하면 우변은 $t$ 에 대한 $m$ 차 다항식 $P(t)$ 가 된다.
+
+$$
+P(t)=\sum _{j=0}^{m}(-1)^{j}{2m+1 \choose 2j+1}t^{m-j}.
+$$
+
+**비에타 정리로 $\sum \cot^2 x_k$ 계산하기**
+
+$\displaystyle x_k = \frac{k\pi}{2m+1},\,k = 1, 2, \dots, m$ 는 모두 $\left(0, \dfrac{\pi}{2}\right)$ 에 속하며 $\sin((2m+1)x_k) = \sin(k\pi) = 0$ 을 만족한다. 따라서 $t_k = \cot^2 x_k,\, k = 1, \dots, m$ 는 $P(t) = 0$ 의 서로 다른 $m$ 개의 근이고 비에타 정리에 따라 근의 합을 계수의 관계로 구할 수 있다. 이로부터
+
+$$
+\sum_{k=1}^m \cot^2 x_k = \dfrac{\begin{pmatrix}2m+1 \\ 3\end{pmatrix}}{\begin{pmatrix}2m+1 \\ 1 \end{pmatrix}} = \dfrac{(2m)(2m-1)}{6}.
+$$ {#eq-Tips_basel_cauchy_2}
+
+또한 $\csc^2 x = 1+\cot^2 x$ 이므로
+
+$$
+\sum_{k=1}^m \csc^2 x_k = \dfrac{(2m)(2m-1)}{6}+m = \dfrac{(2m)(2m+2)}{6}.
+$$ {#eq-Tips_basel_cauchy_3}
+
+**마지막**
+
+@eq-Tips_basel_cauchy_1 로부터 $\displaystyle \sum_{k=1}^m \cot^2 x_k < \sum_{k=1}^m \dfrac{1}{x_k^2} < \sum_{k=1}^m \csc^2 x_k$ 을 얻는다. 양쪽은 @eq-Tips_basel_cauchy_2 와 @eq-Tips_basel_cauchy_3 으로 부터 얻을 수 있고, 가운데는
+
+$$
+\sum_{k=1}^m \dfrac{1}{x_k^2} = \sum_{k=1}^m \dfrac{(2m+1)^2}{\pi^2 k^2}
+$$
+
+이다. 이로부터
+
+$$
+\begin{aligned}
+\pi^2\dfrac{(2m)(2m-1)}{6 (2m+1)^2} < \sum_{k=1}^m \dfrac{1}{k^2} < \pi^2 \dfrac{(2m)(2m+2)}{6(2m+1)^2}.
+\end{aligned}
+$$
+
+이 부등식에 $m\to \infty$ 극한을 취하면 좌, 우가 모두 $\dfrac{\pi^2}{6}$ 이 되므로
+
+$$
+\sum_{k=1}^\infty \dfrac{1}{k^2}= \dfrac{\pi^2}{6}. \qquad \square
+$$
+
+
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-basel_problem_1}
+
+다음을 보여라.
+$$
+\sum_{k=0}^\infty \dfrac{1}{(2k+1)^2} = \dfrac{\pi^2}{8}
+$$ {#eq-Tips_basel_problem_for_odd_integer}
+
+:::
+
+</div>
+
+::: {.solution}
+
+바젤문제를 짝수의 제곱의 역수의 합과 홀수의 제곱의 역수의 합으로 나누어 본다.
+
+$$
+\begin{aligned}
+\dfrac{\pi^2}{6} &= \sum_{k=1}^\infty \dfrac{1}{k^2} = \sum_{k=0}^\infty\dfrac{1}{(2k+1)^2} + \sum_{k=1}^\infty \dfrac{1}{(2k)^2} =  \sum_{k=0}^\infty\dfrac{1}{(2k+1)^2} + \dfrac{\pi^2}{24}.
+\end{aligned}
+$$
+
+이로부터 @eq-Tips_basel_problem_for_odd_integer 를 얻는다.
+
+:::
+
+## 급수의 예들
+
+
+</br><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-TipsSeries_sum_of_cos}
+
+다음 급수를 구해보자.
+$$
+\begin{aligned}
+s_N =\sum_{k=0}^N \cos kx = \text{Re}\left(\sum_{k=0}^N e^{ikx} \right)
+\end{aligned}
+$$
+
+이므로
+
+$$
+\begin{aligned}
+\sum_{k=0}^N e^{ikx} &= \dfrac{1-e^{i(N+1)x}}{1-e^{ix}} = \dfrac{\left(1-e^{i(N+1)x}\right) (1-e^{-ix})} {(1-e^{ix})(1-e^{-ix})} \\[0.3em]
+&= \dfrac{ 4e^{iNx/2} \sin ((N+1)x/2) \sin (x/2) }{2-2\cos x} = \dfrac{ 4e^{iNx/2} \sin ((N+1)x/2) \sin (x/2) }{4\sin^2x/2} \\[0.3em]
+&= \dfrac{\sin ((N+1)x/2)}{\sin x/2} e^{iNx/2}
+\end{aligned}
+$$
+
+이다. 삼각함수에 대한 $2\sin\alpha\cos\beta = \sin(\alpha+\beta) - \sin(\alpha-\beta)$ 를 이용하면
+
+$$
+\begin{aligned}
+s_n &= \dfrac{\sin ((N+1)x/2)}{\sin x/2} \cos \left(\dfrac{Nx}{2}\right) = \dfrac{\sin ((N+1/2)x) - \sin x/2}{2 \sin x/2} \\[0.3em]
+&=  \dfrac{\sin ((N+1/2)x)}{2 \sin x/2}-\dfrac{1}{2}
+\end{aligned}
+$$
+
+
+
+:::

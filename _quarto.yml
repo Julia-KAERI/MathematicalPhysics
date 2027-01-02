@@ -65,7 +65,7 @@ book:
 
     - part : 팁과 트릭
       chapters :
-      - src/tricks/tricks01.qmd
+      - src/tips/tricks01.qmd
 bibliography: references.bib
 
 format:
